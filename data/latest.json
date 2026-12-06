@@ -1,396 +1,448 @@
 {
-  "generated_at": "2026-12-05T15:24:37.325680+00:00",
+  "generated_at": "2026-12-06T15:27:05.812447+00:00",
   "count": 60,
   "items": [
+    {
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "source": "Hacker News",
+      "published_at": "2026-12-05T17:22:31+00:00",
+      "points": 1182,
+      "tags": [
+        "hn",
+        "q:OpenAI"
+      ],
+      "score": 108.563,
+      "hours_old": 22.1
+    },
     {
       "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
       "url": "https://an.dywa.ng/ecc.html",
       "source": "Hacker News",
       "published_at": "2026-12-04T16:00:11+00:00",
-      "points": 956,
+      "points": 989,
       "tags": [
         "hn",
         "q:AI"
       ],
-      "score": 105.172,
-      "hours_old": 23.4
+      "score": 99.651,
+      "hours_old": 47.4
     },
     {
       "title": "My OpenAI Dot made a discovery without me asking",
       "url": "https://echo.ls/dots-cwc/",
       "source": "Hacker News",
       "published_at": "2026-12-05T00:32:42+00:00",
-      "points": 729,
+      "points": 806,
       "tags": [
         "hn",
         "q:OpenAI"
       ],
-      "score": 103.401,
-      "hours_old": 14.9
-    },
-    {
-      "title": "Qwen4-35B-A3B",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "source": "Hacker News",
-      "published_at": "2026-12-04T02:12:12+00:00",
-      "points": 999,
-      "tags": [
-        "hn",
-        "q:AI"
-      ],
-      "score": 102.356,
-      "hours_old": 37.2
-    },
-    {
-      "title": "I quit big tech to build with AI",
-      "url": "https://drawsolve.com/blog/building-with-ai",
-      "source": "Hacker News",
-      "published_at": "2026-12-04T00:55:48+00:00",
-      "points": 855,
-      "tags": [
-        "hn",
-        "q:AI"
-      ],
-      "score": 99.795,
-      "hours_old": 38.5
-    },
-    {
-      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
-      "source": "Hacker News",
-      "published_at": "2026-12-04T13:35:38+00:00",
-      "points": 606,
-      "tags": [
-        "hn",
-        "q:AI"
-      ],
-      "score": 98.001,
-      "hours_old": 25.8
-    },
-    {
-      "title": "Intellectual Debt After Generative AI",
-      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-      "source": "Hacker News",
-      "published_at": "2026-12-04T07:24:44+00:00",
-      "points": 631,
-      "tags": [
-        "hn",
-        "q:AI"
-      ],
-      "score": 97.038,
-      "hours_old": 32.0
-    },
-    {
-      "title": "Avoiding embarrassment is getting expensive",
-      "url": "https://tornikeo.com/avoiding-embarrassment/",
-      "source": "Hacker News",
-      "published_at": "2026-12-04T07:29:18+00:00",
-      "points": 479,
-      "tags": [
-        "hn",
-        "q:GPT"
-      ],
-      "score": 93.088,
-      "hours_old": 31.9
-    },
-    {
-      "title": "Claude still falls for old jailbreak exploits",
-      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-      "source": "Hacker News",
-      "published_at": "2026-12-04T18:03:19+00:00",
-      "points": 386,
-      "tags": [
-        "hn",
-        "q:Anthropic"
-      ],
-      "score": 92.623,
-      "hours_old": 21.4
-    },
-    {
-      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
-      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-      "source": "Hacker News",
-      "published_at": "2026-12-03T15:52:34+00:00",
-      "points": 564,
-      "tags": [
-        "hn",
-        "q:AI"
-      ],
-      "score": 91.538,
-      "hours_old": 47.5
-    },
-    {
-      "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
-      "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
-      "source": "Hacker News",
-      "published_at": "2026-12-04T22:28:51+00:00",
-      "points": 323,
-      "tags": [
-        "hn",
-        "q:LLM"
-      ],
-      "score": 91.166,
-      "hours_old": 16.9
-    },
-    {
-      "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
-      "url": "https://github.com/weavon/weavon",
-      "source": "Hacker News",
-      "published_at": "2026-12-04T16:03:19+00:00",
-      "points": 331,
-      "tags": [
-        "hn",
-        "q:GPT"
-      ],
-      "score": 89.912,
-      "hours_old": 23.4
-    },
-    {
-      "title": "How I almost found the eMudhra d=4 Private Key",
-      "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
-      "source": "Hacker News",
-      "published_at": "2026-12-04T09:15:31+00:00",
-      "points": 361,
-      "tags": [
-        "hn",
-        "q:LLM"
-      ],
-      "score": 89.461,
-      "hours_old": 30.2
-    },
-    {
-      "title": "Laravel for COBOL",
-      "url": "https://github.com/pihedy/laravel-cobol",
-      "source": "Hacker News",
-      "published_at": "2026-12-03T16:37:44+00:00",
-      "points": 472,
-      "tags": [
-        "hn",
-        "q:GPT"
-      ],
-      "score": 89.162,
-      "hours_old": 46.8
-    },
-    {
-      "title": "Got PQC?",
-      "url": "https://www.gotpqc.com",
-      "source": "Hacker News",
-      "published_at": "2026-12-04T11:50:20+00:00",
-      "points": 332,
-      "tags": [
-        "hn",
-        "q:GPT"
-      ],
-      "score": 88.901,
-      "hours_old": 27.6
-    },
-    {
-      "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
-      "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
-      "source": "Hacker News",
-      "published_at": "2026-12-04T04:14:12+00:00",
-      "points": 364,
-      "tags": [
-        "hn",
-        "q:AI"
-      ],
-      "score": 88.324,
-      "hours_old": 35.2
-    },
-    {
-      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-      "source": "Hacker News",
-      "published_at": "2026-12-05T01:56:13+00:00",
-      "points": 230,
-      "tags": [
-        "hn",
-        "q:OpenAI"
-      ],
-      "score": 87.149,
-      "hours_old": 13.5
-    },
-    {
-      "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
-      "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
-      "source": "Hacker News",
-      "published_at": "2026-12-04T13:52:04+00:00",
-      "points": 264,
-      "tags": [
-        "hn",
-        "q:OpenAI"
-      ],
-      "score": 86.113,
-      "hours_old": 25.5
-    },
-    {
-      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
-      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
-      "source": "Hacker News",
-      "published_at": "2026-12-04T22:01:24+00:00",
-      "points": 226,
-      "tags": [
-        "hn",
-        "q:OpenAI"
-      ],
-      "score": 85.919,
-      "hours_old": 17.4
-    },
-    {
-      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
-      "url": "https://andonlabs.com/evals/mmm-bench",
-      "source": "Hacker News",
-      "published_at": "2026-12-05T01:02:50+00:00",
-      "points": 201,
-      "tags": [
-        "hn",
-        "q:AI"
-      ],
-      "score": 84.991,
-      "hours_old": 14.4
-    },
-    {
-      "title": "The spectrum between coding and vibe coding",
-      "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
-      "source": "Hacker News",
-      "published_at": "2026-12-04T16:33:53+00:00",
-      "points": 224,
-      "tags": [
-        "hn",
-        "q:AI"
-      ],
-      "score": 84.426,
-      "hours_old": 22.8
-    },
-    {
-      "title": "FreeHand",
-      "url": "https://microsoft.github.io/FreeHand/",
-      "source": "Hacker News",
-      "published_at": "2026-12-05T05:29:40+00:00",
-      "points": 178,
-      "tags": [
-        "hn",
-        "q:GPT"
-      ],
-      "score": 84.359,
-      "hours_old": 9.9
-    },
-    {
-      "title": "What broke when I enabled PQC for Git and SSH",
-      "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
-      "source": "Hacker News",
-      "published_at": "2026-12-05T04:34:53+00:00",
-      "points": 168,
-      "tags": [
-        "hn",
-        "q:GPT"
-      ],
-      "score": 83.302,
-      "hours_old": 10.8
-    },
-    {
-      "title": "Redmond WA Police secretly implemented AI mass surveillance",
-      "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
-      "source": "Hacker News",
-      "published_at": "2026-12-03T20:58:47+00:00",
-      "points": 263,
-      "tags": [
-        "hn",
-        "q:AI"
-      ],
-      "score": 81.836,
-      "hours_old": 42.4
-    },
-    {
-      "title": "Measuring model capabilities for pacing the frontier",
-      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
-      "source": "Hacker News",
-      "published_at": "2026-12-04T19:32:35+00:00",
-      "points": 174,
-      "tags": [
-        "hn",
-        "q:Anthropic"
-      ],
-      "score": 81.545,
-      "hours_old": 19.9
-    },
-    {
-      "title": "Open Source Volumetric Capture",
-      "url": "https://ritmps.github.io/chumps/",
-      "source": "Hacker News",
-      "published_at": "2026-12-04T18:01:59+00:00",
-      "points": 165,
-      "tags": [
-        "hn",
-        "q:GPT"
-      ],
-      "score": 80.406,
-      "hours_old": 21.4
+      "score": 98.838,
+      "hours_old": 38.9
     },
     {
       "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
       "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
       "source": "Hacker News",
       "published_at": "2026-12-05T12:51:07+00:00",
-      "points": 103,
+      "points": 613,
       "tags": [
         "hn",
         "q:GPT"
       ],
-      "score": 78.365,
-      "hours_old": 2.6
+      "score": 97.971,
+      "hours_old": 26.6
     },
     {
-      "title": "C64 3D first person game written in assembly by an LLM",
-      "url": "https://github.com/needlestack/lest-c64",
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "url": "https://mistral.ai/products/vibe/",
       "source": "Hacker News",
-      "published_at": "2026-12-04T19:33:25+00:00",
-      "points": 124,
-      "tags": [
-        "hn",
-        "q:LLM"
-      ],
-      "score": 76.694,
-      "hours_old": 19.9
-    },
-    {
-      "title": "Flux 3.1 Image",
-      "url": "https://bfl.ai/blog/flux-3-1",
-      "source": "Hacker News",
-      "published_at": "2026-12-03T18:30:20+00:00",
-      "points": 185,
+      "published_at": "2026-12-05T15:38:36+00:00",
+      "points": 454,
       "tags": [
         "hn",
         "q:AI"
       ],
-      "score": 76.165,
-      "hours_old": 44.9
+      "score": 94.345,
+      "hours_old": 23.8
     },
     {
-      "title": "Memtest86+ v9.10 adds NUMA support for multi-socket servers",
-      "url": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
+      "title": "Anthropic is not living up to its ideals",
+      "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
       "source": "Hacker News",
-      "published_at": "2026-12-04T04:17:06+00:00",
-      "points": 154,
+      "published_at": "2026-12-05T20:43:01+00:00",
+      "points": 379,
+      "tags": [
+        "hn",
+        "q:Anthropic"
+      ],
+      "score": 93.015,
+      "hours_old": 18.7
+    },
+    {
+      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "source": "Hacker News",
+      "published_at": "2026-12-06T04:03:56+00:00",
+      "points": 321,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 92.463,
+      "hours_old": 11.4
+    },
+    {
+      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+      "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+      "source": "Hacker News",
+      "published_at": "2026-12-06T05:37:18+00:00",
+      "points": 303,
       "tags": [
         "hn",
         "q:GPT"
       ],
-      "score": 75.98,
-      "hours_old": 35.1
+      "score": 92.022,
+      "hours_old": 9.8
+    },
+    {
+      "title": "FreeHand",
+      "url": "https://microsoft.github.io/FreeHand/",
+      "source": "Hacker News",
+      "published_at": "2026-12-05T05:29:40+00:00",
+      "points": 413,
+      "tags": [
+        "hn",
+        "q:GPT"
+      ],
+      "score": 90.446,
+      "hours_old": 34.0
+    },
+    {
+      "title": "Claude still falls for old jailbreak exploits",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "source": "Hacker News",
+      "published_at": "2026-12-04T18:03:19+00:00",
+      "points": 405,
+      "tags": [
+        "hn",
+        "q:Anthropic"
+      ],
+      "score": 87.304,
+      "hours_old": 45.4
+    },
+    {
+      "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+      "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+      "source": "Hacker News",
+      "published_at": "2026-12-04T22:28:51+00:00",
+      "points": 351,
+      "tags": [
+        "hn",
+        "q:LLM"
+      ],
+      "score": 86.352,
+      "hours_old": 41.0
+    },
+    {
+      "title": "Cryptography rumors are getting more specific",
+      "url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
+      "source": "Hacker News",
+      "published_at": "2026-12-05T20:59:58+00:00",
+      "points": 237,
+      "tags": [
+        "hn",
+        "q:GPT"
+      ],
+      "score": 86.335,
+      "hours_old": 18.5
     },
     {
       "title": "Why not rewrite ESLint in Rust?",
       "url": "https://github.com/eslint/eslint/discussions/21626",
       "source": "Hacker News",
       "published_at": "2026-12-05T13:19:55+00:00",
-      "points": 81,
+      "points": 260,
       "tags": [
         "hn",
         "q:GPT"
       ],
-      "score": 75.056,
-      "hours_old": 2.1
+      "score": 85.749,
+      "hours_old": 26.1
+    },
+    {
+      "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+      "url": "https://github.com/weavon/weavon",
+      "source": "Hacker News",
+      "published_at": "2026-12-04T16:03:19+00:00",
+      "points": 348,
+      "tags": [
+        "hn",
+        "q:GPT"
+      ],
+      "score": 84.622,
+      "hours_old": 47.4
+    },
+    {
+      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+      "url": "https://andonlabs.com/evals/mmm-bench",
+      "source": "Hacker News",
+      "published_at": "2026-12-05T01:02:50+00:00",
+      "points": 275,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 83.484,
+      "hours_old": 38.4
+    },
+    {
+      "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+      "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+      "source": "Hacker News",
+      "published_at": "2026-12-05T21:20:56+00:00",
+      "points": 192,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 83.399,
+      "hours_old": 18.1
+    },
+    {
+      "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+      "url": "https://github.com/ActionRetro/nugget-linux",
+      "source": "Hacker News",
+      "published_at": "2026-12-06T00:37:45+00:00",
+      "points": 172,
+      "tags": [
+        "hn",
+        "q:GPT"
+      ],
+      "score": 82.641,
+      "hours_old": 14.8
+    },
+    {
+      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "source": "Hacker News",
+      "published_at": "2026-12-05T01:56:13+00:00",
+      "points": 254,
+      "tags": [
+        "hn",
+        "q:OpenAI"
+      ],
+      "score": 82.565,
+      "hours_old": 37.5
+    },
+    {
+      "title": "LLM UI Smells and How to Avoid Them",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "source": "Hacker News",
+      "published_at": "2026-12-06T13:36:11+00:00",
+      "points": 126,
+      "tags": [
+        "hn",
+        "q:LLM"
+      ],
+      "score": 81.425,
+      "hours_old": 1.8
+    },
+    {
+      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+      "source": "Hacker News",
+      "published_at": "2026-12-04T22:01:24+00:00",
+      "points": 244,
+      "tags": [
+        "hn",
+        "q:OpenAI"
+      ],
+      "score": 81.009,
+      "hours_old": 41.4
+    },
+    {
+      "title": "What broke when I enabled PQC for Git and SSH",
+      "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
+      "source": "Hacker News",
+      "published_at": "2026-12-05T04:34:53+00:00",
+      "points": 210,
+      "tags": [
+        "hn",
+        "q:GPT"
+      ],
+      "score": 80.493,
+      "hours_old": 34.9
+    },
+    {
+      "title": "The spectrum between coding and vibe coding",
+      "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
+      "source": "Hacker News",
+      "published_at": "2026-12-04T16:33:53+00:00",
+      "points": 236,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 79.166,
+      "hours_old": 46.9
+    },
+    {
+      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+      "source": "Hacker News",
+      "published_at": "2026-12-05T14:23:49+00:00",
+      "points": 147,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 77.831,
+      "hours_old": 25.1
+    },
+    {
+      "title": "Measuring model capabilities for pacing the frontier",
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "source": "Hacker News",
+      "published_at": "2026-12-04T19:32:35+00:00",
+      "points": 184,
+      "tags": [
+        "hn",
+        "q:Anthropic"
+      ],
+      "score": 76.337,
+      "hours_old": 43.9
+    },
+    {
+      "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+      "url": "https://ghollbeck.github.io/claude-coke-blog/",
+      "source": "Hacker News",
+      "published_at": "2026-12-06T00:06:27+00:00",
+      "points": 110,
+      "tags": [
+        "hn",
+        "q:GPT"
+      ],
+      "score": 76.108,
+      "hours_old": 15.3
+    },
+    {
+      "title": "OpenAI mcpfs: MCP Filesystem Tools",
+      "url": "https://github.com/openai/mcpfs",
+      "source": "Hacker News",
+      "published_at": "2026-12-05T13:06:08+00:00",
+      "points": 132,
+      "tags": [
+        "hn",
+        "q:OpenAI"
+      ],
+      "score": 75.965,
+      "hours_old": 26.3
+    },
+    {
+      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+      "source": "Hacker News",
+      "published_at": "2026-12-06T02:30:00+00:00",
+      "points": 94,
+      "tags": [
+        "hn",
+        "q:LLM"
+      ],
+      "score": 74.461,
+      "hours_old": 13.0
+    },
+    {
+      "title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+      "url": "https://kidger.site/thoughts/just-know-stuff/",
+      "source": "Hacker News",
+      "published_at": "2026-12-05T13:36:57+00:00",
+      "points": 102,
+      "tags": [
+        "hn",
+        "q:machine learning"
+      ],
+      "score": 72.406,
+      "hours_old": 25.8
+    },
+    {
+      "title": "I'm archiving the GTK bindings",
+      "url": "https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601",
+      "source": "Hacker News",
+      "published_at": "2026-12-05T21:14:57+00:00",
+      "points": 88,
+      "tags": [
+        "hn",
+        "q:GPT"
+      ],
+      "score": 72.207,
+      "hours_old": 18.2
+    },
+    {
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "source": "Hacker News",
+      "published_at": "2026-12-05T17:24:50+00:00",
+      "points": 90,
+      "tags": [
+        "hn",
+        "q:OpenAI"
+      ],
+      "score": 71.569,
+      "hours_old": 22.0
+    },
+    {
+      "title": "C64 3D first person game written in assembly by an LLM",
+      "url": "https://github.com/needlestack/lest-c64",
+      "source": "Hacker News",
+      "published_at": "2026-12-04T19:33:25+00:00",
+      "points": 128,
+      "tags": [
+        "hn",
+        "q:LLM"
+      ],
+      "score": 71.139,
+      "hours_old": 43.9
+    },
+    {
+      "title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
+      "url": "https://github.com/microtun/microtun-boot",
+      "source": "Hacker News",
+      "published_at": "2026-12-05T12:50:49+00:00",
+      "points": 89,
+      "tags": [
+        "hn",
+        "q:GPT"
+      ],
+      "score": 70.267,
+      "hours_old": 26.6
+    },
+    {
+      "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+      "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
+      "source": "Hacker News",
+      "published_at": "2026-12-05T15:34:07+00:00",
+      "points": 82,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 69.78,
+      "hours_old": 23.9
+    },
+    {
+      "title": "“I know better than you”: Evaluating silent instruction overrides",
+      "url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
+      "source": "Hacker News",
+      "published_at": "2026-12-05T22:28:18+00:00",
+      "points": 68,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 68.84,
+      "hours_old": 17.0
     },
     {
       "title": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
@@ -402,99 +454,138 @@
         "hn",
         "q:OpenAI"
       ],
-      "score": 74.581,
-      "hours_old": 14.3
+      "score": 68.571,
+      "hours_old": 38.3
     },
     {
-      "title": "Honeypots that hack the hacking agent back",
-      "url": "https://github.com/NebuSec/ArtexPot",
+      "title": "Google rushed to swap Chrome P-256 key 11 days before NSA AI crypto warning",
+      "url": "https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa/",
       "source": "Hacker News",
-      "published_at": "2026-12-03T21:20:34+00:00",
-      "points": 151,
-      "tags": [
-        "hn",
-        "q:GPT"
-      ],
-      "score": 73.962,
-      "hours_old": 42.1
-    },
-    {
-      "title": "Goldman Sachs is seeing the first signs of AI taking American jobs",
-      "url": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
-      "source": "Hacker News",
-      "published_at": "2026-12-03T17:59:50+00:00",
-      "points": 117,
+      "published_at": "2026-12-05T17:04:27+00:00",
+      "points": 59,
       "tags": [
         "hn",
         "q:AI"
       ],
-      "score": 69.473,
-      "hours_old": 45.4
-    },
-    {
-      "title": "Minimax M4 Benchmarks on Artificial Analysis",
-      "url": "https://artificialanalysis.ai/models/minimax-m4",
-      "source": "Hacker News",
-      "published_at": "2026-12-04T20:35:27+00:00",
-      "points": 72,
-      "tags": [
-        "hn",
-        "q:AI"
-      ],
-      "score": 69.193,
-      "hours_old": 18.8
-    },
-    {
-      "title": "Ask HN: What non-AI products are you working on?",
-      "url": "https://news.ycombinator.com/item?id=50760079",
-      "source": "Hacker News",
-      "published_at": "2026-12-04T12:52:27+00:00",
-      "points": 78,
-      "tags": [
-        "hn",
-        "q:AI"
-      ],
-      "score": 68.404,
-      "hours_old": 26.5
+      "score": 65.475,
+      "hours_old": 22.4
     },
     {
       "title": "UBS: 3,302 billionaires now hold almost $20T wealth",
       "url": "https://www.ubs.com/global/en/media/display-page-ndp/en-20261203-bar26.html",
       "source": "Hacker News",
       "published_at": "2026-12-05T03:53:54+00:00",
-      "points": 59,
+      "points": 70,
       "tags": [
         "hn",
         "q:LLM"
       ],
-      "score": 68.191,
-      "hours_old": 11.5
+      "score": 64.609,
+      "hours_old": 35.6
     },
     {
-      "title": "Post-Quantum GitHub SSH",
-      "url": "https://bauer.codes/post/2026/12/post-quantum-github-ssh/",
+      "title": "Ask HN: How do I reach a human being at Microsoft to fix a problem?",
+      "url": "https://news.ycombinator.com/item?id=50773852",
       "source": "Hacker News",
-      "published_at": "2026-12-04T21:29:43+00:00",
-      "points": 56,
+      "published_at": "2026-12-05T14:21:32+00:00",
+      "points": 58,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 64.553,
+      "hours_old": 25.1
+    },
+    {
+      "title": "Practical Quantum Safe Bitcoin",
+      "url": "https://github.com/EspressoSystems/PQSB",
+      "source": "Hacker News",
+      "published_at": "2026-12-06T03:01:19+00:00",
+      "points": 46,
       "tags": [
         "hn",
         "q:GPT"
       ],
-      "score": 65.85,
-      "hours_old": 17.9
+      "score": 64.438,
+      "hours_old": 12.4
+    },
+    {
+      "title": "Minimax M4 Benchmarks on Artificial Analysis",
+      "url": "https://artificialanalysis.ai/models/minimax-m4",
+      "source": "Hacker News",
+      "published_at": "2026-12-04T20:35:27+00:00",
+      "points": 76,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 63.953,
+      "hours_old": 42.9
+    },
+    {
+      "title": "Time to Replace the Managers with AI?",
+      "url": "https://openexecutive.ai",
+      "source": "Hacker News",
+      "published_at": "2026-12-06T03:58:28+00:00",
+      "points": 42,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 63.393,
+      "hours_old": 11.5
+    },
+    {
+      "title": "Nepotism at Anthropic",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1y10bxa/nepotism_at_anthropic/",
+      "source": "Hacker News",
+      "published_at": "2026-12-05T15:16:06+00:00",
+      "points": 48,
+      "tags": [
+        "hn",
+        "q:Anthropic"
+      ],
+      "score": 62.101,
+      "hours_old": 24.2
+    },
+    {
+      "title": "OpenIDEA – The IDE you know, rebuilt in Rust",
+      "url": "https://openidea.sh/en",
+      "source": "Hacker News",
+      "published_at": "2026-12-05T18:35:59+00:00",
+      "points": 42,
+      "tags": [
+        "hn",
+        "q:OpenAI"
+      ],
+      "score": 61.05,
+      "hours_old": 20.9
+    },
+    {
+      "title": "Silence at NIST, Panic on X: Who Gets to Tell Us Our Encryption Is Broken?",
+      "url": "https://soghoian.net/blog/silence-at-nist-panic-on-x/",
+      "source": "Hacker News",
+      "published_at": "2026-12-05T10:19:11+00:00",
+      "points": 47,
+      "tags": [
+        "hn",
+        "q:GPT"
+      ],
+      "score": 60.567,
+      "hours_old": 29.1
     },
     {
       "title": "Who is accountable for the acts of AI systems?",
       "url": "https://www.harvardmagazine.com/ai/ai-legal-responsibility",
       "source": "Hacker News",
       "published_at": "2026-12-04T19:20:57+00:00",
-      "points": 54,
+      "points": 56,
       "tags": [
         "hn",
         "q:AI"
       ],
-      "score": 64.798,
-      "hours_old": 20.1
+      "score": 59.303,
+      "hours_old": 44.1
     },
     {
       "title": "Bitcoin drops below $50k on fears AI will crack its encryption",
@@ -506,34 +597,73 @@
         "hn",
         "q:AI"
       ],
-      "score": 64.11,
-      "hours_old": 20.7
+      "score": 58.1,
+      "hours_old": 44.7
     },
     {
-      "title": "Silence at NIST, Panic on X: Who Gets to Tell Us Our Encryption Is Broken?",
-      "url": "https://soghoian.net/blog/silence-at-nist-panic-on-x/",
+      "title": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
+      "url": "https://d20bench.com",
       "source": "Hacker News",
-      "published_at": "2026-12-05T10:19:11+00:00",
+      "published_at": "2026-12-05T21:38:56+00:00",
       "points": 28,
       "tags": [
         "hn",
-        "q:GPT"
+        "q:LLM"
       ],
-      "score": 59.307,
-      "hours_old": 5.1
+      "score": 56.129,
+      "hours_old": 17.8
+    },
+    {
+      "title": "AI data centers are paying up to 20x more than homebuilders for land",
+      "url": "https://www.fastcompany.com/91653501/homebuilders-land-ai-data-centers-are-paying-more-says-acres-com-ceo",
+      "source": "Hacker News",
+      "published_at": "2026-12-05T15:23:40+00:00",
+      "points": 30,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 55.528,
+      "hours_old": 24.1
+    },
+    {
+      "title": "Show HN: Ibex a C++ engine for Polars and standalone DSL",
+      "url": "https://ibexlang.org/polars.html",
+      "source": "Hacker News",
+      "published_at": "2026-12-05T18:37:56+00:00",
+      "points": 27,
+      "tags": [
+        "hn",
+        "q:LLM"
+      ],
+      "score": 54.869,
+      "hours_old": 20.8
     },
     {
       "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
       "url": "https://offlaneai.com/",
       "source": "Hacker News",
       "published_at": "2026-12-04T20:58:12+00:00",
-      "points": 34,
+      "points": 38,
       "tags": [
         "hn",
         "q:AI"
       ],
-      "score": 58.683,
-      "hours_old": 18.4
+      "score": 54.234,
+      "hours_old": 42.5
+    },
+    {
+      "title": "Six Experts on Reclaiming AI for the Public Good",
+      "url": "https://thereader.mitpress.mit.edu/six-experts-on-reclaiming-ai-for-the-public-good/",
+      "source": "Hacker News",
+      "published_at": "2026-12-06T02:04:16+00:00",
+      "points": 21,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 53.249,
+      "hours_old": 13.4
     },
     {
       "title": "OpenAI Discloses P=BQP to Intelligence Community",
@@ -545,8 +675,8 @@
         "hn",
         "q:OpenAI"
       ],
-      "score": 58.04,
-      "hours_old": 19.3
+      "score": 52.029,
+      "hours_old": 43.4
     },
     {
       "title": "AI Victory Conditions",
@@ -558,21 +688,8 @@
         "hn",
         "q:AI"
       ],
-      "score": 58.024,
-      "hours_old": 22.7
-    },
-    {
-      "title": "Mamdani: You can't just park anywhere you want because you want a slice",
-      "url": "https://nyc.streetsblog.org/2026/12/02/wednesdays-headlines-you-cannot-double-park-to-get-pizza-edition",
-      "source": "Hacker News",
-      "published_at": "2026-12-03T15:59:52+00:00",
-      "points": 52,
-      "tags": [
-        "hn",
-        "q:GPT"
-      ],
-      "score": 57.426,
-      "hours_old": 47.4
+      "score": 52.014,
+      "hours_old": 46.7
     },
     {
       "title": "AI may not be a bubble. But the way we're financing it might be",
@@ -584,191 +701,80 @@
         "hn",
         "q:AI"
       ],
-      "score": 55.824,
-      "hours_old": 19.0
+      "score": 49.814,
+      "hours_old": 43.1
     },
     {
-      "title": "Show HN: Even More Gestures – Mac trackpad gestures with presets for 60 apps",
-      "url": "https://github.com/parterburn/even-more-gestures",
-      "source": "Hacker News",
-      "published_at": "2026-12-03T16:07:38+00:00",
-      "points": 25,
-      "tags": [
-        "hn",
-        "q:LLM"
-      ],
-      "score": 47.184,
-      "hours_old": 47.3
-    },
-    {
-      "title": "Frontier AI has found a classical attack on elliptic curve discrete log",
-      "url": "https://twitter.com/drakefjustin/status/2128545577956782355",
-      "source": "Hacker News",
-      "published_at": "2026-12-03T18:50:51+00:00",
-      "points": 22,
-      "tags": [
-        "hn",
-        "q:AI"
-      ],
-      "score": 46.095,
-      "hours_old": 44.6
-    },
-    {
-      "title": "SHA-256 Git repositories are now in public preview",
-      "url": "https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview/",
-      "source": "Hacker News",
-      "published_at": "2026-12-03T17:31:48+00:00",
-      "points": 21,
-      "tags": [
-        "hn",
-        "q:GPT"
-      ],
-      "score": 45.124,
-      "hours_old": 45.9
-    },
-    {
-      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-      "source": "The Verge AI",
-      "published_at": "2026-12-05T15:00:00+00:00",
-      "points": 0,
-      "tags": [
-        "news"
-      ],
-      "score": 11.897,
-      "hours_old": 0.4
-    },
-    {
-      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-05T01:29:08+00:00",
-      "points": 0,
-      "tags": [
-        "news"
-      ],
-      "score": 8.519,
-      "hours_old": 13.9
-    },
-    {
-      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-05T00:14:47+00:00",
-      "points": 0,
-      "tags": [
-        "news"
-      ],
-      "score": 8.209,
-      "hours_old": 15.2
-    },
-    {
-      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-04T22:07:35+00:00",
-      "points": 0,
-      "tags": [
-        "news"
-      ],
-      "score": 7.679,
-      "hours_old": 17.3
-    },
-    {
-      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-04T21:02:42+00:00",
-      "points": 0,
-      "tags": [
-        "news"
-      ],
-      "score": 7.409,
-      "hours_old": 18.4
-    },
-    {
-      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-04T18:52:15+00:00",
-      "points": 0,
-      "tags": [
-        "news"
-      ],
-      "score": 6.865,
-      "hours_old": 20.5
-    },
-    {
-      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
-      "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
-      "source": "The Verge AI",
-      "published_at": "2026-12-04T18:45:03+00:00",
-      "points": 0,
-      "tags": [
-        "news"
-      ],
-      "score": 6.835,
-      "hours_old": 20.7
-    },
-    {
-      "title": "Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model",
-      "url": "https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/",
+      "title": "Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text",
+      "url": "https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/",
       "source": "MarkTechPost",
-      "published_at": "2026-12-04T16:37:31+00:00",
+      "published_at": "2026-12-06T04:15:25+00:00",
       "points": 0,
       "tags": [
         "news"
       ],
-      "score": 6.304,
-      "hours_old": 22.8
+      "score": 9.201,
+      "hours_old": 11.2
     },
     {
-      "title": "Expanding AI access for California’s public servants",
-      "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "source": "OpenAI Blog",
-      "published_at": "2026-12-04T16:00:00+00:00",
-      "points": 0,
-      "tags": [
-        "news"
-      ],
-      "score": 6.147,
-      "hours_old": 23.4
-    },
-    {
-      "title": "Ash: a leading Physical AI model built for the edge",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-      "source": "Hugging Face Blog",
-      "published_at": "2026-12-04T15:30:06+00:00",
-      "points": 0,
-      "tags": [
-        "news"
-      ],
-      "score": 6.023,
-      "hours_old": 23.9
-    },
-    {
-      "title": "DoorDash systems were hacked using ‘automated AI tools’",
-      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
       "source": "The Verge AI",
-      "published_at": "2026-12-04T13:57:34+00:00",
+      "published_at": "2026-12-05T22:46:47+00:00",
       "points": 0,
       "tags": [
         "news"
       ],
-      "score": 5.637,
-      "hours_old": 25.5
+      "score": 7.832,
+      "hours_old": 16.7
     },
     {
-      "title": "The biggest obstacle to runaway AI is paying for compute",
-      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
       "source": "TechCrunch AI",
-      "published_at": "2026-12-04T13:00:00+00:00",
+      "published_at": "2026-12-05T20:22:40+00:00",
       "points": 0,
       "tags": [
         "news"
       ],
-      "score": 5.397,
-      "hours_old": 26.4
+      "score": 7.232,
+      "hours_old": 19.1
+    },
+    {
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "source": "The Verge AI",
+      "published_at": "2026-12-05T19:49:32+00:00",
+      "points": 0,
+      "tags": [
+        "news"
+      ],
+      "score": 7.093,
+      "hours_old": 19.6
+    },
+    {
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-05T18:51:03+00:00",
+      "points": 0,
+      "tags": [
+        "news"
+      ],
+      "score": 6.85,
+      "hours_old": 20.6
+    },
+    {
+      "title": "Jensen Huang does not recall",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-05T16:45:11+00:00",
+      "points": 0,
+      "tags": [
+        "news"
+      ],
+      "score": 6.325,
+      "hours_old": 22.7
     }
   ]
 }
