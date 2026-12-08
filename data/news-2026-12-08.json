@@ -1,0 +1,764 @@
+{
+  "generated_at": "2026-12-08T17:56:27.139252+00:00",
+  "count": 60,
+  "items": [
+    {
+      "title": "Thank You HN: Six Years of Mathematics",
+      "url": "https://news.ycombinator.com/item?id=50798828",
+      "source": "Hacker News",
+      "published_at": "2026-12-07T18:46:09+00:00",
+      "points": 1228,
+      "tags": [
+        "hn",
+        "q:GPT"
+      ],
+      "score": 108.84,
+      "hours_old": 23.2
+    },
+    {
+      "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
+      "url": "https://chetaslua.github.io/pelican-ride/",
+      "source": "Hacker News",
+      "published_at": "2026-12-07T03:41:28+00:00",
+      "points": 713,
+      "tags": [
+        "hn",
+        "q:GPT"
+      ],
+      "score": 97.235,
+      "hours_old": 38.2
+    },
+    {
+      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "url": "https://twitter.com/game00dev/status/2129709935953076495",
+      "source": "Hacker News",
+      "published_at": "2026-12-06T22:53:09+00:00",
+      "points": 599,
+      "tags": [
+        "hn",
+        "q:Anthropic"
+      ],
+      "score": 93.524,
+      "hours_old": 43.1
+    },
+    {
+      "title": "NSA weighing restrictions on AI-powered cryptography work",
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "source": "Hacker News",
+      "published_at": "2026-12-06T20:29:13+00:00",
+      "points": 478,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 89.675,
+      "hours_old": 45.5
+    },
+    {
+      "title": "Nano Banana 3",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "source": "Hacker News",
+      "published_at": "2026-12-08T17:03:55+00:00",
+      "points": 187,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 87.327,
+      "hours_old": 0.9
+    },
+    {
+      "title": "FreeCAD 26.3 released, moving to three releases a year",
+      "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
+      "source": "Hacker News",
+      "published_at": "2026-12-07T03:31:52+00:00",
+      "points": 337,
+      "tags": [
+        "hn",
+        "q:GPT"
+      ],
+      "score": 86.406,
+      "hours_old": 38.4
+    },
+    {
+      "title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
+      "url": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
+      "source": "Hacker News",
+      "published_at": "2026-12-06T22:32:45+00:00",
+      "points": 311,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 84.005,
+      "hours_old": 43.4
+    },
+    {
+      "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+      "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+      "source": "Hacker News",
+      "published_at": "2026-12-07T07:08:03+00:00",
+      "points": 257,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 83.411,
+      "hours_old": 34.8
+    },
+    {
+      "title": "GitHub needs collective moderation primitives",
+      "url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
+      "source": "Hacker News",
+      "published_at": "2026-12-07T16:54:26+00:00",
+      "points": 216,
+      "tags": [
+        "hn",
+        "q:GPT"
+      ],
+      "score": 83.357,
+      "hours_old": 25.0
+    },
+    {
+      "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+      "url": "https://zhoujingyu.com/nedo/",
+      "source": "Hacker News",
+      "published_at": "2026-12-08T02:03:23+00:00",
+      "points": 160,
+      "tags": [
+        "hn",
+        "q:GPT"
+      ],
+      "score": 81.338,
+      "hours_old": 15.9
+    },
+    {
+      "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
+      "url": "https://carol-lyh.github.io/Jeveration/",
+      "source": "Hacker News",
+      "published_at": "2026-12-08T07:54:20+00:00",
+      "points": 138,
+      "tags": [
+        "hn",
+        "q:GPT"
+      ],
+      "score": 80.681,
+      "hours_old": 10.0
+    },
+    {
+      "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+      "url": "https://github.com/matu6968/open-mt7601u-fw",
+      "source": "Hacker News",
+      "published_at": "2026-12-06T21:33:36+00:00",
+      "points": 242,
+      "tags": [
+        "hn",
+        "q:GPT"
+      ],
+      "score": 80.153,
+      "hours_old": 44.4
+    },
+    {
+      "title": "The Flattening of Culture Enters the A.I. Era",
+      "url": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
+      "source": "Hacker News",
+      "published_at": "2026-12-07T13:37:15+00:00",
+      "points": 168,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 78.929,
+      "hours_old": 28.3
+    },
+    {
+      "title": "The smooth 4D Poincaré conjecture is false",
+      "url": "https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/",
+      "source": "Hacker News",
+      "published_at": "2026-12-07T11:53:21+00:00",
+      "points": 153,
+      "tags": [
+        "hn",
+        "q:GPT"
+      ],
+      "score": 77.155,
+      "hours_old": 30.1
+    },
+    {
+      "title": "Anthropic makes first payment in record £1.1B settlement",
+      "url": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
+      "source": "Hacker News",
+      "published_at": "2026-12-08T15:34:23+00:00",
+      "points": 92,
+      "tags": [
+        "hn",
+        "q:Anthropic"
+      ],
+      "score": 76.8,
+      "hours_old": 2.4
+    },
+    {
+      "title": "Show HN: Low-Poly Version of Helsinki",
+      "url": "https://helsinki.catjam.fi/",
+      "source": "Hacker News",
+      "published_at": "2026-12-07T09:06:16+00:00",
+      "points": 145,
+      "tags": [
+        "hn",
+        "q:GPT"
+      ],
+      "score": 75.689,
+      "hours_old": 32.8
+    },
+    {
+      "title": "Beyond the Theorem Economy",
+      "url": "https://davidbessis.substack.com/p/beyond-the-theorem-economy",
+      "source": "Hacker News",
+      "published_at": "2026-12-07T23:56:19+00:00",
+      "points": 111,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 75.573,
+      "hours_old": 18.0
+    },
+    {
+      "title": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
+      "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
+      "source": "Hacker News",
+      "published_at": "2026-12-07T18:47:02+00:00",
+      "points": 118,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 75.159,
+      "hours_old": 23.2
+    },
+    {
+      "title": "Local LLM Development is here?",
+      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+      "source": "Hacker News",
+      "published_at": "2026-12-08T11:43:29+00:00",
+      "points": 87,
+      "tags": [
+        "hn",
+        "q:LLM"
+      ],
+      "score": 75.04,
+      "hours_old": 6.2
+    },
+    {
+      "title": "Disruption with GitHub Actions",
+      "url": "https://www.githubstatus.com/incidents/53t083fsgv4t",
+      "source": "Hacker News",
+      "published_at": "2026-12-07T19:30:37+00:00",
+      "points": 110,
+      "tags": [
+        "hn",
+        "q:GPT"
+      ],
+      "score": 74.337,
+      "hours_old": 22.4
+    },
+    {
+      "title": "Data centers in space don't work",
+      "url": "https://postquantum.com/quantum-computing/quantum-ai-data-centers-space/",
+      "source": "Hacker News",
+      "published_at": "2026-12-07T00:02:37+00:00",
+      "points": 132,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 72.079,
+      "hours_old": 41.9
+    },
+    {
+      "title": "Building a theorem prover in pure TypeScript Types and proving Riemann with it",
+      "url": "https://github.com/FrickHazard/typescript-riemann-hypothesis",
+      "source": "Hacker News",
+      "published_at": "2026-12-08T00:30:19+00:00",
+      "points": 83,
+      "tags": [
+        "hn",
+        "q:GPT"
+      ],
+      "score": 71.564,
+      "hours_old": 17.4
+    },
+    {
+      "title": "Jensen Huang Says Quiet Part Out Loud: In Silicon Valley, Laws Are Optional",
+      "url": "https://www.techpolicy.press/jensen-huang-says-quiet-part-out-loud-in-silicon-valley-laws-are-optional/",
+      "source": "Hacker News",
+      "published_at": "2026-12-07T17:37:37+00:00",
+      "points": 83,
+      "tags": [
+        "hn",
+        "q:GPT"
+      ],
+      "score": 69.845,
+      "hours_old": 24.3
+    },
+    {
+      "title": "Stolen HashiCorp release keys put Terraform and Vault users at risk",
+      "url": "https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk",
+      "source": "Hacker News",
+      "published_at": "2026-12-07T10:15:31+00:00",
+      "points": 92,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 69.471,
+      "hours_old": 31.7
+    },
+    {
+      "title": "Learnings from running an LLM honeypot network",
+      "url": "https://vectoral.com/blog/llm-honeypot-network",
+      "source": "Hacker News",
+      "published_at": "2026-12-06T20:02:17+00:00",
+      "points": 117,
+      "tags": [
+        "hn",
+        "q:LLM"
+      ],
+      "score": 69.351,
+      "hours_old": 45.9
+    },
+    {
+      "title": "StudyBolt – Every AI study tool combined into one platform",
+      "url": "https://studybolt.ai/",
+      "source": "Hacker News",
+      "published_at": "2026-12-06T20:59:31+00:00",
+      "points": 106,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 68.177,
+      "hours_old": 44.9
+    },
+    {
+      "title": "AI circular financing, mapped: is there an AI bubble?",
+      "url": "https://ai-circular-economy.com/",
+      "source": "Hacker News",
+      "published_at": "2026-12-08T00:08:07+00:00",
+      "points": 58,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 66.375,
+      "hours_old": 17.8
+    },
+    {
+      "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
+      "url": "https://getfrostbyte.dev/?via=hn",
+      "source": "Hacker News",
+      "published_at": "2026-12-07T23:38:36+00:00",
+      "points": 51,
+      "tags": [
+        "hn",
+        "q:GPT"
+      ],
+      "score": 64.43,
+      "hours_old": 18.3
+    },
+    {
+      "title": "Is Amazon's writing culture collapsing because of AI?",
+      "url": "https://blog.pragmaticengineer.com/the-pulse-is-amazons-writing-culture-collapsing-because-of-ai/",
+      "source": "Hacker News",
+      "published_at": "2026-12-07T22:04:30+00:00",
+      "points": 44,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 61.952,
+      "hours_old": 19.9
+    },
+    {
+      "title": "Eavesdropping on the NSA – What Are They Telling the AI Labs?",
+      "url": "https://www.oblomovka.com/wp/2026/12/06/eavesdropping-on-the-nsa-what-are-they-telling-the-ai-labs/",
+      "source": "Hacker News",
+      "published_at": "2026-12-07T08:45:33+00:00",
+      "points": 39,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 56.924,
+      "hours_old": 33.2
+    },
+    {
+      "title": "Show HN: Free Bank Money – how I earned $8300 opening US bank accounts",
+      "url": "https://freebankmoney.com/",
+      "source": "Hacker News",
+      "published_at": "2026-12-07T14:14:01+00:00",
+      "points": 32,
+      "tags": [
+        "hn",
+        "q:OpenAI"
+      ],
+      "score": 55.517,
+      "hours_old": 27.7
+    },
+    {
+      "title": "A California lawmaker wants to stop AI from being used to write the state's laws",
+      "url": "https://www.npr.org/2026/12/07/nx-s1-6067318/ai-california-legislation-ban",
+      "source": "Hacker News",
+      "published_at": "2026-12-07T14:40:50+00:00",
+      "points": 30,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 54.727,
+      "hours_old": 27.3
+    },
+    {
+      "title": "Privacy Violations in LLMs",
+      "url": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
+      "source": "Hacker News",
+      "published_at": "2026-12-07T19:26:32+00:00",
+      "points": 24,
+      "tags": [
+        "hn",
+        "q:LLM"
+      ],
+      "score": 52.814,
+      "hours_old": 22.5
+    },
+    {
+      "title": "Amodei walks back AI Pacing",
+      "url": "https://twitter.com/DarioAmodei/status/2129780817027379486",
+      "source": "Hacker News",
+      "published_at": "2026-12-07T19:48:31+00:00",
+      "points": 23,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 52.317,
+      "hours_old": 22.1
+    },
+    {
+      "title": "FBI Publishes 102 IP Addresses Tied to AI-Automated Cyberattacks",
+      "url": "https://unbiasedheadlines.com/article/fbi-publishes-102-ip-addresses-tied-to-ai-automated-cyberattacks-on-government",
+      "source": "Hacker News",
+      "published_at": "2026-12-07T05:12:43+00:00",
+      "points": 26,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 50.367,
+      "hours_old": 36.7
+    },
+    {
+      "title": "Harry Potter publisher gets £7.2M payout from Anthropic",
+      "url": "https://www.thetimes.com/business/companies-markets/article/harry-potter-publisher-bloomsbury-first-payout-anthropic-claude-7n8rcz73d",
+      "source": "Hacker News",
+      "published_at": "2026-12-07T11:27:56+00:00",
+      "points": 22,
+      "tags": [
+        "hn",
+        "q:Anthropic"
+      ],
+      "score": 49.617,
+      "hours_old": 30.5
+    },
+    {
+      "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+      "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-08T17:00:38+00:00",
+      "points": 0,
+      "tags": [
+        "news"
+      ],
+      "score": 11.767,
+      "hours_old": 0.9
+    },
+    {
+      "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
+      "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-08T17:00:00+00:00",
+      "points": 0,
+      "tags": [
+        "news"
+      ],
+      "score": 11.765,
+      "hours_old": 0.9
+    },
+    {
+      "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
+      "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+      "source": "The Verge AI",
+      "published_at": "2026-12-08T17:00:00+00:00",
+      "points": 0,
+      "tags": [
+        "news"
+      ],
+      "score": 11.765,
+      "hours_old": 0.9
+    },
+    {
+      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+      "source": "MIT Tech Review AI",
+      "published_at": "2026-12-08T17:00:00+00:00",
+      "points": 0,
+      "tags": [
+        "news"
+      ],
+      "score": 11.765,
+      "hours_old": 0.9
+    },
+    {
+      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "source": "Google AI Blog",
+      "published_at": "2026-12-08T17:00:00+00:00",
+      "points": 0,
+      "tags": [
+        "news"
+      ],
+      "score": 11.765,
+      "hours_old": 0.9
+    },
+    {
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+      "source": "Google AI Blog",
+      "published_at": "2026-12-08T17:00:00+00:00",
+      "points": 0,
+      "tags": [
+        "news"
+      ],
+      "score": 11.765,
+      "hours_old": 0.9
+    },
+    {
+      "title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
+      "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-08T16:00:00+00:00",
+      "points": 0,
+      "tags": [
+        "news"
+      ],
+      "score": 11.515,
+      "hours_old": 1.9
+    },
+    {
+      "title": "Nori launches an AI agent to help families manage their everyday lives",
+      "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-08T16:00:00+00:00",
+      "points": 0,
+      "tags": [
+        "news"
+      ],
+      "score": 11.515,
+      "hours_old": 1.9
+    },
+    {
+      "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
+      "url": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
+      "source": "The Verge AI",
+      "published_at": "2026-12-08T16:00:00+00:00",
+      "points": 0,
+      "tags": [
+        "news"
+      ],
+      "score": 11.515,
+      "hours_old": 1.9
+    },
+    {
+      "title": "Nvidia keeps finding out about chip diversion from journalists",
+      "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-08T15:47:40+00:00",
+      "points": 0,
+      "tags": [
+        "news"
+      ],
+      "score": 11.463,
+      "hours_old": 2.1
+    },
+    {
+      "title": "Roblox brings its AI game creation tool Build to the US",
+      "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-08T15:41:08+00:00",
+      "points": 0,
+      "tags": [
+        "news"
+      ],
+      "score": 11.436,
+      "hours_old": 2.3
+    },
+    {
+      "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+      "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-08T15:01:22+00:00",
+      "points": 0,
+      "tags": [
+        "news"
+      ],
+      "score": 11.27,
+      "hours_old": 2.9
+    },
+    {
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "source": "DeepMind Blog",
+      "published_at": "2026-12-08T14:20:38+00:00",
+      "points": 0,
+      "tags": [
+        "news"
+      ],
+      "score": 11.101,
+      "hours_old": 3.6
+    },
+    {
+      "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+      "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-08T14:00:00+00:00",
+      "points": 0,
+      "tags": [
+        "news"
+      ],
+      "score": 11.015,
+      "hours_old": 3.9
+    },
+    {
+      "title": "The Verge’s 2026 in review",
+      "url": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
+      "source": "The Verge AI",
+      "published_at": "2026-12-08T13:35:49+00:00",
+      "points": 0,
+      "tags": [
+        "news"
+      ],
+      "score": 10.914,
+      "hours_old": 4.3
+    },
+    {
+      "title": "New York Times sues SpaceX over Grok copyright infringement",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+      "source": "The Verge AI",
+      "published_at": "2026-12-08T11:35:34+00:00",
+      "points": 0,
+      "tags": [
+        "news"
+      ],
+      "score": 10.413,
+      "hours_old": 6.3
+    },
+    {
+      "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+      "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-08T11:00:00+00:00",
+      "points": 0,
+      "tags": [
+        "news"
+      ],
+      "score": 10.265,
+      "hours_old": 6.9
+    },
+    {
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "source": "OpenAI Blog",
+      "published_at": "2026-12-08T05:00:00+00:00",
+      "points": 0,
+      "tags": [
+        "news"
+      ],
+      "score": 8.765,
+      "hours_old": 12.9
+    },
+    {
+      "title": "Post-quantum SSH on the Hub",
+      "url": "https://huggingface.co/blog/ssh-post-quantum",
+      "source": "Hugging Face Blog",
+      "published_at": "2026-12-08T00:00:00+00:00",
+      "points": 0,
+      "tags": [
+        "news"
+      ],
+      "score": 7.515,
+      "hours_old": 17.9
+    },
+    {
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-07T23:21:34+00:00",
+      "points": 0,
+      "tags": [
+        "news"
+      ],
+      "score": 7.355,
+      "hours_old": 18.6
+    },
+    {
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-07T21:23:35+00:00",
+      "points": 0,
+      "tags": [
+        "news"
+      ],
+      "score": 6.863,
+      "hours_old": 20.5
+    },
+    {
+      "title": "Suno wants to redefine what counts as AI-generated music with new label",
+      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-07T20:00:00+00:00",
+      "points": 0,
+      "tags": [
+        "news"
+      ],
+      "score": 6.515,
+      "hours_old": 21.9
+    },
+    {
+      "title": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders",
+      "url": "https://arxiv.org/abs/2612.11716v1",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-07T18:59:56+00:00",
+      "points": 0,
+      "tags": [
+        "paper",
+        "cs.AI"
+      ],
+      "score": 6.265,
+      "hours_old": 22.9
+    },
+    {
+      "title": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction",
+      "url": "https://arxiv.org/abs/2612.11717v1",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-07T18:59:56+00:00",
+      "points": 0,
+      "tags": [
+        "paper",
+        "cs.AI"
+      ],
+      "score": 6.265,
+      "hours_old": 22.9
+    }
+  ]
+}
