@@ -1,0 +1,759 @@
+{
+  "generated_at": "2026-12-09T20:19:47.278151+00:00",
+  "count": 60,
+  "items": [
+    {
+      "title": "Tell HN: Ten years ago I asked HN for help",
+      "url": "https://news.ycombinator.com/item?id=50805617",
+      "source": "Hacker News",
+      "published_at": "2026-12-08T08:17:34+00:00",
+      "points": 1512,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 108.623,
+      "hours_old": 36.0
+    },
+    {
+      "title": "Nano Banana 3",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "source": "Hacker News",
+      "published_at": "2026-12-08T17:03:55+00:00",
+      "points": 1271,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 108.313,
+      "hours_old": 27.3
+    },
+    {
+      "title": "Anneal – Formal verification for Rust programs in Lean 4",
+      "url": "https://github.com/google/anneal",
+      "source": "Hacker News",
+      "published_at": "2026-12-09T03:30:24+00:00",
+      "points": 702,
+      "tags": [
+        "hn",
+        "q:GPT"
+      ],
+      "score": 102.368,
+      "hours_old": 16.8
+    },
+    {
+      "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+      "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
+      "source": "Hacker News",
+      "published_at": "2026-12-08T18:09:27+00:00",
+      "points": 585,
+      "tags": [
+        "hn",
+        "q:Anthropic"
+      ],
+      "score": 97.404,
+      "hours_old": 26.2
+    },
+    {
+      "title": "State of AI, 2026",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "source": "Hacker News",
+      "published_at": "2026-12-08T17:00:16+00:00",
+      "points": 592,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 97.288,
+      "hours_old": 27.3
+    },
+    {
+      "title": "Theta – A foundation model trained on neural network weights directly",
+      "url": "https://weightspacelabs.ai/theta/",
+      "source": "Hacker News",
+      "published_at": "2026-12-09T14:59:58+00:00",
+      "points": 382,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 96.479,
+      "hours_old": 5.3
+    },
+    {
+      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "source": "Hacker News",
+      "published_at": "2026-12-08T19:57:30+00:00",
+      "points": 475,
+      "tags": [
+        "hn",
+        "q:LLM"
+      ],
+      "score": 94.855,
+      "hours_old": 24.4
+    },
+    {
+      "title": "I am curious about the anti-AI motivations",
+      "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+      "source": "Hacker News",
+      "published_at": "2026-12-08T18:25:27+00:00",
+      "points": 463,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 94.103,
+      "hours_old": 25.9
+    },
+    {
+      "title": "Local LLM development is here?",
+      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+      "source": "Hacker News",
+      "published_at": "2026-12-08T11:43:29+00:00",
+      "points": 487,
+      "tags": [
+        "hn",
+        "q:LLM"
+      ],
+      "score": 93.156,
+      "hours_old": 32.6
+    },
+    {
+      "title": "Building a networking switch ASIC chip",
+      "url": "https://essenceia.github.io/projects/expresso/",
+      "source": "Hacker News",
+      "published_at": "2026-12-09T03:59:54+00:00",
+      "points": 205,
+      "tags": [
+        "hn",
+        "q:GPT"
+      ],
+      "score": 84.782,
+      "hours_old": 16.3
+    },
+    {
+      "title": "Anthropic tries to block Claude from being used to crack security systems",
+      "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
+      "source": "Hacker News",
+      "published_at": "2026-12-09T17:06:21+00:00",
+      "points": 155,
+      "tags": [
+        "hn",
+        "q:Anthropic"
+      ],
+      "score": 84.048,
+      "hours_old": 3.2
+    },
+    {
+      "title": "Copilot Fusion",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "source": "Hacker News",
+      "published_at": "2026-12-08T17:50:55+00:00",
+      "points": 220,
+      "tags": [
+        "hn",
+        "q:GPT"
+      ],
+      "score": 83.259,
+      "hours_old": 26.5
+    },
+    {
+      "title": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
+      "url": "https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/",
+      "source": "Hacker News",
+      "published_at": "2026-12-09T14:33:33+00:00",
+      "points": 107,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 78.106,
+      "hours_old": 5.8
+    },
+    {
+      "title": "Anthropic makes first payment in record £1.1B settlement",
+      "url": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
+      "source": "Hacker News",
+      "published_at": "2026-12-08T15:34:23+00:00",
+      "points": 157,
+      "tags": [
+        "hn",
+        "q:Anthropic"
+      ],
+      "score": 77.849,
+      "hours_old": 28.8
+    },
+    {
+      "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
+      "url": "https://carol-lyh.github.io/Jeveration/",
+      "source": "Hacker News",
+      "published_at": "2026-12-08T07:54:20+00:00",
+      "points": 173,
+      "tags": [
+        "hn",
+        "q:GPT"
+      ],
+      "score": 77.323,
+      "hours_old": 36.4
+    },
+    {
+      "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+      "url": "https://zhoujingyu.com/nedo/",
+      "source": "Hacker News",
+      "published_at": "2026-12-08T02:03:23+00:00",
+      "points": 174,
+      "tags": [
+        "hn",
+        "q:GPT"
+      ],
+      "score": 75.944,
+      "hours_old": 42.3
+    },
+    {
+      "title": "AI made me quit my developer career",
+      "url": "https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/",
+      "source": "Hacker News",
+      "published_at": "2026-12-09T00:33:18+00:00",
+      "points": 106,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 74.471,
+      "hours_old": 19.8
+    },
+    {
+      "title": "Proofs for Free",
+      "url": "https://elm-lang.org/news/proofs-for-free",
+      "source": "Hacker News",
+      "published_at": "2026-12-09T18:22:51+00:00",
+      "points": 75,
+      "tags": [
+        "hn",
+        "q:LLM"
+      ],
+      "score": 73.992,
+      "hours_old": 1.9
+    },
+    {
+      "title": "Beyond the Theorem Economy",
+      "url": "https://davidbessis.substack.com/p/beyond-the-theorem-economy",
+      "source": "Hacker News",
+      "published_at": "2026-12-07T23:56:19+00:00",
+      "points": 122,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 70.327,
+      "hours_old": 44.4
+    },
+    {
+      "title": "Our policy now prohibits using Claude to research ways to break cryptography",
+      "url": "https://www.anthropic.com/legal/aup",
+      "source": "Hacker News",
+      "published_at": "2026-12-09T06:18:25+00:00",
+      "points": 55,
+      "tags": [
+        "hn",
+        "q:Anthropic"
+      ],
+      "score": 66.568,
+      "hours_old": 14.0
+    },
+    {
+      "title": "AI's water use is colossal – scientists are now revealing just how big",
+      "url": "https://www.nature.com/articles/d41586-026-04017-8",
+      "source": "Hacker News",
+      "published_at": "2026-12-09T16:43:20+00:00",
+      "points": 44,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 66.017,
+      "hours_old": 3.6
+    },
+    {
+      "title": "Building a theorem prover in pure TypeScript Types and proving Riemann with it",
+      "url": "https://github.com/FrickHazard/typescript-riemann-hypothesis",
+      "source": "Hacker News",
+      "published_at": "2026-12-08T00:30:19+00:00",
+      "points": 86,
+      "tags": [
+        "hn",
+        "q:GPT"
+      ],
+      "score": 65.473,
+      "hours_old": 43.8
+    },
+    {
+      "title": "Why I worry about superhuman AI persuasion",
+      "url": "https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion",
+      "source": "Hacker News",
+      "published_at": "2026-12-08T19:15:16+00:00",
+      "points": 60,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 65.039,
+      "hours_old": 25.1
+    },
+    {
+      "title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
+      "url": "https://github.com/riseandignite/minimail",
+      "source": "Hacker News",
+      "published_at": "2026-12-08T12:47:36+00:00",
+      "points": 50,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 60.84,
+      "hours_old": 31.5
+    },
+    {
+      "title": "AI circular financing, mapped: is there an AI bubble?",
+      "url": "https://ai-circular-economy.com/",
+      "source": "Hacker News",
+      "published_at": "2026-12-08T00:08:07+00:00",
+      "points": 60,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 60.259,
+      "hours_old": 44.2
+    },
+    {
+      "title": "CIA is sharing secret economic intelligence with top AI companies officials say",
+      "url": "https://www.washingtonpost.com/national-security/2026/12/08/cia-is-sharing-secret-economic-intelligence-with-top-ai-companies-officials-say/",
+      "source": "Hacker News",
+      "published_at": "2026-12-09T00:45:55+00:00",
+      "points": 37,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 59.588,
+      "hours_old": 19.6
+    },
+    {
+      "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
+      "url": "https://getfrostbyte.dev/?via=hn",
+      "source": "Hacker News",
+      "published_at": "2026-12-07T23:38:36+00:00",
+      "points": 56,
+      "tags": [
+        "hn",
+        "q:GPT"
+      ],
+      "score": 59.157,
+      "hours_old": 44.7
+    },
+    {
+      "title": "Anthropic bans cryptography research using Claude",
+      "url": "https://twitter.com/AndrewCurran_/status/2130349842480402538",
+      "source": "Hacker News",
+      "published_at": "2026-12-08T20:59:19+00:00",
+      "points": 32,
+      "tags": [
+        "hn",
+        "q:Anthropic"
+      ],
+      "score": 56.609,
+      "hours_old": 23.3
+    },
+    {
+      "title": "Is Amazon's writing culture collapsing because of AI?",
+      "url": "https://blog.pragmaticengineer.com/the-pulse-is-amazons-writing-culture-collapsing-because-of-ai/",
+      "source": "Hacker News",
+      "published_at": "2026-12-07T22:04:30+00:00",
+      "points": 45,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 55.672,
+      "hours_old": 46.3
+    },
+    {
+      "title": "AI labs doing basically the cybersecurity equivalent of calling in bomb threats",
+      "url": "https://twitter.com/MalwareTechBlog/status/2127499221330960818",
+      "source": "Hacker News",
+      "published_at": "2026-12-08T22:34:12+00:00",
+      "points": 29,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 55.629,
+      "hours_old": 21.8
+    },
+    {
+      "title": "Anthropic restricts Claude AI models from being used to break cryptography",
+      "url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
+      "source": "Hacker News",
+      "published_at": "2026-12-08T19:08:47+00:00",
+      "points": 25,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 52.709,
+      "hours_old": 25.2
+    },
+    {
+      "title": "People threatened Anthropic in Claude, Anthropic gave their information to SFPD",
+      "url": "https://sfstandard.com/2026/12/08/anthropic-claude-threats-police-records/",
+      "source": "Hacker News",
+      "published_at": "2026-12-08T23:05:24+00:00",
+      "points": 22,
+      "tags": [
+        "hn",
+        "q:Anthropic"
+      ],
+      "score": 51.926,
+      "hours_old": 21.2
+    },
+    {
+      "title": "AI Safety Can't Wait",
+      "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+      "source": "Hacker News",
+      "published_at": "2026-12-08T13:46:58+00:00",
+      "points": 20,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 48.286,
+      "hours_old": 30.5
+    },
+    {
+      "title": "AI’s Jevons paradox may be losing steam",
+      "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-09T20:04:30+00:00",
+      "points": 0,
+      "tags": [
+        "news"
+      ],
+      "score": 11.936,
+      "hours_old": 0.3
+    },
+    {
+      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "source": "Hugging Face Blog",
+      "published_at": "2026-12-09T19:14:53+00:00",
+      "points": 0,
+      "tags": [
+        "news"
+      ],
+      "score": 11.73,
+      "hours_old": 1.1
+    },
+    {
+      "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+      "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-09T19:00:00+00:00",
+      "points": 0,
+      "tags": [
+        "news"
+      ],
+      "score": 11.668,
+      "hours_old": 1.3
+    },
+    {
+      "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
+      "url": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
+      "source": "The Verge AI",
+      "published_at": "2026-12-09T18:20:18+00:00",
+      "points": 0,
+      "tags": [
+        "news"
+      ],
+      "score": 11.502,
+      "hours_old": 2.0
+    },
+    {
+      "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+      "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-09T17:50:19+00:00",
+      "points": 0,
+      "tags": [
+        "news"
+      ],
+      "score": 11.377,
+      "hours_old": 2.5
+    },
+    {
+      "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+      "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-09T17:47:47+00:00",
+      "points": 0,
+      "tags": [
+        "news"
+      ],
+      "score": 11.367,
+      "hours_old": 2.5
+    },
+    {
+      "title": "The transition to post-quantum cryptography is urgent but confusing",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
+      "source": "The Verge AI",
+      "published_at": "2026-12-09T17:34:17+00:00",
+      "points": 0,
+      "tags": [
+        "news"
+      ],
+      "score": 11.31,
+      "hours_old": 2.8
+    },
+    {
+      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "source": "Hugging Face Blog",
+      "published_at": "2026-12-09T17:04:49+00:00",
+      "points": 0,
+      "tags": [
+        "news"
+      ],
+      "score": 11.188,
+      "hours_old": 3.2
+    },
+    {
+      "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+      "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-09T17:00:00+00:00",
+      "points": 0,
+      "tags": [
+        "news"
+      ],
+      "score": 11.168,
+      "hours_old": 3.3
+    },
+    {
+      "title": "We’re co-designing an AI research assistant for policymakers.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+      "source": "Google AI Blog",
+      "published_at": "2026-12-09T17:00:00+00:00",
+      "points": 0,
+      "tags": [
+        "news"
+      ],
+      "score": 11.168,
+      "hours_old": 3.3
+    },
+    {
+      "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+      "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-09T16:30:00+00:00",
+      "points": 0,
+      "tags": [
+        "news"
+      ],
+      "score": 11.043,
+      "hours_old": 3.8
+    },
+    {
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "source": "OpenAI Blog",
+      "published_at": "2026-12-09T16:00:00+00:00",
+      "points": 0,
+      "tags": [
+        "news"
+      ],
+      "score": 10.918,
+      "hours_old": 4.3
+    },
+    {
+      "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+      "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-09T15:25:26+00:00",
+      "points": 0,
+      "tags": [
+        "news"
+      ],
+      "score": 10.774,
+      "hours_old": 4.9
+    },
+    {
+      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+      "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+      "source": "MIT Tech Review AI",
+      "published_at": "2026-12-09T14:54:05+00:00",
+      "points": 0,
+      "tags": [
+        "news"
+      ],
+      "score": 10.643,
+      "hours_old": 5.4
+    },
+    {
+      "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+      "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-09T14:30:00+00:00",
+      "points": 0,
+      "tags": [
+        "news"
+      ],
+      "score": 10.543,
+      "hours_old": 5.8
+    },
+    {
+      "title": "Google is rolling out its Gemini AI agent for work",
+      "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+      "source": "The Verge AI",
+      "published_at": "2026-12-09T14:30:00+00:00",
+      "points": 0,
+      "tags": [
+        "news"
+      ],
+      "score": 10.543,
+      "hours_old": 5.8
+    },
+    {
+      "title": "Fraud prevention as a catalyst for growth",
+      "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+      "source": "MIT Tech Review AI",
+      "published_at": "2026-12-09T14:22:13+00:00",
+      "points": 0,
+      "tags": [
+        "news"
+      ],
+      "score": 10.51,
+      "hours_old": 6.0
+    },
+    {
+      "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
+      "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-09T14:00:00+00:00",
+      "points": 0,
+      "tags": [
+        "news"
+      ],
+      "score": 10.418,
+      "hours_old": 6.3
+    },
+    {
+      "title": "Meta AI Releases Muse Ember 1.1: 30% Cheaper Small Model Built for Agent Subtasks",
+      "url": "https://www.marktechpost.com/2026/12/09/meta-muse-ember-1-1-release/",
+      "source": "MarkTechPost",
+      "published_at": "2026-12-09T12:11:22+00:00",
+      "points": 0,
+      "tags": [
+        "news"
+      ],
+      "score": 9.965,
+      "hours_old": 8.1
+    },
+    {
+      "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
+      "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-09T12:00:00+00:00",
+      "points": 0,
+      "tags": [
+        "news"
+      ],
+      "score": 9.918,
+      "hours_old": 8.3
+    },
+    {
+      "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
+      "source": "The Verge AI",
+      "published_at": "2026-12-09T12:00:00+00:00",
+      "points": 0,
+      "tags": [
+        "news"
+      ],
+      "score": 9.918,
+      "hours_old": 8.3
+    },
+    {
+      "title": "Google Releases Gemini 4 Live and Live Translate With 0.39s Voice Latency",
+      "url": "https://www.marktechpost.com/2026/12/09/google-gemini-4-live-and-live-translate-release/",
+      "source": "MarkTechPost",
+      "published_at": "2026-12-09T11:34:21+00:00",
+      "points": 0,
+      "tags": [
+        "news"
+      ],
+      "score": 9.811,
+      "hours_old": 8.8
+    },
+    {
+      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+      "url": "https://huggingface.co/blog/recall-eval",
+      "source": "Hugging Face Blog",
+      "published_at": "2026-12-09T00:00:00+00:00",
+      "points": 0,
+      "tags": [
+        "news"
+      ],
+      "score": 6.918,
+      "hours_old": 20.3
+    },
+    {
+      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+      "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-08T23:54:44+00:00",
+      "points": 0,
+      "tags": [
+        "news"
+      ],
+      "score": 6.896,
+      "hours_old": 20.4
+    },
+    {
+      "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-08T23:06:51+00:00",
+      "points": 0,
+      "tags": [
+        "news"
+      ],
+      "score": 6.696,
+      "hours_old": 21.2
+    },
+    {
+      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+      "source": "The Verge AI",
+      "published_at": "2026-12-08T21:31:00+00:00",
+      "points": 0,
+      "tags": [
+        "news"
+      ],
+      "score": 6.297,
+      "hours_old": 22.8
+    },
+    {
+      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+      "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-08T20:32:13+00:00",
+      "points": 0,
+      "tags": [
+        "news"
+      ],
+      "score": 6.052,
+      "hours_old": 23.8
+    }
+  ]
+}
