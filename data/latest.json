@@ -1,435 +1,513 @@
 {
-  "generated_at": "2026-12-11T23:05:55.368230+00:00",
+  "generated_at": "2026-12-12T21:51:55.653896+00:00",
   "count": 60,
   "items": [
-    {
-      "title": "GitHub Sponsors took a $1k fee on a $1k donation",
-      "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
-      "source": "Hacker News",
-      "published_at": "2026-12-10T12:11:35+00:00",
-      "points": 3079,
-      "tags": [
-        "hn",
-        "q:GPT"
-      ],
-      "score": 119.161,
-      "hours_old": 34.9
-    },
     {
       "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
       "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
       "source": "Hacker News",
       "published_at": "2026-12-11T12:28:05+00:00",
-      "points": 1729,
+      "points": 2070,
       "tags": [
         "hn",
-        "q:LLM"
+        "q:AI"
       ],
-      "score": 116.908,
-      "hours_old": 10.6
+      "score": 113.812,
+      "hours_old": 33.4
     },
     {
       "title": "GPT-6.3 Astra",
       "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
       "source": "Hacker News",
       "published_at": "2026-12-11T18:57:48+00:00",
-      "points": 882,
+      "points": 1709,
       "tags": [
         "hn",
         "q:OpenAI"
       ],
-      "score": 108.829,
-      "hours_old": 4.1
+      "score": 112.672,
+      "hours_old": 26.9
     },
     {
       "title": "Is your son an open source AI hacker?",
       "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
       "source": "Hacker News",
       "published_at": "2026-12-11T05:00:21+00:00",
-      "points": 1082,
+      "points": 1139,
       "tags": [
         "hn",
         "q:AI"
       ],
-      "score": 108.285,
-      "hours_old": 18.1
+      "score": 103.333,
+      "hours_old": 40.9
     },
     {
       "title": "OpenFace – A permanent archive for open-source AI models",
       "url": "https://openface.co/",
       "source": "Hacker News",
       "published_at": "2026-12-11T08:57:01+00:00",
-      "points": 831,
+      "points": 979,
       "tags": [
         "hn",
         "q:AI"
       ],
-      "score": 105.467,
-      "hours_old": 14.1
+      "score": 102.138,
+      "hours_old": 36.9
+    },
+    {
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "source": "Hacker News",
+      "published_at": "2026-12-12T06:09:21+00:00",
+      "points": 658,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 101.714,
+      "hours_old": 15.7
     },
     {
       "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
       "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
       "source": "Hacker News",
       "published_at": "2026-12-11T02:39:54+00:00",
-      "points": 917,
+      "points": 968,
       "tags": [
         "hn",
         "q:AI"
       ],
-      "score": 105.315,
-      "hours_old": 20.4
+      "score": 100.403,
+      "hours_old": 43.2
     },
     {
-      "title": "GitLab pushes a prompt injection to every instance",
-      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+      "title": "The abc conjecture [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
       "source": "Hacker News",
-      "published_at": "2026-12-10T20:13:06+00:00",
-      "points": 767,
+      "published_at": "2026-12-12T18:11:14+00:00",
+      "points": 375,
+      "tags": [
+        "hn",
+        "q:OpenAI"
+      ],
+      "score": 96.626,
+      "hours_old": 3.7
+    },
+    {
+      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "source": "Hacker News",
+      "published_at": "2026-12-11T21:12:51+00:00",
+      "points": 492,
       "tags": [
         "hn",
         "q:GPT"
       ],
-      "score": 101.13,
-      "hours_old": 26.9
+      "score": 95.292,
+      "hours_old": 24.7
     },
     {
-      "title": "Qwen-SVG",
-      "url": "https://github.com/QwenLM/Qwen-SVG",
+      "title": "A Statement from Cryptography Researchers",
+      "url": "https://cryptography-letter.ai",
       "source": "Hacker News",
-      "published_at": "2026-12-10T12:50:21+00:00",
-      "points": 749,
+      "published_at": "2026-12-11T13:13:34+00:00",
+      "points": 536,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 94.528,
+      "hours_old": 32.6
+    },
+    {
+      "title": "Cosmopolitan v5.0",
+      "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+      "source": "Hacker News",
+      "published_at": "2026-12-11T23:10:41+00:00",
+      "points": 397,
       "tags": [
         "hn",
         "q:GPT"
       ],
-      "score": 98.943,
-      "hours_old": 34.3
+      "score": 92.694,
+      "hours_old": 22.7
     },
     {
       "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
       "url": "https://twitter.com/echinaceous/status/2130878499208724658",
       "source": "Hacker News",
       "published_at": "2026-12-11T01:58:35+00:00",
-      "points": 513,
+      "points": 532,
       "tags": [
         "hn",
         "q:Anthropic"
       ],
-      "score": 96.776,
-      "hours_old": 21.1
+      "score": 91.608,
+      "hours_old": 43.9
     },
     {
       "title": "Whoops We All Relied on Microsoft and Got Burned Again",
       "url": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/",
       "source": "Hacker News",
       "published_at": "2026-12-11T12:16:48+00:00",
-      "points": 391,
+      "points": 400,
       "tags": [
         "hn",
         "q:GPT"
       ],
-      "score": 95.442,
-      "hours_old": 10.8
+      "score": 90.078,
+      "hours_old": 33.6
     },
     {
-      "title": "Run iOS 27 as an App on Android",
-      "url": "https://github.com/tiann/iDroid",
+      "title": "Ask HN: Technical books for learning AI?",
+      "url": "https://news.ycombinator.com/item?id=50854831",
       "source": "Hacker News",
-      "published_at": "2026-12-10T04:39:10+00:00",
-      "points": 524,
-      "tags": [
-        "hn",
-        "q:GPT"
-      ],
-      "score": 91.75,
-      "hours_old": 42.4
-    },
-    {
-      "title": "A bill to provide for federal oversight of frontier AI [pdf]",
-      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-      "source": "Hacker News",
-      "published_at": "2026-12-10T04:24:35+00:00",
-      "points": 444,
+      "published_at": "2026-12-11T15:57:15+00:00",
+      "points": 344,
       "tags": [
         "hn",
         "q:AI"
       ],
-      "score": 89.304,
-      "hours_old": 42.7
+      "score": 88.827,
+      "hours_old": 29.9
     },
     {
-      "title": "How to Make Real Pixel Art Games with AI",
-      "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
+      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+      "url": "https://github.com/McFredward/TableTop-Beamer",
       "source": "Hacker News",
-      "published_at": "2026-12-11T06:19:26+00:00",
-      "points": 240,
-      "tags": [
-        "hn",
-        "q:AI"
-      ],
-      "score": 86.935,
-      "hours_old": 16.8
-    },
-    {
-      "title": "Pretraining data can play a large role in misalignment",
-      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
-      "source": "Hacker News",
-      "published_at": "2026-12-11T01:42:06+00:00",
-      "points": 246,
-      "tags": [
-        "hn",
-        "q:LLM"
-      ],
-      "score": 86.134,
-      "hours_old": 21.4
-    },
-    {
-      "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
-      "url": "https://github.com/facebookresearch/universal-brain",
-      "source": "Hacker News",
-      "published_at": "2026-12-10T02:39:35+00:00",
-      "points": 336,
+      "published_at": "2026-12-12T17:02:50+00:00",
+      "points": 195,
       "tags": [
         "hn",
         "q:GPT"
       ],
-      "score": 84.856,
-      "hours_old": 44.4
+      "score": 86.943,
+      "hours_old": 4.8
+    },
+    {
+      "title": "Crush v1.0",
+      "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
+      "source": "Hacker News",
+      "published_at": "2026-12-11T18:05:42+00:00",
+      "points": 259,
+      "tags": [
+        "hn",
+        "q:GPT"
+      ],
+      "score": 85.281,
+      "hours_old": 27.8
+    },
+    {
+      "title": "Lean is cool, but have you heard of Dafny?",
+      "url": "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
+      "source": "Hacker News",
+      "published_at": "2026-12-11T17:42:32+00:00",
+      "points": 253,
+      "tags": [
+        "hn",
+        "q:GPT"
+      ],
+      "score": 84.848,
+      "hours_old": 28.2
+    },
+    {
+      "title": "Show HN: Building a peer to peer \"internet\"",
+      "url": "https://github.com/plainprince/pwb",
+      "source": "Hacker News",
+      "published_at": "2026-12-12T10:35:10+00:00",
+      "points": 186,
+      "tags": [
+        "hn",
+        "q:GPT"
+      ],
+      "score": 84.649,
+      "hours_old": 11.3
     },
     {
       "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
       "url": "https://arxiv.org/abs/2509.24372",
       "source": "Hacker News",
       "published_at": "2026-12-11T17:12:56+00:00",
-      "points": 154,
+      "points": 222,
       "tags": [
         "hn",
         "q:LLM"
       ],
-      "score": 83.29,
-      "hours_old": 5.9
+      "score": 82.847,
+      "hours_old": 28.6
     },
     {
-      "title": "Two House bills target open-weight AI with KYC checks and weight-release bans",
-      "url": "https://twitter.com/superalesha/status/2130956967006908910",
+      "title": "How to make real pixel art games with AI",
+      "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
       "source": "Hacker News",
-      "published_at": "2026-12-10T18:59:11+00:00",
-      "points": 212,
+      "published_at": "2026-12-11T06:19:26+00:00",
+      "points": 243,
       "tags": [
         "hn",
         "q:AI"
       ],
-      "score": 82.319,
-      "hours_old": 28.1
+      "score": 81.422,
+      "hours_old": 39.5
+    },
+    {
+      "title": "PostHog got attacked and what we're doing about it",
+      "url": "https://posthog.com/blog/posthog-attack-dec-2026",
+      "source": "Hacker News",
+      "published_at": "2026-12-11T22:46:00+00:00",
+      "points": 181,
+      "tags": [
+        "hn",
+        "q:GPT"
+      ],
+      "score": 81.303,
+      "hours_old": 23.1
+    },
+    {
+      "title": "Pretraining data can play a large role in misalignment",
+      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+      "source": "Hacker News",
+      "published_at": "2026-12-11T01:42:06+00:00",
+      "points": 251,
+      "tags": [
+        "hn",
+        "q:LLM"
+      ],
+      "score": 80.732,
+      "hours_old": 44.2
     },
     {
       "title": "Artex: AI autonomous penetration testing system",
       "url": "https://github.com/BaaRai/ARTEX",
       "source": "Hacker News",
       "published_at": "2026-12-11T00:31:36+00:00",
-      "points": 192,
+      "points": 211,
       "tags": [
         "hn",
         "q:AI"
       ],
-      "score": 82.282,
-      "hours_old": 22.6
+      "score": 77.945,
+      "hours_old": 45.3
     },
     {
-      "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
-      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+      "title": "Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
+      "url": "https://github.com/dadanobel/ptolemy",
       "source": "Hacker News",
-      "published_at": "2026-12-10T00:10:33+00:00",
-      "points": 222,
+      "published_at": "2026-12-12T14:46:13+00:00",
+      "points": 80,
       "tags": [
         "hn",
         "q:GPT"
       ],
-      "score": 78.278,
-      "hours_old": 46.9
+      "score": 73.625,
+      "hours_old": 7.1
+    },
+    {
+      "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+      "url": "https://eraofai.org/",
+      "source": "Hacker News",
+      "published_at": "2026-12-12T01:34:36+00:00",
+      "points": 95,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 72.777,
+      "hours_old": 20.3
+    },
+    {
+      "title": "Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch",
+      "url": "https://github.com/Azzurriii/egron",
+      "source": "Hacker News",
+      "published_at": "2026-12-12T14:06:24+00:00",
+      "points": 76,
+      "tags": [
+        "hn",
+        "q:GPT"
+      ],
+      "score": 72.728,
+      "hours_old": 7.8
     },
     {
       "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
       "url": "https://www.anthropic.com/news/risk-report-updates",
       "source": "Hacker News",
       "published_at": "2026-12-11T09:13:04+00:00",
-      "points": 119,
+      "points": 125,
       "tags": [
         "hn",
         "q:AI"
       ],
-      "score": 77.599,
-      "hours_old": 13.9
+      "score": 72.611,
+      "hours_old": 36.6
     },
     {
-      "title": "Does YC still accept non-AI startups since most of the hype is all about AI?",
-      "url": "https://news.ycombinator.com/item?id=50840177",
+      "title": "Anthropic employees using newfound wealth to build sprawling doomsday compounds",
+      "url": "https://www.the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds",
       "source": "Hacker News",
-      "published_at": "2026-12-10T16:14:23+00:00",
-      "points": 150,
+      "published_at": "2026-12-12T18:43:23+00:00",
+      "points": 52,
       "tags": [
         "hn",
-        "q:AI"
+        "q:Anthropic"
       ],
-      "score": 76.669,
-      "hours_old": 30.9
-    },
-    {
-      "title": "OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost/Task",
-      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-      "source": "Hacker News",
-      "published_at": "2026-12-11T21:12:51+00:00",
-      "points": 90,
-      "tags": [
-        "hn",
-        "q:OpenAI"
-      ],
-      "score": 76.607,
-      "hours_old": 1.9
-    },
-    {
-      "title": "Like Sabine Hossenfelder, I Was Offered Money to Tell You AI Will Kill Us",
-      "url": "https://www.youtube.com/watch?v=claxN4oxDuY",
-      "source": "Hacker News",
-      "published_at": "2026-12-10T18:03:56+00:00",
-      "points": 127,
-      "tags": [
-        "hn",
-        "q:AI"
-      ],
-      "score": 74.742,
-      "hours_old": 29.0
+      "score": 68.494,
+      "hours_old": 3.1
     },
     {
       "title": "A Show HN with 2 points and no comments got 60 cold emails",
       "url": "https://eskibars.github.io/eskibars/HN-50694644/",
       "source": "Hacker News",
       "published_at": "2026-12-11T01:00:30+00:00",
-      "points": 103,
+      "points": 106,
       "tags": [
         "hn",
         "q:GPT"
       ],
-      "score": 73.482,
-      "hours_old": 22.1
+      "score": 68.2,
+      "hours_old": 44.9
     },
     {
-      "title": "macOS Golden Gate appears to send analytics despite Share Mac Analytics disabled",
-      "url": "https://lapcatsoftware.com/articles/2026/12/3.html",
+      "title": "AI is about to bestow income inequality we've never seen before",
+      "url": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
       "source": "Hacker News",
-      "published_at": "2026-12-10T06:51:04+00:00",
-      "points": 135,
-      "tags": [
-        "hn",
-        "q:GPT"
-      ],
-      "score": 72.813,
-      "hours_old": 40.2
-    },
-    {
-      "title": "The x86-64 levels do not match the hardware",
-      "url": "https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/",
-      "source": "Hacker News",
-      "published_at": "2026-12-10T00:43:23+00:00",
-      "points": 138,
-      "tags": [
-        "hn",
-        "q:LLM"
-      ],
-      "score": 71.595,
-      "hours_old": 46.4
-    },
-    {
-      "title": "What 490k people told Anthropic they want from AI",
-      "url": "https://institute.anthropic.com/your-thoughts-on-ai/",
-      "source": "Hacker News",
-      "published_at": "2026-12-10T17:04:23+00:00",
-      "points": 95,
+      "published_at": "2026-12-11T22:36:40+00:00",
+      "points": 66,
       "tags": [
         "hn",
         "q:AI"
       ],
-      "score": 70.343,
-      "hours_old": 30.0
+      "score": 66.847,
+      "hours_old": 23.3
     },
     {
-      "title": "Google Translate Engineer Resigns in Protest of AI Recursive Self Improvement",
-      "url": "https://whyileftgoogle.ai/",
+      "title": "Show HN: No Slop UI",
+      "url": "https://no-slop-ui.dev/",
       "source": "Hacker News",
-      "published_at": "2026-12-10T14:57:43+00:00",
-      "points": 93,
+      "published_at": "2026-12-12T12:34:40+00:00",
+      "points": 47,
       "tags": [
         "hn",
         "q:AI"
       ],
-      "score": 69.512,
-      "hours_old": 32.1
-    },
-    {
-      "title": "Oil Wells Hidden in Plain Sight in L.A",
-      "url": "https://lamag.com/technology/hidden-oil-wells/",
-      "source": "Hacker News",
-      "published_at": "2026-12-10T00:34:37+00:00",
-      "points": 115,
-      "tags": [
-        "hn",
-        "q:LLM"
-      ],
-      "score": 68.949,
-      "hours_old": 46.5
+      "score": 65.528,
+      "hours_old": 9.3
     },
     {
       "title": "Show HN: GitHub Unwrapped – any GitHub profile as an animated story, no login",
       "url": "https://github-unwrapped.netlify.app",
       "source": "Hacker News",
       "published_at": "2026-12-11T15:19:34+00:00",
-      "points": 49,
+      "points": 57,
       "tags": [
         "hn",
         "q:GPT"
       ],
-      "score": 66.495,
-      "hours_old": 7.8
+      "score": 62.945,
+      "hours_old": 30.5
     },
     {
-      "title": "Inside Nvidia and Microsoft's fight against open-weight AI rules",
-      "url": "https://www.politico.com/news/2026/12/10/nvidia-microsoft-tech-execs-against-new-ai-rules-01203888",
+      "title": "Show HN: Lightweight glTF Exports of Microsoft's Rocketbox Avatars for Three.js",
+      "url": "https://github.com/ch-bas/rocketbox-threejs",
       "source": "Hacker News",
-      "published_at": "2026-12-11T03:02:37+00:00",
-      "points": 46,
+      "published_at": "2026-12-12T19:38:48+00:00",
+      "points": 34,
       "tags": [
         "hn",
-        "q:AI"
+        "q:GPT"
       ],
-      "score": 62.532,
-      "hours_old": 20.1
+      "score": 62.738,
+      "hours_old": 2.2
     },
     {
       "title": "Americans Are Getting Poorer, Just in Time for Christmas",
       "url": "https://www.newsweek.com/americans-getting-poorer-just-time-christmas-12816204",
       "source": "Hacker News",
       "published_at": "2026-12-11T18:46:53+00:00",
-      "points": 33,
+      "points": 51,
       "tags": [
         "hn",
         "q:GPT"
       ],
-      "score": 61.795,
-      "hours_old": 4.3
+      "score": 62.233,
+      "hours_old": 27.1
     },
     {
-      "title": "Behind the Curtain: Unsafe AI Houses",
-      "url": "https://www.axios.com/2026/12/10/ai-nsa-safety-offices",
+      "title": "Show HN: Hacker News Power Tools",
+      "url": "https://veeragoni.github.io/hackernews-powertools/",
       "source": "Hacker News",
-      "published_at": "2026-12-10T19:12:12+00:00",
-      "points": 33,
+      "published_at": "2026-12-12T17:58:30+00:00",
+      "points": 31,
       "tags": [
         "hn",
         "q:AI"
       ],
-      "score": 55.901,
-      "hours_old": 27.9
+      "score": 61.027,
+      "hours_old": 3.9
+    },
+    {
+      "title": "Is AI killing Advent of Code? It's half the size it used to be",
+      "url": "https://blog.peng.ly/advent-of-code-is-shrinking/",
+      "source": "Hacker News",
+      "published_at": "2026-12-12T07:46:04+00:00",
+      "points": 29,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 57.544,
+      "hours_old": 14.1
+    },
+    {
+      "title": "Inside Nvidia and Microsoft's fight against open-weight AI rules",
+      "url": "https://www.politico.com/news/2026/12/10/nvidia-microsoft-tech-execs-against-new-ai-rules-01203888",
+      "source": "Hacker News",
+      "published_at": "2026-12-11T03:02:37+00:00",
+      "points": 47,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 57.144,
+      "hours_old": 42.8
+    },
+    {
+      "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
+      "url": "https://github.com/tuct/alpstuga-esphome",
+      "source": "Hacker News",
+      "published_at": "2026-12-12T18:35:46+00:00",
+      "points": 20,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 55.106,
+      "hours_old": 3.3
+    },
+    {
+      "title": "OpenAI Misses Product Revenue Goal by 42%, Report Says",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says",
+      "source": "Hacker News",
+      "published_at": "2026-12-12T05:36:53+00:00",
+      "points": 25,
+      "tags": [
+        "hn",
+        "q:OpenAI"
+      ],
+      "score": 54.942,
+      "hours_old": 16.3
+    },
+    {
+      "title": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
+      "url": "https://rdui.app",
+      "source": "Hacker News",
+      "published_at": "2026-12-12T03:38:42+00:00",
+      "points": 21,
+      "tags": [
+        "hn",
+        "q:GPT"
+      ],
+      "score": 52.039,
+      "hours_old": 18.2
     },
     {
       "title": "Character.ai to sell 21M chat histories in bankruptcy",
@@ -441,34 +519,116 @@
         "hn",
         "q:AI"
       ],
-      "score": 54.548,
-      "hours_old": 15.6
+      "score": 48.856,
+      "hours_old": 38.3
     },
     {
-      "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
-      "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
-      "source": "Hacker News",
-      "published_at": "2026-12-10T14:25:32+00:00",
-      "points": 32,
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-12T20:50:56+00:00",
+      "points": 0,
       "tags": [
-        "hn",
-        "q:GPT"
+        "news"
       ],
-      "score": 54.276,
-      "hours_old": 32.7
+      "score": 11.746,
+      "hours_old": 1.0
     },
     {
-      "title": "Why Nvidia's Business Interests Align with Open-Source AI (Eric S. Raymond)",
-      "url": "https://twitter.com/esrtweet/status/2130063069682290955",
-      "source": "Hacker News",
-      "published_at": "2026-12-10T05:53:06+00:00",
-      "points": 21,
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "source": "The Verge AI",
+      "published_at": "2026-12-12T19:13:02+00:00",
+      "points": 0,
       "tags": [
-        "hn",
-        "q:AI"
+        "news"
       ],
-      "score": 46.291,
-      "hours_old": 41.2
+      "score": 11.338,
+      "hours_old": 2.6
+    },
+    {
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-12T18:00:00+00:00",
+      "points": 0,
+      "tags": [
+        "news"
+      ],
+      "score": 11.034,
+      "hours_old": 3.9
+    },
+    {
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-12T17:27:55+00:00",
+      "points": 0,
+      "tags": [
+        "news"
+      ],
+      "score": 10.9,
+      "hours_old": 4.4
+    },
+    {
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "source": "The Verge AI",
+      "published_at": "2026-12-12T17:24:57+00:00",
+      "points": 0,
+      "tags": [
+        "news"
+      ],
+      "score": 10.888,
+      "hours_old": 4.4
+    },
+    {
+      "title": "AI fan films have none of their low-budget predecessors’ human charm",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "source": "The Verge AI",
+      "published_at": "2026-12-12T12:00:00+00:00",
+      "points": 0,
+      "tags": [
+        "news"
+      ],
+      "score": 9.534,
+      "hours_old": 9.9
+    },
+    {
+      "title": "Thinking Machines Releases Inkling 2 Mini Base, a 26.4B Open Base Model",
+      "url": "https://www.marktechpost.com/2026/12/11/thinking-machines-inkling-2-mini-base/",
+      "source": "MarkTechPost",
+      "published_at": "2026-12-12T00:56:45+00:00",
+      "points": 0,
+      "tags": [
+        "news"
+      ],
+      "score": 6.77,
+      "hours_old": 20.9
+    },
+    {
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-12T00:11:21+00:00",
+      "points": 0,
+      "tags": [
+        "news"
+      ],
+      "score": 6.581,
+      "hours_old": 21.7
+    },
+    {
+      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "source": "The Verge AI",
+      "published_at": "2026-12-11T23:13:05+00:00",
+      "points": 0,
+      "tags": [
+        "news"
+      ],
+      "score": 6.338,
+      "hours_old": 22.6
     },
     {
       "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
@@ -479,8 +639,8 @@
       "tags": [
         "news"
       ],
-      "score": 11.463,
-      "hours_old": 2.1
+      "score": 5.771,
+      "hours_old": 24.9
     },
     {
       "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
@@ -491,8 +651,8 @@
       "tags": [
         "news"
       ],
-      "score": 10.975,
-      "hours_old": 4.1
+      "score": 5.284,
+      "hours_old": 26.9
     },
     {
       "title": "Why dim software factories are the way forward",
@@ -503,8 +663,8 @@
       "tags": [
         "news"
       ],
-      "score": 10.822,
-      "hours_old": 4.7
+      "score": 5.13,
+      "hours_old": 27.5
     },
     {
       "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
@@ -515,8 +675,8 @@
       "tags": [
         "news"
       ],
-      "score": 10.269,
-      "hours_old": 6.9
+      "score": 4.577,
+      "hours_old": 29.7
     },
     {
       "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
@@ -527,8 +687,8 @@
       "tags": [
         "news"
       ],
-      "score": 10.247,
-      "hours_old": 7.0
+      "score": 4.555,
+      "hours_old": 29.8
     },
     {
       "title": "Jensen Huang had another bad day in Congress",
@@ -539,8 +699,8 @@
       "tags": [
         "news"
       ],
-      "score": 10.223,
-      "hours_old": 7.1
+      "score": 4.531,
+      "hours_old": 29.9
     },
     {
       "title": "The minimalist phones are starting to figure it out",
@@ -551,8 +711,8 @@
       "tags": [
         "news"
       ],
-      "score": 9.975,
-      "hours_old": 8.1
+      "score": 4.284,
+      "hours_old": 30.9
     },
     {
       "title": "Easing power grid congestion",
@@ -563,8 +723,8 @@
       "tags": [
         "news"
       ],
-      "score": 9.974,
-      "hours_old": 8.1
+      "score": 4.282,
+      "hours_old": 30.9
     },
     {
       "title": "Meta’s Muse Charm is a little too cute",
@@ -575,8 +735,8 @@
       "tags": [
         "news"
       ],
-      "score": 9.475,
-      "hours_old": 10.1
+      "score": 3.784,
+      "hours_old": 32.9
     },
     {
       "title": "Elizabeth Warren is sharpening her knives for the AI industry",
@@ -587,8 +747,8 @@
       "tags": [
         "news"
       ],
-      "score": 9.475,
-      "hours_old": 10.1
+      "score": 3.784,
+      "hours_old": 32.9
     },
     {
       "title": "Zyphra Releases ZAYA1.5-8B-Diffusion: A Self-Speculative MoE Diffusion LLM With 1.3B Active Parameters and Up to 2.1x Faster Decoding",
@@ -599,164 +759,8 @@
       "tags": [
         "news"
       ],
-      "score": 9.237,
-      "hours_old": 11.1
-    },
-    {
-      "title": "After outcry, Chamberlain decides it doesn’t own your data",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
-      "source": "The Verge AI",
-      "published_at": "2026-12-11T09:07:13+00:00",
-      "points": 0,
-      "tags": [
-        "news"
-      ],
-      "score": 8.505,
-      "hours_old": 14.0
-    },
-    {
-      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-11T07:41:20+00:00",
-      "points": 0,
-      "tags": [
-        "news"
-      ],
-      "score": 8.148,
-      "hours_old": 15.4
-    },
-    {
-      "title": "Sakana AI AutoSim Turns Physical Data Into Executable Simulation Code",
-      "url": "https://www.marktechpost.com/2026/12/10/sakana-ai-autosim-agents-write-simulators-from-data/",
-      "source": "MarkTechPost",
-      "published_at": "2026-12-11T03:32:19+00:00",
-      "points": 0,
-      "tags": [
-        "news"
-      ],
-      "score": 7.11,
-      "hours_old": 19.6
-    },
-    {
-      "title": "Nvidia’s stock gives back its Huang bump entirely",
-      "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-11T00:55:42+00:00",
-      "points": 0,
-      "tags": [
-        "news"
-      ],
-      "score": 6.457,
-      "hours_old": 22.2
-    },
-    {
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "source": "OpenAI Blog",
-      "published_at": "2026-12-11T00:00:00+00:00",
-      "points": 0,
-      "tags": [
-        "news"
-      ],
-      "score": 6.225,
-      "hours_old": 23.1
-    },
-    {
-      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-      "url": "https://huggingface.co/blog/training-swarms-part-2",
-      "source": "Hugging Face Blog",
-      "published_at": "2026-12-11T00:00:00+00:00",
-      "points": 0,
-      "tags": [
-        "news"
-      ],
-      "score": 6.225,
-      "hours_old": 23.1
-    },
-    {
-      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-      "url": "https://huggingface.co/blog/hf-s3ream",
-      "source": "Hugging Face Blog",
-      "published_at": "2026-12-11T00:00:00+00:00",
-      "points": 0,
-      "tags": [
-        "news"
-      ],
-      "score": 6.225,
-      "hours_old": 23.1
-    },
-    {
-      "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
-      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-      "source": "The Verge AI",
-      "published_at": "2026-12-10T21:59:56+00:00",
-      "points": 0,
-      "tags": [
-        "news"
-      ],
-      "score": 5.725,
-      "hours_old": 25.1
-    },
-    {
-      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-      "source": "The Verge AI",
-      "published_at": "2026-12-10T21:28:16+00:00",
-      "points": 0,
-      "tags": [
-        "news"
-      ],
-      "score": 5.593,
-      "hours_old": 25.6
-    },
-    {
-      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-10T21:20:03+00:00",
-      "points": 0,
-      "tags": [
-        "news"
-      ],
-      "score": 5.559,
-      "hours_old": 25.8
-    },
-    {
-      "title": "Google engineer resigns over ‘reckless pace of AI development’",
-      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-10T21:14:59+00:00",
-      "points": 0,
-      "tags": [
-        "news"
-      ],
-      "score": 5.538,
-      "hours_old": 25.8
-    },
-    {
-      "title": "Google’s new Gemini transcription models are built right into the app",
-      "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-      "source": "The Verge AI",
-      "published_at": "2026-12-10T19:29:32+00:00",
-      "points": 0,
-      "tags": [
-        "news"
-      ],
-      "score": 5.098,
-      "hours_old": 27.6
-    },
-    {
-      "title": "The Open Data Behind Nemotron Models",
-      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-      "source": "Hugging Face Blog",
-      "published_at": "2026-12-10T19:15:09+00:00",
-      "points": 0,
-      "tags": [
-        "news"
-      ],
-      "score": 5.038,
-      "hours_old": 27.8
+      "score": 3.545,
+      "hours_old": 33.8
     }
   ]
 }
