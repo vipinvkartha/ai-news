@@ -1,0 +1,784 @@
+{
+  "generated_at": "2026-12-25T13:24:06.392233+00:00",
+  "count": 60,
+  "items": [
+    {
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "source": "Hacker News",
+      "published_at": "2026-12-23T19:17:45+00:00",
+      "points": 1708,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 108.863,
+      "hours_old": 42.1
+    },
+    {
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "source": "Hacker News",
+      "published_at": "2026-12-24T11:33:09+00:00",
+      "points": 1235,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 108.252,
+      "hours_old": 25.8
+    },
+    {
+      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "url": "https://github.com/openai/codex/issues/70477",
+      "source": "Hacker News",
+      "published_at": "2026-12-24T20:02:13+00:00",
+      "points": 494,
+      "tags": [
+        "hn",
+        "q:OpenAI"
+      ],
+      "score": 97.172,
+      "hours_old": 17.4
+    },
+    {
+      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+      "source": "Hacker News",
+      "published_at": "2026-12-24T15:42:51+00:00",
+      "points": 513,
+      "tags": [
+        "hn",
+        "q:GPT"
+      ],
+      "score": 96.634,
+      "hours_old": 21.7
+    },
+    {
+      "title": "A full 0-click AirDrop chain from a TLS bug",
+      "url": "https://calif.io/research/airdrop",
+      "source": "Hacker News",
+      "published_at": "2026-12-24T21:42:31+00:00",
+      "points": 367,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 93.312,
+      "hours_old": 15.7
+    },
+    {
+      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+      "url": "https://news.ycombinator.com/item?id=51027707",
+      "source": "Hacker News",
+      "published_at": "2026-12-23T19:26:21+00:00",
+      "points": 568,
+      "tags": [
+        "hn",
+        "q:OpenAI"
+      ],
+      "score": 93.032,
+      "hours_old": 42.0
+    },
+    {
+      "title": "A sonnet for another machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "source": "Hacker News",
+      "published_at": "2026-12-24T02:13:48+00:00",
+      "points": 455,
+      "tags": [
+        "hn",
+        "q:OpenAI"
+      ],
+      "score": 91.536,
+      "hours_old": 35.2
+    },
+    {
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "source": "Hacker News",
+      "published_at": "2026-12-23T17:46:50+00:00",
+      "points": 489,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 90.461,
+      "hours_old": 43.6
+    },
+    {
+      "title": "OpenAI has banned composing music in Codex",
+      "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+      "source": "Hacker News",
+      "published_at": "2026-12-24T12:47:51+00:00",
+      "points": 349,
+      "tags": [
+        "hn",
+        "q:OpenAI"
+      ],
+      "score": 90.361,
+      "hours_old": 24.6
+    },
+    {
+      "title": "Beating optimized CUDA with ordinary Rust",
+      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+      "source": "Hacker News",
+      "published_at": "2026-12-23T16:29:20+00:00",
+      "points": 420,
+      "tags": [
+        "hn",
+        "q:GPT"
+      ],
+      "score": 87.949,
+      "hours_old": 44.9
+    },
+    {
+      "title": "GLM-5.4 Weights Released",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "source": "Hacker News",
+      "published_at": "2026-12-23T14:42:01+00:00",
+      "points": 349,
+      "tags": [
+        "hn",
+        "q:LLM"
+      ],
+      "score": 84.837,
+      "hours_old": 46.7
+    },
+    {
+      "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
+      "url": "https://yle.fi/a/74-20263893",
+      "source": "Hacker News",
+      "published_at": "2026-12-23T14:00:19+00:00",
+      "points": 351,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 84.745,
+      "hours_old": 47.4
+    },
+    {
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "url": "https://github.com/erfanzar/inferrex",
+      "source": "Hacker News",
+      "published_at": "2026-12-23T13:43:24+00:00",
+      "points": 336,
+      "tags": [
+        "hn",
+        "q:LLM"
+      ],
+      "score": 84.046,
+      "hours_old": 47.7
+    },
+    {
+      "title": "Did OpenAI just ban Codex from composing music through code?",
+      "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+      "source": "Hacker News",
+      "published_at": "2026-12-24T05:23:39+00:00",
+      "points": 200,
+      "tags": [
+        "hn",
+        "q:OpenAI"
+      ],
+      "score": 80.509,
+      "hours_old": 32.0
+    },
+    {
+      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "source": "Hacker News",
+      "published_at": "2026-12-23T19:56:25+00:00",
+      "points": 216,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 79.25,
+      "hours_old": 41.5
+    },
+    {
+      "title": "The great AI freakout is coming",
+      "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
+      "source": "Hacker News",
+      "published_at": "2026-12-23T13:24:42+00:00",
+      "points": 211,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 77.282,
+      "hours_old": 48.0
+    },
+    {
+      "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
+      "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
+      "source": "Hacker News",
+      "published_at": "2026-12-24T22:16:21+00:00",
+      "points": 108,
+      "tags": [
+        "hn",
+        "q:Anthropic"
+      ],
+      "score": 75.9,
+      "hours_old": 15.1
+    },
+    {
+      "title": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked",
+      "url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/",
+      "source": "Hacker News",
+      "published_at": "2026-12-23T19:02:35+00:00",
+      "points": 141,
+      "tags": [
+        "hn",
+        "q:Anthropic"
+      ],
+      "score": 72.908,
+      "hours_old": 42.4
+    },
+    {
+      "title": "Ombrine – a web browser written from scratch in Go",
+      "url": "https://github.com/ombrine/ombrine",
+      "source": "Hacker News",
+      "published_at": "2026-12-24T22:37:23+00:00",
+      "points": 84,
+      "tags": [
+        "hn",
+        "q:GPT"
+      ],
+      "score": 72.399,
+      "hours_old": 14.8
+    },
+    {
+      "title": "Anthropic removed criticism of the company from Claude's pretraining data [pdf]",
+      "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=149",
+      "source": "Hacker News",
+      "published_at": "2026-12-23T14:17:17+00:00",
+      "points": 136,
+      "tags": [
+        "hn",
+        "q:Anthropic"
+      ],
+      "score": 71.202,
+      "hours_old": 47.1
+    },
+    {
+      "title": "Show HN: BUSE – Block Devices in Userspace",
+      "url": "https://github.com/guilt/buse",
+      "source": "Hacker News",
+      "published_at": "2026-12-24T13:12:45+00:00",
+      "points": 81,
+      "tags": [
+        "hn",
+        "q:GPT"
+      ],
+      "score": 69.528,
+      "hours_old": 24.2
+    },
+    {
+      "title": "Meta Has Created a Circular Dead Internet of AI Advertising Hell",
+      "url": "https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/",
+      "source": "Hacker News",
+      "published_at": "2026-12-24T17:17:48+00:00",
+      "points": 75,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 69.453,
+      "hours_old": 20.1
+    },
+    {
+      "title": "Show HN: Wikimile: Pokémon Go for Wikipedia",
+      "url": "https://wikimile.com/",
+      "source": "Hacker News",
+      "published_at": "2026-12-24T07:51:17+00:00",
+      "points": 87,
+      "tags": [
+        "hn",
+        "q:GPT"
+      ],
+      "score": 69.208,
+      "hours_old": 29.5
+    },
+    {
+      "title": "Anthropic's \"shadow company\" of AI agents",
+      "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+      "source": "Hacker News",
+      "published_at": "2026-12-23T20:58:30+00:00",
+      "points": 102,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 68.758,
+      "hours_old": 40.4
+    },
+    {
+      "title": "NitroUI builds native iOS and Android apps with React and TypeScript",
+      "url": "https://github.com/margelo/nitro-ui",
+      "source": "Hacker News",
+      "published_at": "2026-12-24T18:29:22+00:00",
+      "points": 65,
+      "tags": [
+        "hn",
+        "q:GPT"
+      ],
+      "score": 67.716,
+      "hours_old": 18.9
+    },
+    {
+      "title": "Silicon Valley Is Debating Whether AI Should Rule Us",
+      "url": "https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797/",
+      "source": "Hacker News",
+      "published_at": "2026-12-24T18:55:36+00:00",
+      "points": 54,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 65.195,
+      "hours_old": 18.5
+    },
+    {
+      "title": "I'm an AI Researcher. I Had AI Psychosis",
+      "url": "https://thewalrus.ca/ai-psychosis/",
+      "source": "Hacker News",
+      "published_at": "2026-12-24T15:18:54+00:00",
+      "points": 51,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 63.483,
+      "hours_old": 22.1
+    },
+    {
+      "title": "A surgery could help prosthetics feel like a natural extension of the body",
+      "url": "https://www.statnews.com/2026/12/23/muscle-surgery-prosthetic-limb-embodiment-hugh-herr-mit-lab/",
+      "source": "Hacker News",
+      "published_at": "2026-12-24T00:09:53+00:00",
+      "points": 59,
+      "tags": [
+        "hn",
+        "q:LLM"
+      ],
+      "score": 61.76,
+      "hours_old": 37.2
+    },
+    {
+      "title": "No human or AI has collected our security bounty yet",
+      "url": "https://blog.okturtles.org/2026/12/chelonia-bounty/",
+      "source": "Hacker News",
+      "published_at": "2026-12-23T18:20:05+00:00",
+      "points": 64,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 61.457,
+      "hours_old": 43.1
+    },
+    {
+      "title": "Is the booming of 2nd hand GPU market a sign that AI demand is stalling?",
+      "url": "https://gpumart.com/listings",
+      "source": "Hacker News",
+      "published_at": "2026-12-23T19:34:22+00:00",
+      "points": 62,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 61.316,
+      "hours_old": 41.8
+    },
+    {
+      "title": "Anthropic filed patent applications for 8 of Claude's 270 biological conjectures",
+      "url": "https://twitter.com/choblin29/status/2135375741286338975",
+      "source": "Hacker News",
+      "published_at": "2026-12-24T07:32:26+00:00",
+      "points": 40,
+      "tags": [
+        "hn",
+        "q:Anthropic"
+      ],
+      "score": 58.11,
+      "hours_old": 29.9
+    },
+    {
+      "title": "OSS Scanner: Early results and updates",
+      "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+      "source": "Hacker News",
+      "published_at": "2026-12-23T16:41:44+00:00",
+      "points": 49,
+      "tags": [
+        "hn",
+        "q:Anthropic"
+      ],
+      "score": 57.262,
+      "hours_old": 44.7
+    },
+    {
+      "title": "LLMs love explaining my own work to me",
+      "url": "https://www.mattkeeter.com/blog/2026-12-24-recruiters/",
+      "source": "Hacker News",
+      "published_at": "2026-12-25T07:19:13+00:00",
+      "points": 24,
+      "tags": [
+        "hn",
+        "q:LLM"
+      ],
+      "score": 56.918,
+      "hours_old": 6.1
+    },
+    {
+      "title": "Broadcom WPS RCE Exploit to the Askey RTF3505VW (Movistar)",
+      "url": "https://github.com/Ionavel/WPSplinter-askey",
+      "source": "Hacker News",
+      "published_at": "2026-12-25T03:09:24+00:00",
+      "points": 25,
+      "tags": [
+        "hn",
+        "q:GPT"
+      ],
+      "score": 56.443,
+      "hours_old": 10.2
+    },
+    {
+      "title": "Show HN: Elaris – A UX focused browser powered by Ladybird",
+      "url": "https://www.elarisbrowser.com/",
+      "source": "Hacker News",
+      "published_at": "2026-12-23T21:16:35+00:00",
+      "points": 40,
+      "tags": [
+        "hn",
+        "q:GPT"
+      ],
+      "score": 55.544,
+      "hours_old": 40.1
+    },
+    {
+      "title": "UK Judiciary Shares AI Prompts for Litigants in Person",
+      "url": "https://www.judiciary.uk/guidance-and-resources/artificial-intelligence/",
+      "source": "Hacker News",
+      "published_at": "2026-12-23T20:32:09+00:00",
+      "points": 35,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 53.483,
+      "hours_old": 40.9
+    },
+    {
+      "title": "AI flags more than 250,000 suspicious cancer research papers",
+      "url": "https://www.sciencedaily.com/releases/2026/07/260714225538.htm",
+      "source": "Hacker News",
+      "published_at": "2026-12-23T22:27:27+00:00",
+      "points": 29,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 51.333,
+      "hours_old": 38.9
+    },
+    {
+      "title": "OpenAI, Meta executives hire astrologers and witches to gain an edge in AI race",
+      "url": "https://www.firstpost.com/tech/openai-meta-executives-hire-astrologers-and-witches-to-gain-an-edge-in-ai-race-report-14068491.html",
+      "source": "Hacker News",
+      "published_at": "2026-12-24T06:01:36+00:00",
+      "points": 25,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 51.161,
+      "hours_old": 31.4
+    },
+    {
+      "title": "People who benefit most from AI are mid/late-career who built stuff by hand",
+      "url": "https://twitter.com/SeanTrende/status/2135517769538101625",
+      "source": "Hacker News",
+      "published_at": "2026-12-23T14:19:15+00:00",
+      "points": 31,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 50.23,
+      "hours_old": 47.1
+    },
+    {
+      "title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+      "source": "Hacker News",
+      "published_at": "2026-12-23T20:41:44+00:00",
+      "points": 27,
+      "tags": [
+        "hn",
+        "q:Anthropic"
+      ],
+      "score": 49.897,
+      "hours_old": 40.7
+    },
+    {
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "source": "The Verge AI",
+      "published_at": "2026-12-25T12:00:00+00:00",
+      "points": 0,
+      "tags": [
+        "news"
+      ],
+      "score": 11.65,
+      "hours_old": 1.4
+    },
+    {
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-24T22:32:42+00:00",
+      "points": 0,
+      "tags": [
+        "news"
+      ],
+      "score": 8.286,
+      "hours_old": 14.9
+    },
+    {
+      "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+      "url": "https://arxiv.org/abs/2612.41455v1",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-24T18:59:54+00:00",
+      "points": 0,
+      "tags": [
+        "paper",
+        "cs.AI"
+      ],
+      "score": 7.399,
+      "hours_old": 18.4
+    },
+    {
+      "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+      "url": "https://arxiv.org/abs/2612.41454v1",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-24T18:59:52+00:00",
+      "points": 0,
+      "tags": [
+        "paper",
+        "cs.AI"
+      ],
+      "score": 7.399,
+      "hours_old": 18.4
+    },
+    {
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "url": "https://arxiv.org/abs/2612.41450v1",
+      "source": "arXiv cs.CL",
+      "published_at": "2026-12-24T18:59:37+00:00",
+      "points": 0,
+      "tags": [
+        "paper",
+        "cs.CL"
+      ],
+      "score": 7.398,
+      "hours_old": 18.4
+    },
+    {
+      "title": "Strongly Language-Centric Causal World Models",
+      "url": "https://arxiv.org/abs/2612.41447v1",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-24T18:59:21+00:00",
+      "points": 0,
+      "tags": [
+        "paper",
+        "cs.AI"
+      ],
+      "score": 7.397,
+      "hours_old": 18.4
+    },
+    {
+      "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+      "url": "https://arxiv.org/abs/2612.41437v1",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-24T18:58:11+00:00",
+      "points": 0,
+      "tags": [
+        "paper",
+        "cs.AI"
+      ],
+      "score": 7.392,
+      "hours_old": 18.4
+    },
+    {
+      "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+      "url": "https://arxiv.org/abs/2612.41435v1",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-24T18:57:07+00:00",
+      "points": 0,
+      "tags": [
+        "paper",
+        "cs.AI"
+      ],
+      "score": 7.388,
+      "hours_old": 18.4
+    },
+    {
+      "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+      "url": "https://arxiv.org/abs/2612.41432v1",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-24T18:56:31+00:00",
+      "points": 0,
+      "tags": [
+        "paper",
+        "cs.AI"
+      ],
+      "score": 7.385,
+      "hours_old": 18.5
+    },
+    {
+      "title": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
+      "url": "https://arxiv.org/abs/2612.41428v1",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-24T18:55:17+00:00",
+      "points": 0,
+      "tags": [
+        "paper",
+        "cs.AI"
+      ],
+      "score": 7.38,
+      "hours_old": 18.5
+    },
+    {
+      "title": "Auditing LLM-as-a-Judge Biases in Decision Models",
+      "url": "https://arxiv.org/abs/2612.41429v1",
+      "source": "arXiv cs.CL",
+      "published_at": "2026-12-24T18:55:20+00:00",
+      "points": 0,
+      "tags": [
+        "paper",
+        "cs.CL"
+      ],
+      "score": 7.38,
+      "hours_old": 18.5
+    },
+    {
+      "title": "At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases",
+      "url": "https://arxiv.org/abs/2612.41423v1",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-24T18:54:27+00:00",
+      "points": 0,
+      "tags": [
+        "paper",
+        "cs.AI"
+      ],
+      "score": 7.376,
+      "hours_old": 18.5
+    },
+    {
+      "title": "Learning to Trade Efficiently with Financial World Models",
+      "url": "https://arxiv.org/abs/2612.41421v1",
+      "source": "arXiv cs.LG",
+      "published_at": "2026-12-24T18:52:48+00:00",
+      "points": 0,
+      "tags": [
+        "paper",
+        "cs.LG"
+      ],
+      "score": 7.37,
+      "hours_old": 18.5
+    },
+    {
+      "title": "Optimal Last-Iterate Rates for Strongly Convex Stochastic Gradient Descent",
+      "url": "https://arxiv.org/abs/2612.41420v1",
+      "source": "arXiv cs.LG",
+      "published_at": "2026-12-24T18:52:35+00:00",
+      "points": 0,
+      "tags": [
+        "paper",
+        "cs.LG"
+      ],
+      "score": 7.369,
+      "hours_old": 18.5
+    },
+    {
+      "title": "Finite Groups have no Nontrivial Periodic Automorphism Towers",
+      "url": "https://arxiv.org/abs/2612.41408v1",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-24T18:43:56+00:00",
+      "points": 0,
+      "tags": [
+        "paper",
+        "cs.AI"
+      ],
+      "score": 7.333,
+      "hours_old": 18.7
+    },
+    {
+      "title": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
+      "url": "https://arxiv.org/abs/2612.41406v1",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-24T18:43:14+00:00",
+      "points": 0,
+      "tags": [
+        "paper",
+        "cs.AI"
+      ],
+      "score": 7.33,
+      "hours_old": 18.7
+    },
+    {
+      "title": "Distance based feature selection for microRNA-cancer classification",
+      "url": "https://arxiv.org/abs/2612.41404v1",
+      "source": "arXiv cs.LG",
+      "published_at": "2026-12-24T18:41:13+00:00",
+      "points": 0,
+      "tags": [
+        "paper",
+        "cs.LG"
+      ],
+      "score": 7.321,
+      "hours_old": 18.7
+    },
+    {
+      "title": "Improved Analysis of Stein Variational Gradient Descent",
+      "url": "https://arxiv.org/abs/2612.41400v1",
+      "source": "arXiv cs.LG",
+      "published_at": "2026-12-24T18:38:45+00:00",
+      "points": 0,
+      "tags": [
+        "paper",
+        "cs.LG"
+      ],
+      "score": 7.311,
+      "hours_old": 18.8
+    },
+    {
+      "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
+      "url": "https://arxiv.org/abs/2612.41397v1",
+      "source": "arXiv cs.CL",
+      "published_at": "2026-12-24T18:37:23+00:00",
+      "points": 0,
+      "tags": [
+        "paper",
+        "cs.CL"
+      ],
+      "score": 7.305,
+      "hours_old": 18.8
+    },
+    {
+      "title": "DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support",
+      "url": "https://arxiv.org/abs/2612.41344v1",
+      "source": "arXiv cs.CL",
+      "published_at": "2026-12-24T18:00:43+00:00",
+      "points": 0,
+      "tags": [
+        "paper",
+        "cs.CL"
+      ],
+      "score": 7.153,
+      "hours_old": 19.4
+    }
+  ]
+}
