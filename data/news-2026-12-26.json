@@ -1,0 +1,782 @@
+{
+  "generated_at": "2026-12-26T12:42:36.378382+00:00",
+  "count": 60,
+  "items": [
+    {
+      "title": "Ask HN: What fiction books have you been reading in 2026?",
+      "url": "https://news.ycombinator.com/item?id=51053147",
+      "source": "Hacker News",
+      "published_at": "2026-12-25T19:53:20+00:00",
+      "points": 472,
+      "tags": [
+        "hn",
+        "q:LLM"
+      ],
+      "score": 96.652,
+      "hours_old": 16.8
+    },
+    {
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "source": "Hacker News",
+      "published_at": "2026-12-25T19:58:31+00:00",
+      "points": 410,
+      "tags": [
+        "hn",
+        "q:Anthropic"
+      ],
+      "score": 94.646,
+      "hours_old": 16.7
+    },
+    {
+      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "url": "https://github.com/openai/codex/issues/70477",
+      "source": "Hacker News",
+      "published_at": "2026-12-24T20:02:13+00:00",
+      "points": 523,
+      "tags": [
+        "hn",
+        "q:OpenAI"
+      ],
+      "score": 92.166,
+      "hours_old": 40.7
+    },
+    {
+      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+      "source": "Hacker News",
+      "published_at": "2026-12-24T15:42:51+00:00",
+      "points": 552,
+      "tags": [
+        "hn",
+        "q:GPT"
+      ],
+      "score": 91.862,
+      "hours_old": 45.0
+    },
+    {
+      "title": "A full 0-click AirDrop chain from a TLS bug",
+      "url": "https://calif.io/research/airdrop",
+      "source": "Hacker News",
+      "published_at": "2026-12-24T21:42:31+00:00",
+      "points": 446,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 90.291,
+      "hours_old": 39.0
+    },
+    {
+      "title": "Evil Attractor States in LLMs",
+      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "source": "Hacker News",
+      "published_at": "2026-12-25T23:17:07+00:00",
+      "points": 221,
+      "tags": [
+        "hn",
+        "q:LLM"
+      ],
+      "score": 86.588,
+      "hours_old": 13.4
+    },
+    {
+      "title": "OpenAI has banned composing music in Codex",
+      "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+      "source": "Hacker News",
+      "published_at": "2026-12-24T12:47:51+00:00",
+      "points": 358,
+      "tags": [
+        "hn",
+        "q:OpenAI"
+      ],
+      "score": 84.9,
+      "hours_old": 47.9
+    },
+    {
+      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "url": "https://github.com/daedlock/hyperbox",
+      "source": "Hacker News",
+      "published_at": "2026-12-25T20:26:59+00:00",
+      "points": 194,
+      "tags": [
+        "hn",
+        "q:GPT"
+      ],
+      "score": 84.008,
+      "hours_old": 16.3
+    },
+    {
+      "title": "C-Portify: USB-B to USB-C conversion kit",
+      "url": "https://github.com/1c3d1v3r/C-Portify",
+      "source": "Hacker News",
+      "published_at": "2026-12-25T09:12:35+00:00",
+      "points": 234,
+      "tags": [
+        "hn",
+        "q:GPT"
+      ],
+      "score": 83.89,
+      "hours_old": 27.5
+    },
+    {
+      "title": "Hy4.1 Flash",
+      "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+      "source": "Hacker News",
+      "published_at": "2026-12-25T19:50:33+00:00",
+      "points": 180,
+      "tags": [
+        "hn",
+        "q:GPT"
+      ],
+      "score": 82.782,
+      "hours_old": 16.9
+    },
+    {
+      "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
+      "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
+      "source": "Hacker News",
+      "published_at": "2026-12-25T14:05:26+00:00",
+      "points": 197,
+      "tags": [
+        "hn",
+        "q:GPT"
+      ],
+      "score": 82.639,
+      "hours_old": 22.6
+    },
+    {
+      "title": "Jev 1.16",
+      "url": "https://typesafe.ai/blog/jev-1-16",
+      "source": "Hacker News",
+      "published_at": "2026-12-25T19:15:02+00:00",
+      "points": 172,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 81.981,
+      "hours_old": 17.5
+    },
+    {
+      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+      "source": "Hacker News",
+      "published_at": "2026-12-26T06:21:09+00:00",
+      "points": 87,
+      "tags": [
+        "hn",
+        "q:LLM"
+      ],
+      "score": 75.005,
+      "hours_old": 6.4
+    },
+    {
+      "title": "Loyal Puli 1.5",
+      "url": "https://loyal.ai/puli1.5",
+      "source": "Hacker News",
+      "published_at": "2026-12-24T13:33:24+00:00",
+      "points": 149,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 72.5,
+      "hours_old": 47.2
+    },
+    {
+      "title": "/visualize (open-source skill to visualize anything)",
+      "url": "https://aaryan1524.github.io/Visualize/",
+      "source": "Hacker News",
+      "published_at": "2026-12-25T21:11:10+00:00",
+      "points": 85,
+      "tags": [
+        "hn",
+        "q:GPT"
+      ],
+      "score": 72.382,
+      "hours_old": 15.5
+    },
+    {
+      "title": "Show HN: Rejigged - New Designs from Technic sets you already own",
+      "url": "https://rejigged.app/",
+      "source": "Hacker News",
+      "published_at": "2026-12-25T16:49:28+00:00",
+      "points": 85,
+      "tags": [
+        "hn",
+        "q:GPT"
+      ],
+      "score": 71.291,
+      "hours_old": 19.9
+    },
+    {
+      "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
+      "url": "https://github.com/italianconcerto/roguelm",
+      "source": "Hacker News",
+      "published_at": "2026-12-25T17:48:18+00:00",
+      "points": 83,
+      "tags": [
+        "hn",
+        "q:GPT"
+      ],
+      "score": 71.197,
+      "hours_old": 18.9
+    },
+    {
+      "title": "Show HN: Open-source Pixel Art games harness",
+      "url": "https://pixelart.studio/",
+      "source": "Hacker News",
+      "published_at": "2026-12-25T11:34:31+00:00",
+      "points": 92,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 71.108,
+      "hours_old": 25.1
+    },
+    {
+      "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+      "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+      "source": "Hacker News",
+      "published_at": "2026-12-26T10:26:18+00:00",
+      "points": 60,
+      "tags": [
+        "hn",
+        "q:GPT"
+      ],
+      "score": 70.739,
+      "hours_old": 2.3
+    },
+    {
+      "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
+      "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
+      "source": "Hacker News",
+      "published_at": "2026-12-24T22:16:21+00:00",
+      "points": 113,
+      "tags": [
+        "hn",
+        "q:Anthropic"
+      ],
+      "score": 70.719,
+      "hours_old": 38.4
+    },
+    {
+      "title": "A V.92 software modem that connects to real modems, plus the BBS",
+      "url": "https://github.com/D-Modem",
+      "source": "Hacker News",
+      "published_at": "2026-12-25T10:52:14+00:00",
+      "points": 90,
+      "tags": [
+        "hn",
+        "q:GPT"
+      ],
+      "score": 70.618,
+      "hours_old": 25.8
+    },
+    {
+      "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+      "source": "Hacker News",
+      "published_at": "2026-12-25T17:35:19+00:00",
+      "points": 73,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 69.314,
+      "hours_old": 19.1
+    },
+    {
+      "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
+      "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+      "source": "Hacker News",
+      "published_at": "2026-12-25T14:59:14+00:00",
+      "points": 74,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 68.857,
+      "hours_old": 21.7
+    },
+    {
+      "title": "FTLC is a _fast_ C and C++ compiler",
+      "url": "https://github.com/rysana-os/ftlc",
+      "source": "Hacker News",
+      "published_at": "2026-12-26T02:35:56+00:00",
+      "points": 56,
+      "tags": [
+        "hn",
+        "q:GPT"
+      ],
+      "score": 67.801,
+      "hours_old": 10.1
+    },
+    {
+      "title": "Ombrine – a web browser written from scratch in Go",
+      "url": "https://github.com/ombrine/ombrine",
+      "source": "Hacker News",
+      "published_at": "2026-12-24T22:37:23+00:00",
+      "points": 90,
+      "tags": [
+        "hn",
+        "q:GPT"
+      ],
+      "score": 67.556,
+      "hours_old": 38.1
+    },
+    {
+      "title": "Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview",
+      "url": "https://github.com/ErikHellman/kiri/",
+      "source": "Hacker News",
+      "published_at": "2026-12-25T17:15:56+00:00",
+      "points": 59,
+      "tags": [
+        "hn",
+        "q:GPT"
+      ],
+      "score": 66.208,
+      "hours_old": 19.4
+    },
+    {
+      "title": "AI Is an Anti-Tool",
+      "url": "https://jairajdevadiga.com/ai-is-an-anti-tool/",
+      "source": "Hacker News",
+      "published_at": "2026-12-25T16:21:01+00:00",
+      "points": 59,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 65.979,
+      "hours_old": 20.4
+    },
+    {
+      "title": "Bookworm is a 3D PDF reader",
+      "url": "https://github.com/resarytrew/bookworm",
+      "source": "Hacker News",
+      "published_at": "2026-12-26T06:32:15+00:00",
+      "points": 42,
+      "tags": [
+        "hn",
+        "q:GPT"
+      ],
+      "score": 64.719,
+      "hours_old": 6.2
+    },
+    {
+      "title": "Meta Has Created a Circular Dead Internet of AI Advertising Hell",
+      "url": "https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/",
+      "source": "Hacker News",
+      "published_at": "2026-12-24T17:17:48+00:00",
+      "points": 78,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 64.184,
+      "hours_old": 43.4
+    },
+    {
+      "title": "Show HN: BUSE – Block Devices in Userspace",
+      "url": "https://github.com/guilt/buse",
+      "source": "Hacker News",
+      "published_at": "2026-12-24T13:12:45+00:00",
+      "points": 83,
+      "tags": [
+        "hn",
+        "q:GPT"
+      ],
+      "score": 64.049,
+      "hours_old": 47.5
+    },
+    {
+      "title": "NitroUI builds native iOS and Android apps with React and TypeScript",
+      "url": "https://github.com/margelo/nitro-ui",
+      "source": "Hacker News",
+      "published_at": "2026-12-24T18:29:22+00:00",
+      "points": 65,
+      "tags": [
+        "hn",
+        "q:GPT"
+      ],
+      "score": 61.889,
+      "hours_old": 42.2
+    },
+    {
+      "title": "Iran vows to destroy US AI infrastructure if war resumes",
+      "url": "https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes",
+      "source": "Hacker News",
+      "published_at": "2026-12-26T02:32:50+00:00",
+      "points": 36,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 61.554,
+      "hours_old": 10.2
+    },
+    {
+      "title": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
+      "url": "https://github.com/cl3m/swift-native",
+      "source": "Hacker News",
+      "published_at": "2026-12-25T14:02:29+00:00",
+      "points": 42,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 60.595,
+      "hours_old": 22.7
+    },
+    {
+      "title": "Show HN: \"Full Weights\" DeepSeek v4.1 Flash, 2x M5 Ultra 256GB, Tensor Parallel",
+      "url": "https://github.com/cr0sh/leo-public",
+      "source": "Hacker News",
+      "published_at": "2026-12-25T16:15:17+00:00",
+      "points": 40,
+      "tags": [
+        "hn",
+        "q:GPT"
+      ],
+      "score": 60.462,
+      "hours_old": 20.5
+    },
+    {
+      "title": "Silicon Valley Is Debating Whether AI Should Rule Us",
+      "url": "https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797/",
+      "source": "Hacker News",
+      "published_at": "2026-12-24T18:55:36+00:00",
+      "points": 57,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 60.134,
+      "hours_old": 41.8
+    },
+    {
+      "title": "Pope Leo's Christmas message: 'Wake-up call' needed on AI",
+      "url": "https://www.cnn.com/2026/12/25/world/pope-leo-christmas-message-ai-intl",
+      "source": "Hacker News",
+      "published_at": "2026-12-25T18:29:40+00:00",
+      "points": 37,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 59.925,
+      "hours_old": 18.2
+    },
+    {
+      "title": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation",
+      "url": "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/",
+      "source": "Hacker News",
+      "published_at": "2026-12-25T14:17:42+00:00",
+      "points": 34,
+      "tags": [
+        "hn",
+        "q:OpenAI"
+      ],
+      "score": 57.689,
+      "hours_old": 22.4
+    },
+    {
+      "title": "I'm an AI Researcher. I Had AI Psychosis",
+      "url": "https://thewalrus.ca/ai-psychosis/",
+      "source": "Hacker News",
+      "published_at": "2026-12-24T15:18:54+00:00",
+      "points": 51,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 57.656,
+      "hours_old": 45.4
+    },
+    {
+      "title": "The night sky will change dramatically if SpaceX launches 1M AI data centers",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
+      "source": "Hacker News",
+      "published_at": "2026-12-26T04:47:39+00:00",
+      "points": 20,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 53.944,
+      "hours_old": 7.9
+    },
+    {
+      "title": "LLMs love explaining my own work to me",
+      "url": "https://www.mattkeeter.com/blog/2026-12-24-recruiters/",
+      "source": "Hacker News",
+      "published_at": "2026-12-25T07:19:13+00:00",
+      "points": 29,
+      "tags": [
+        "hn",
+        "q:LLM"
+      ],
+      "score": 53.721,
+      "hours_old": 29.4
+    },
+    {
+      "title": "The impact of Elon Musk's aid cuts is beginning to emerge",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/23/elon-musk-usaid-cuts-deaths-accountable",
+      "source": "Hacker News",
+      "published_at": "2026-12-25T16:14:03+00:00",
+      "points": 24,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 53.32,
+      "hours_old": 20.5
+    },
+    {
+      "title": "Show HN: Zr – Ruby compiler written in Ruby",
+      "url": "https://github.com/ryanseys/zr",
+      "source": "Hacker News",
+      "published_at": "2026-12-25T21:17:37+00:00",
+      "points": 20,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 52.069,
+      "hours_old": 15.4
+    },
+    {
+      "title": "From Decision Models to World Models: Top 20 AI Technologies of 2026",
+      "url": "https://www.marktechpost.com/2026/12/26/top-20-ai-technologies-of-2026/",
+      "source": "MarkTechPost",
+      "published_at": "2026-12-26T11:16:24+00:00",
+      "points": 0,
+      "tags": [
+        "news"
+      ],
+      "score": 11.641,
+      "hours_old": 1.4
+    },
+    {
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-25T23:25:29+00:00",
+      "points": 0,
+      "tags": [
+        "news"
+      ],
+      "score": 8.679,
+      "hours_old": 13.3
+    },
+    {
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "source": "The Verge AI",
+      "published_at": "2026-12-25T12:00:00+00:00",
+      "points": 0,
+      "tags": [
+        "news"
+      ],
+      "score": 5.822,
+      "hours_old": 24.7
+    },
+    {
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-24T22:32:42+00:00",
+      "points": 0,
+      "tags": [
+        "news"
+      ],
+      "score": 2.459,
+      "hours_old": 38.2
+    },
+    {
+      "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+      "url": "https://arxiv.org/abs/2612.41455v1",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-24T18:59:54+00:00",
+      "points": 0,
+      "tags": [
+        "paper",
+        "cs.AI"
+      ],
+      "score": 1.572,
+      "hours_old": 41.7
+    },
+    {
+      "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+      "url": "https://arxiv.org/abs/2612.41454v1",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-24T18:59:52+00:00",
+      "points": 0,
+      "tags": [
+        "paper",
+        "cs.AI"
+      ],
+      "score": 1.572,
+      "hours_old": 41.7
+    },
+    {
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "url": "https://arxiv.org/abs/2612.41450v1",
+      "source": "arXiv cs.CL",
+      "published_at": "2026-12-24T18:59:37+00:00",
+      "points": 0,
+      "tags": [
+        "paper",
+        "cs.CL"
+      ],
+      "score": 1.571,
+      "hours_old": 41.7
+    },
+    {
+      "title": "Strongly Language-Centric Causal World Models",
+      "url": "https://arxiv.org/abs/2612.41447v1",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-24T18:59:21+00:00",
+      "points": 0,
+      "tags": [
+        "paper",
+        "cs.AI"
+      ],
+      "score": 1.57,
+      "hours_old": 41.7
+    },
+    {
+      "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+      "url": "https://arxiv.org/abs/2612.41437v1",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-24T18:58:11+00:00",
+      "points": 0,
+      "tags": [
+        "paper",
+        "cs.AI"
+      ],
+      "score": 1.565,
+      "hours_old": 41.7
+    },
+    {
+      "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+      "url": "https://arxiv.org/abs/2612.41435v1",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-24T18:57:07+00:00",
+      "points": 0,
+      "tags": [
+        "paper",
+        "cs.AI"
+      ],
+      "score": 1.56,
+      "hours_old": 41.8
+    },
+    {
+      "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+      "url": "https://arxiv.org/abs/2612.41432v1",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-24T18:56:31+00:00",
+      "points": 0,
+      "tags": [
+        "paper",
+        "cs.AI"
+      ],
+      "score": 1.558,
+      "hours_old": 41.8
+    },
+    {
+      "title": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
+      "url": "https://arxiv.org/abs/2612.41428v1",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-24T18:55:17+00:00",
+      "points": 0,
+      "tags": [
+        "paper",
+        "cs.AI"
+      ],
+      "score": 1.553,
+      "hours_old": 41.8
+    },
+    {
+      "title": "Auditing LLM-as-a-Judge Biases in Decision Models",
+      "url": "https://arxiv.org/abs/2612.41429v1",
+      "source": "arXiv cs.CL",
+      "published_at": "2026-12-24T18:55:20+00:00",
+      "points": 0,
+      "tags": [
+        "paper",
+        "cs.CL"
+      ],
+      "score": 1.553,
+      "hours_old": 41.8
+    },
+    {
+      "title": "At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases",
+      "url": "https://arxiv.org/abs/2612.41423v1",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-24T18:54:27+00:00",
+      "points": 0,
+      "tags": [
+        "paper",
+        "cs.AI"
+      ],
+      "score": 1.549,
+      "hours_old": 41.8
+    },
+    {
+      "title": "Learning to Trade Efficiently with Financial World Models",
+      "url": "https://arxiv.org/abs/2612.41421v1",
+      "source": "arXiv cs.LG",
+      "published_at": "2026-12-24T18:52:48+00:00",
+      "points": 0,
+      "tags": [
+        "paper",
+        "cs.LG"
+      ],
+      "score": 1.542,
+      "hours_old": 41.8
+    },
+    {
+      "title": "Optimal Last-Iterate Rates for Strongly Convex Stochastic Gradient Descent",
+      "url": "https://arxiv.org/abs/2612.41420v1",
+      "source": "arXiv cs.LG",
+      "published_at": "2026-12-24T18:52:35+00:00",
+      "points": 0,
+      "tags": [
+        "paper",
+        "cs.LG"
+      ],
+      "score": 1.542,
+      "hours_old": 41.8
+    },
+    {
+      "title": "Finite Groups have no Nontrivial Periodic Automorphism Towers",
+      "url": "https://arxiv.org/abs/2612.41408v1",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-24T18:43:56+00:00",
+      "points": 0,
+      "tags": [
+        "paper",
+        "cs.AI"
+      ],
+      "score": 1.506,
+      "hours_old": 42.0
+    },
+    {
+      "title": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
+      "url": "https://arxiv.org/abs/2612.41406v1",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-24T18:43:14+00:00",
+      "points": 0,
+      "tags": [
+        "paper",
+        "cs.AI"
+      ],
+      "score": 1.503,
+      "hours_old": 42.0
+    }
+  ]
+}
