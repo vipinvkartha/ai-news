@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T15:58:47.000924+00:00",
+  "generated_at": "2026-12-29T14:46:42.019867+00:00",
   "count": 60,
   "items": [
     {
@@ -7,208 +7,364 @@
       "url": "https://twitter.com/addyosmani/status/2137276318526148657",
       "source": "Hacker News",
       "published_at": "2026-12-28T02:32:15+00:00",
-      "points": 2109,
+      "points": 3033,
       "tags": [
         "hn",
         "q:Anthropic"
       ],
-      "score": 119.07,
-      "hours_old": 13.4
+      "score": 118.61,
+      "hours_old": 36.2
+    },
+    {
+      "title": "Anthropic is stealing researchers' work and banning their accounts?",
+      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+      "source": "Hacker News",
+      "published_at": "2026-12-28T12:36:17+00:00",
+      "points": 2010,
+      "tags": [
+        "hn",
+        "q:Anthropic"
+      ],
+      "score": 115.194,
+      "hours_old": 26.2
     },
     {
       "title": "I'm Exhausted",
       "url": "https://news.ycombinator.com/item?id=51083345",
       "source": "Hacker News",
       "published_at": "2026-12-28T07:38:47+00:00",
-      "points": 1701,
+      "points": 2075,
       "tags": [
         "hn",
         "q:GPT"
       ],
-      "score": 117.247,
-      "hours_old": 8.3
+      "score": 114.413,
+      "hours_old": 31.1
     },
     {
-      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "title": "Check if Claude Desktop's hidden device check ran on your computer",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
       "source": "Hacker News",
-      "published_at": "2026-12-26T16:19:19+00:00",
-      "points": 1191,
+      "published_at": "2026-12-28T20:36:56+00:00",
+      "points": 1055,
+      "tags": [
+        "hn",
+        "q:GPT"
+      ],
+      "score": 107.903,
+      "hours_old": 18.2
+    },
+    {
+      "title": "US launches airstrikes on Cuba",
+      "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+      "source": "Hacker News",
+      "published_at": "2026-12-28T07:39:31+00:00",
+      "points": 1119,
       "tags": [
         "hn",
         "q:AI"
       ],
-      "score": 102.277,
-      "hours_old": 47.7
+      "score": 105.513,
+      "hours_old": 31.1
+    },
+    {
+      "title": "Claymation with Three.js",
+      "url": "https://github.com/fournarin/claymation",
+      "source": "Hacker News",
+      "published_at": "2026-12-28T16:52:49+00:00",
+      "points": 917,
+      "tags": [
+        "hn",
+        "q:GPT"
+      ],
+      "score": 104.949,
+      "hours_old": 21.9
     },
     {
       "title": "M4 Max on Linux: up to 2.8× the battery life",
       "url": "https://axxzywastaken.github.io/aurora-feed/",
       "source": "Hacker News",
       "published_at": "2026-12-28T00:56:44+00:00",
-      "points": 660,
+      "points": 756,
       "tags": [
         "hn",
         "q:GPT"
       ],
-      "score": 101.927,
-      "hours_old": 15.0
+      "score": 98.183,
+      "hours_old": 37.8
     },
     {
-      "title": "Anthropic is stealing researchers' work worldwide–and banning their accounts",
-      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+      "title": "Fraude – Anthropic Wall of Shame",
+      "url": "https://edison-land.github.io/fraude/?lang=en",
       "source": "Hacker News",
-      "published_at": "2026-12-28T12:36:17+00:00",
-      "points": 520,
+      "published_at": "2026-12-28T20:39:57+00:00",
+      "points": 511,
       "tags": [
         "hn",
         "q:Anthropic"
       ],
-      "score": 101.408,
-      "hours_old": 3.4
+      "score": 97.472,
+      "hours_old": 18.1
     },
     {
-      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-      "url": "http://chunkofcoal.com/posts/gpu-json/",
+      "title": "Every \"rogue AI\" incident was prompted to go rogue",
+      "url": "https://emeraldbook.org/news/dec-2526-2/",
       "source": "Hacker News",
-      "published_at": "2026-12-27T16:51:00+00:00",
-      "points": 622,
+      "published_at": "2026-12-29T04:13:21+00:00",
+      "points": 400,
       "tags": [
         "hn",
-        "q:GPT"
+        "q:AI"
       ],
-      "score": 99.048,
-      "hours_old": 23.1
+      "score": 95.836,
+      "hours_old": 10.6
+    },
+    {
+      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+      "source": "Hacker News",
+      "published_at": "2026-12-29T11:37:46+00:00",
+      "points": 339,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 95.307,
+      "hours_old": 3.1
     },
     {
       "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
       "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
       "source": "Hacker News",
       "published_at": "2026-12-27T23:05:55+00:00",
-      "points": 526,
+      "points": 622,
       "tags": [
         "hn",
         "q:Anthropic"
       ],
-      "score": 98.196,
-      "hours_old": 16.9
+      "score": 94.911,
+      "hours_old": 39.7
     },
     {
-      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-      "url": "https://www.nippon.com/en/articles/-/58275",
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "url": "http://chunkofcoal.com/posts/gpu-json/",
       "source": "Hacker News",
-      "published_at": "2026-12-27T09:16:39+00:00",
-      "points": 556,
+      "published_at": "2026-12-27T16:51:00+00:00",
+      "points": 661,
       "tags": [
         "hn",
-        "q:AI"
+        "q:GPT"
       ],
-      "score": 95.54,
-      "hours_old": 30.7
+      "score": 94.225,
+      "hours_old": 45.9
     },
     {
-      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
       "source": "Hacker News",
-      "published_at": "2026-12-27T13:29:24+00:00",
-      "points": 424,
+      "published_at": "2026-12-29T11:12:53+00:00",
+      "points": 268,
       "tags": [
         "hn",
-        "q:AI"
+        "q:Anthropic"
       ],
-      "score": 92.691,
-      "hours_old": 26.5
+      "score": 91.824,
+      "hours_old": 3.6
     },
     {
       "title": "SomebodyGPT – Humans Replace AI",
       "url": "https://somebodygpt.com/",
       "source": "Hacker News",
       "published_at": "2026-12-28T12:39:41+00:00",
-      "points": 221,
+      "points": 392,
       "tags": [
         "hn",
         "q:AI"
       ],
-      "score": 89.115,
-      "hours_old": 3.3
+      "score": 91.655,
+      "hours_old": 26.1
+    },
+    {
+      "title": "Magic the Gathering and D&D staff have unionized",
+      "url": "https://www.wargamer.com/magic-the-gathering/dnd-unions-landslide-victory",
+      "source": "Hacker News",
+      "published_at": "2026-12-28T15:43:25+00:00",
+      "points": 284,
+      "tags": [
+        "hn",
+        "q:GPT"
+      ],
+      "score": 87.784,
+      "hours_old": 23.1
+    },
+    {
+      "title": "AI is making everything sound the same",
+      "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
+      "source": "Hacker News",
+      "published_at": "2026-12-29T05:47:47+00:00",
+      "points": 143,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 81.454,
+      "hours_old": 9.0
+    },
+    {
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "source": "Hacker News",
+      "published_at": "2026-12-28T18:06:20+00:00",
+      "points": 166,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 80.669,
+      "hours_old": 20.7
+    },
+    {
+      "title": "Playing chess with Astra and Fable",
+      "url": "https://alexandershov.github.io/playing-chess-with-astra-and-fable/",
+      "source": "Hacker News",
+      "published_at": "2026-12-28T08:31:20+00:00",
+      "points": 193,
+      "tags": [
+        "hn",
+        "q:GPT"
+      ],
+      "score": 80.435,
+      "hours_old": 30.3
     },
     {
       "title": "AI debt insurance cost surges to record level",
       "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
       "source": "Hacker News",
       "published_at": "2026-12-27T19:28:49+00:00",
-      "points": 227,
+      "points": 237,
       "tags": [
         "hn",
         "q:AI"
       ],
-      "score": 85.204,
-      "hours_old": 20.5
+      "score": 80.124,
+      "hours_old": 43.3
+    },
+    {
+      "title": "Show HN: Stem Fission, a new music source separation model",
+      "url": "https://github.com/facebookresearch/stem-fission",
+      "source": "Hacker News",
+      "published_at": "2026-12-28T21:28:47+00:00",
+      "points": 136,
+      "tags": [
+        "hn",
+        "q:GPT"
+      ],
+      "score": 78.656,
+      "hours_old": 17.3
     },
     {
       "title": "AI in 2050: Three obsessions and a utopia",
       "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
       "source": "Hacker News",
       "published_at": "2026-12-28T00:19:36+00:00",
-      "points": 170,
+      "points": 186,
       "tags": [
         "hn",
         "q:AI"
       ],
-      "score": 82.265,
-      "hours_old": 15.7
+      "score": 77.856,
+      "hours_old": 38.5
+    },
+    {
+      "title": "Regulators blamed brain injuries related to Six Flags' roller coaster on riders",
+      "url": "https://lamaterial.com/p/x2-six-flags-investigation",
+      "source": "Hacker News",
+      "published_at": "2026-12-28T20:39:24+00:00",
+      "points": 129,
+      "tags": [
+        "hn",
+        "q:LLM"
+      ],
+      "score": 77.693,
+      "hours_old": 18.1
     },
     {
       "title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
       "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
       "source": "Hacker News",
       "published_at": "2026-12-28T01:04:18+00:00",
-      "points": 157,
+      "points": 160,
       "tags": [
         "hn",
         "q:Anthropic"
       ],
-      "score": 81.311,
-      "hours_old": 14.9
+      "score": 75.883,
+      "hours_old": 37.7
     },
     {
       "title": "Anthropic engineer argues Claude should have conditional lethal authority",
       "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
       "source": "Hacker News",
       "published_at": "2026-12-28T00:07:54+00:00",
-      "points": 153,
+      "points": 156,
       "tags": [
         "hn",
         "q:Anthropic"
       ],
-      "score": 80.706,
-      "hours_old": 15.8
+      "score": 75.285,
+      "hours_old": 38.6
     },
     {
-      "title": "FM Radio Cartridge for Game Boy",
-      "url": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
+      "title": "American companies must protect 'open-weight' AI from regulatory capture",
+      "url": "https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/",
       "source": "Hacker News",
-      "published_at": "2026-12-28T04:39:26+00:00",
-      "points": 140,
+      "published_at": "2026-12-28T23:38:45+00:00",
+      "points": 88,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 72.974,
+      "hours_old": 15.1
+    },
+    {
+      "title": "Why is everyone excited to be unemployed?",
+      "url": "https://foal.neocities.org/post/llm_programming",
+      "source": "Hacker News",
+      "published_at": "2026-12-28T18:39:27+00:00",
+      "points": 92,
+      "tags": [
+        "hn",
+        "q:LLM"
+      ],
+      "score": 72.361,
+      "hours_old": 20.1
+    },
+    {
+      "title": "Beyond the Git bottleneck: scaling Git on any server",
+      "url": "https://www.source.dev/journal/beyond-the-git-bottleneck",
+      "source": "Hacker News",
+      "published_at": "2026-12-28T20:36:38+00:00",
+      "points": 81,
       "tags": [
         "hn",
         "q:GPT"
       ],
-      "score": 80.565,
-      "hours_old": 11.3
+      "score": 71.034,
+      "hours_old": 18.2
     },
     {
-      "title": "Playing Chess with Astra and Fable",
-      "url": "https://alexandershov.github.io/playing-chess-with-astra-and-fable/",
+      "title": "UK jobs being 'devoured' by AI",
+      "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
       "source": "Hacker News",
-      "published_at": "2026-12-28T08:31:20+00:00",
-      "points": 120,
+      "published_at": "2026-12-29T10:41:16+00:00",
+      "points": 58,
       "tags": [
         "hn",
-        "q:GPT"
+        "q:AI"
       ],
-      "score": 79.324,
-      "hours_old": 7.5
+      "score": 69.804,
+      "hours_old": 4.1
     },
     {
       "title": "Things AI won't do in 2027",
@@ -220,47 +376,47 @@
         "hn",
         "q:AI"
       ],
-      "score": 75.414,
-      "hours_old": 20.7
+      "score": 69.714,
+      "hours_old": 43.5
     },
     {
-      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
-      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "title": "Anthropic under fire for hoovering up metadata on Claude users",
+      "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
       "source": "Hacker News",
-      "published_at": "2026-12-27T04:46:00+00:00",
-      "points": 145,
+      "published_at": "2026-12-29T05:03:20+00:00",
+      "points": 63,
       "tags": [
         "hn",
-        "q:AI"
+        "q:Anthropic"
       ],
-      "score": 75.095,
-      "hours_old": 35.2
+      "score": 69.569,
+      "hours_old": 9.7
     },
     {
-      "title": "US bill would require identity checks to download certain AI models",
-      "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+      "title": "Anthropic has lost the plot",
+      "url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
       "source": "Hacker News",
-      "published_at": "2026-12-26T23:38:35+00:00",
-      "points": 136,
+      "published_at": "2026-12-29T10:49:54+00:00",
+      "points": 50,
       "tags": [
         "hn",
-        "q:AI"
+        "q:Anthropic"
       ],
-      "score": 72.896,
-      "hours_old": 40.3
+      "score": 67.738,
+      "hours_old": 3.9
     },
     {
-      "title": "Full Birch and Swinnerton-Dyer Conjecture",
-      "url": "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026",
+      "title": "Show HN: gpucc – An experimental fully GPU-based C compiler",
+      "url": "https://github.com/kklemon/gpucc",
       "source": "Hacker News",
-      "published_at": "2026-12-27T10:10:21+00:00",
-      "points": 107,
+      "published_at": "2026-12-27T22:56:12+00:00",
+      "points": 90,
       "tags": [
         "hn",
-        "q:OpenAI"
+        "q:GPT"
       ],
-      "score": 72.097,
-      "hours_old": 29.8
+      "score": 67.118,
+      "hours_old": 39.8
     },
     {
       "title": "US AI Compute to More Than Quintuple by 2028",
@@ -272,86 +428,151 @@
         "hn",
         "q:AI"
       ],
-      "score": 69.836,
-      "hours_old": 18.6
-    },
-    {
-      "title": "Time for Anthropic to Build the Tower",
-      "url": "https://kevin.burke.dev/kevin/anthropic-should-build-the-tower/",
-      "source": "Hacker News",
-      "published_at": "2026-12-28T03:57:44+00:00",
-      "points": 60,
-      "tags": [
-        "hn",
-        "q:Anthropic"
-      ],
-      "score": 68.303,
-      "hours_old": 12.0
-    },
-    {
-      "title": "‘The elite who are in control do not need to be human,’ says Anthropic engineer",
-      "url": "https://twitter.com/mgrczyk/status/2136614860826067238",
-      "source": "Hacker News",
-      "published_at": "2026-12-28T03:56:36+00:00",
-      "points": 57,
-      "tags": [
-        "hn",
-        "q:Anthropic"
-      ],
-      "score": 67.571,
-      "hours_old": 12.0
-    },
-    {
-      "title": "Offline 2026 IRS Schedule C bank CSV categorizer",
-      "url": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
-      "source": "Hacker News",
-      "published_at": "2026-12-27T02:28:47+00:00",
-      "points": 82,
-      "tags": [
-        "hn",
-        "q:GPT"
-      ],
-      "score": 66.375,
-      "hours_old": 37.5
+      "score": 64.137,
+      "hours_old": 41.4
     },
     {
       "title": "AI will go down as the worst invention by humankind",
       "url": "https://ivanca.github.io/ai/2026/12/28/ai-will-go-down-as-the-worst-invention-by-humankind/",
       "source": "Hacker News",
       "published_at": "2026-12-28T13:25:04+00:00",
-      "points": 42,
+      "points": 55,
       "tags": [
         "hn",
         "q:AI"
       ],
-      "score": 65.622,
-      "hours_old": 2.6
+      "score": 63.733,
+      "hours_old": 25.4
+    },
+    {
+      "title": "Time for Anthropic to Build the Tower",
+      "url": "https://kevin.burke.dev/kevin/anthropic-should-build-the-tower/",
+      "source": "Hacker News",
+      "published_at": "2026-12-28T03:57:44+00:00",
+      "points": 61,
+      "tags": [
+        "hn",
+        "q:Anthropic"
+      ],
+      "score": 62.838,
+      "hours_old": 34.8
+    },
+    {
+      "title": "‘The elite who are in control do not need to be human,’ says Anthropic engineer",
+      "url": "https://twitter.com/mgrczyk/status/2136614860826067238",
+      "source": "Hacker News",
+      "published_at": "2026-12-28T03:56:36+00:00",
+      "points": 59,
+      "tags": [
+        "hn",
+        "q:Anthropic"
+      ],
+      "score": 62.36,
+      "hours_old": 34.8
+    },
+    {
+      "title": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
+      "url": "https://github.com/Aligned-Institute/owasp-llm-procurement-checklist",
+      "source": "Hacker News",
+      "published_at": "2026-12-28T20:15:36+00:00",
+      "points": 39,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 60.59,
+      "hours_old": 18.5
+    },
+    {
+      "title": "Gitea 29.0.0",
+      "url": "https://blog.gitea.com/release-of-29.0.0/",
+      "source": "Hacker News",
+      "published_at": "2026-12-28T23:31:59+00:00",
+      "points": 35,
+      "tags": [
+        "hn",
+        "q:GPT"
+      ],
+      "score": 59.888,
+      "hours_old": 15.2
+    },
+    {
+      "title": "AI is becoming a second brain at the expense of your first one",
+      "url": "https://stackoverflow.blog/2026/12/25/ai-is-becoming-a-second-brain-at-the-expense-of-your-first-one/",
+      "source": "Hacker News",
+      "published_at": "2026-12-28T21:00:54+00:00",
+      "points": 36,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 59.654,
+      "hours_old": 17.8
     },
     {
       "title": "Microsoft CEO admits he's not convinced AI is improving people's lives",
       "url": "https://www.windowscentral.com/microsoft/microsoft-ceo-admits-hes-not-convinced-ai-is-improving-peoples-lives-i-sometimes-catch-myself-wondering-whether-any-of-this-will-actually-leave-people-better-off",
       "source": "Hacker News",
       "published_at": "2026-12-28T03:46:30+00:00",
-      "points": 41,
+      "points": 44,
       "tags": [
         "hn",
         "q:AI"
       ],
-      "score": 62.872,
-      "hours_old": 12.2
+      "score": 58.168,
+      "hours_old": 35.0
+    },
+    {
+      "title": "US launches airstrikes on Cuba after threatening the island for months",
+      "url": "https://apnews.com/live/trump-says-us-has-launched-strikes-on-cuba-12-28-2026",
+      "source": "Hacker News",
+      "published_at": "2026-12-28T14:12:10+00:00",
+      "points": 31,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 55.856,
+      "hours_old": 24.6
+    },
+    {
+      "title": "Why you can't get into big marathons anymore",
+      "url": "https://cannyrun.com/evidence/why-you-cant-get-into-big-marathons/",
+      "source": "Hacker News",
+      "published_at": "2026-12-28T15:13:28+00:00",
+      "points": 30,
+      "tags": [
+        "hn",
+        "q:GPT"
+      ],
+      "score": 55.653,
+      "hours_old": 23.6
+    },
+    {
+      "title": "LLMs compel us to do more and more, faster and faster, less and less well",
+      "url": "https://www.pnas.org/doi/10.1073/pnas.2625657124",
+      "source": "Hacker News",
+      "published_at": "2026-12-28T20:56:14+00:00",
+      "points": 26,
+      "tags": [
+        "hn",
+        "q:LLM"
+      ],
+      "score": 55.089,
+      "hours_old": 17.8
     },
     {
       "title": "Solaris gets closer to sunset as Oracle ends support for all but 1 version",
       "url": "https://www.theregister.com/os-platforms/2026/12/24/solaris-gets-closer-to-a-final-sunset-as-oracle-ends-support-for-all-but-one-version/5316873",
       "source": "Hacker News",
       "published_at": "2026-12-28T03:07:49+00:00",
-      "points": 32,
+      "points": 35,
       "tags": [
         "hn",
         "q:GPT"
       ],
-      "score": 59.232,
-      "hours_old": 12.8
+      "score": 54.787,
+      "hours_old": 35.6
     },
     {
       "title": "You Had No Taste Before AI",
@@ -363,404 +584,195 @@
         "hn",
         "q:AI"
       ],
-      "score": 58.693,
-      "hours_old": 20.0
+      "score": 52.993,
+      "hours_old": 42.8
     },
     {
-      "title": "Why you can't get into big marathons anymore",
-      "url": "https://cannyrun.com/evidence/why-you-cant-get-into-big-marathons/",
+      "title": "Show HN: Kalino – A 10 MB open-source alternative to OpenAI Skydive",
+      "url": "https://github.com/anycua/kalino",
       "source": "Hacker News",
-      "published_at": "2026-12-28T15:13:28+00:00",
-      "points": 24,
-      "tags": [
-        "hn",
-        "q:GPT"
-      ],
-      "score": 58.25,
-      "hours_old": 0.8
-    },
-    {
-      "title": "My framework for AI-free game dev",
-      "url": "https://www.joelotter.com/posts/2026/12/ai-free-dev/",
-      "source": "Hacker News",
-      "published_at": "2026-12-27T22:34:42+00:00",
-      "points": 27,
-      "tags": [
-        "hn",
-        "q:AI"
-      ],
-      "score": 55.723,
-      "hours_old": 17.4
-    },
-    {
-      "title": "Rust's LLM policy doesn't work",
-      "url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/",
-      "source": "Hacker News",
-      "published_at": "2026-12-27T14:29:52+00:00",
-      "points": 29,
+      "published_at": "2026-12-28T20:35:45+00:00",
+      "points": 22,
       "tags": [
         "hn",
         "q:LLM"
       ],
-      "score": 54.698,
-      "hours_old": 25.5
+      "score": 52.69,
+      "hours_old": 18.2
     },
     {
-      "title": "Can AI do your taxes? Not quite yet",
-      "url": "https://blog.colelabs.dev/posts/irs-solving-part1/",
+      "title": "Unbricking a Fiio Echo Mini",
+      "url": "https://anarc.at/blog/2026-12-26-fiio-unbrick/",
       "source": "Hacker News",
-      "published_at": "2026-12-26T22:49:13+00:00",
-      "points": 35,
-      "tags": [
-        "hn",
-        "q:AI"
-      ],
-      "score": 53.409,
-      "hours_old": 41.2
-    },
-    {
-      "title": "Windows to get real NVMe support",
-      "url": "https://www.osnews.com/story/147193/windows-to-finally-get-real-nvme-support/",
-      "source": "Hacker News",
-      "published_at": "2026-12-26T22:38:20+00:00",
-      "points": 34,
-      "tags": [
-        "hn",
-        "q:GPT"
-      ],
-      "score": 52.958,
-      "hours_old": 41.3
-    },
-    {
-      "title": "OpenAI announces proof of full BSD conjecture",
-      "url": "https://twitter.com/danintheory/status/2137083755848438014",
-      "source": "Hacker News",
-      "published_at": "2026-12-27T12:07:35+00:00",
-      "points": 26,
-      "tags": [
-        "hn",
-        "q:OpenAI"
-      ],
-      "score": 52.586,
-      "hours_old": 27.9
-    },
-    {
-      "title": "Hater's Guide to the AI Bubble",
-      "url": "https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble/",
-      "source": "Hacker News",
-      "published_at": "2026-12-27T03:27:47+00:00",
-      "points": 30,
-      "tags": [
-        "hn",
-        "q:AI"
-      ],
-      "score": 52.413,
-      "hours_old": 36.5
-    },
-    {
-      "title": "zLLM: CPU, GPU and NVMe acceleration primitives for local LLMs (Apache-2.0",
-      "url": "https://github.com/MuhammadSadiyev/zllm",
-      "source": "Hacker News",
-      "published_at": "2026-12-26T20:11:08+00:00",
-      "points": 31,
-      "tags": [
-        "hn",
-        "q:LLM"
-      ],
-      "score": 51.051,
-      "hours_old": 43.8
-    },
-    {
-      "title": "OpenAI proves the non-rank part of BSD as well",
-      "url": "https://github.com/openai/math/blob/main/CONTENTS.md",
-      "source": "Hacker News",
-      "published_at": "2026-12-27T07:32:47+00:00",
-      "points": 21,
-      "tags": [
-        "hn",
-        "q:OpenAI"
-      ],
-      "score": 48.486,
-      "hours_old": 32.4
-    },
-    {
-      "title": "Seagate Destroyed My Limited Edition Cyberpunk SSD, Refuse Any Compensation",
-      "url": "https://www.reddit.com/r/pcmasterrace/comments/1ykzg1h/seagate_destroyed_my_limited_edition_cyberpunk/",
-      "source": "Hacker News",
-      "published_at": "2026-12-27T02:07:54+00:00",
-      "points": 23,
-      "tags": [
-        "hn",
-        "q:LLM"
-      ],
-      "score": 48.388,
-      "hours_old": 37.8
-    },
-    {
-      "title": "Show HN: NYC Overworld – a 1:1 free-roam Manhattan in the browser",
-      "url": "https://nycoverworld.volkopat.me",
-      "source": "Hacker News",
-      "published_at": "2026-12-26T18:58:43+00:00",
+      "published_at": "2026-12-28T00:32:13+00:00",
       "points": 25,
       "tags": [
         "hn",
-        "q:GPT"
+        "q:LLM"
       ],
-      "score": 47.754,
-      "hours_old": 45.0
+      "score": 49.444,
+      "hours_old": 38.2
     },
     {
-      "title": "Sam Altman's $30M doomsday prep compound as he prepares for the end times",
-      "url": "https://nypost.com/2026/12/21/us-news/openai-ceo-sam-altman-spends-30m-on-sprawling-napa-valley-compound-with-doomsday-bunker/",
-      "source": "Hacker News",
-      "published_at": "2026-12-26T20:31:15+00:00",
-      "points": 23,
-      "tags": [
-        "hn",
-        "q:OpenAI"
-      ],
-      "score": 46.985,
-      "hours_old": 43.5
-    },
-    {
-      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "title": "PlayStation has been training AI on your personal data for months",
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
       "source": "The Verge AI",
-      "published_at": "2026-12-28T15:13:10+00:00",
+      "published_at": "2026-12-29T13:57:14+00:00",
       "points": 0,
       "tags": [
         "news"
       ],
-      "score": 11.81,
+      "score": 11.794,
       "hours_old": 0.8
     },
     {
-      "title": "I’m ready to hand my inbox over to AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "title": "Claude’s office suite is a logical step toward workplace slopification",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
       "source": "The Verge AI",
-      "published_at": "2026-12-28T13:00:00+00:00",
+      "published_at": "2026-12-29T13:00:00+00:00",
       "points": 0,
       "tags": [
         "news"
       ],
-      "score": 11.255,
-      "hours_old": 3.0
+      "score": 11.555,
+      "hours_old": 1.8
     },
     {
-      "title": "The year AI broke our faith in the written world",
-      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "title": "A guide to Congress’ big plans for Big Tech",
+      "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
       "source": "The Verge AI",
-      "published_at": "2026-12-28T12:30:00+00:00",
+      "published_at": "2026-12-29T13:00:00+00:00",
       "points": 0,
       "tags": [
         "news"
       ],
-      "score": 11.13,
-      "hours_old": 3.5
+      "score": 11.555,
+      "hours_old": 1.8
     },
     {
-      "title": "The AI race to where?",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
-      "source": "The Verge AI",
-      "published_at": "2026-12-28T12:00:00+00:00",
-      "points": 0,
-      "tags": [
-        "news"
-      ],
-      "score": 11.005,
-      "hours_old": 4.0
-    },
-    {
-      "title": "What Is a Decision Model? How It Works, Best Models and Limits",
-      "url": "https://www.marktechpost.com/2026/12/28/what-is-a-decision-model/",
+      "title": "Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon",
+      "url": "https://www.marktechpost.com/2026/12/28/google-deepmind-gemini-cryptanalysis-safeguards/",
       "source": "MarkTechPost",
-      "published_at": "2026-12-28T09:55:58+00:00",
+      "published_at": "2026-12-29T03:48:13+00:00",
       "points": 0,
       "tags": [
         "news"
       ],
-      "score": 10.488,
-      "hours_old": 6.0
+      "score": 9.256,
+      "hours_old": 11.0
     },
     {
-      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
       "source": "TechCrunch AI",
-      "published_at": "2026-12-27T22:15:00+00:00",
+      "published_at": "2026-12-28T22:30:28+00:00",
       "points": 0,
       "tags": [
         "news"
       ],
-      "score": 7.568,
-      "hours_old": 17.7
+      "score": 7.932,
+      "hours_old": 16.3
     },
     {
-      "title": "From Full-Duplex Models to Voice Computer Use: Top 12 Voice AI Technologies of 2026",
-      "url": "https://www.marktechpost.com/2026/12/27/top-12-voice-ai-technologies-of-2026/",
+      "title": "What Is a Token Factory? How It Works, Costs and Limits",
+      "url": "https://www.marktechpost.com/2026/12/28/what-is-a-token-factory/",
       "source": "MarkTechPost",
-      "published_at": "2026-12-27T21:30:22+00:00",
+      "published_at": "2026-12-28T21:47:17+00:00",
       "points": 0,
       "tags": [
         "news"
       ],
-      "score": 7.382,
-      "hours_old": 18.5
+      "score": 7.752,
+      "hours_old": 17.0
     },
     {
-      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "title": "Can a word-guessing game keep AI under control?",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
       "source": "TechCrunch AI",
-      "published_at": "2026-12-27T19:32:22+00:00",
+      "published_at": "2026-12-28T21:27:00+00:00",
       "points": 0,
       "tags": [
         "news"
       ],
-      "score": 6.89,
-      "hours_old": 20.4
+      "score": 7.668,
+      "hours_old": 17.3
     },
     {
-      "title": "Asia-Pacific ends 2026 on high cyber alert",
-      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
       "source": "TechCrunch AI",
-      "published_at": "2026-12-27T17:00:00+00:00",
+      "published_at": "2026-12-28T20:33:01+00:00",
       "points": 0,
       "tags": [
         "news"
       ],
-      "score": 6.255,
-      "hours_old": 23.0
+      "score": 7.443,
+      "hours_old": 18.2
     },
     {
-      "title": "Dedicated cryptanalysis safeguards for Gemini",
-      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "source": "DeepMind Blog",
-      "published_at": "2026-12-27T14:50:31+00:00",
+      "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+      "url": "https://arxiv.org/abs/2612.45391v1",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-28T18:59:43+00:00",
       "points": 0,
       "tags": [
-        "news"
+        "paper",
+        "cs.AI"
       ],
-      "score": 5.716,
-      "hours_old": 25.1
+      "score": 7.054,
+      "hours_old": 19.8
     },
     {
-      "title": "Meet Superintelligence 1: A 72.9M Reasoning Model",
-      "url": "https://www.marktechpost.com/2026/12/27/cybertofue-superintelligence-1-release/",
-      "source": "MarkTechPost",
-      "published_at": "2026-12-27T10:47:20+00:00",
+      "title": "LexA: Scaling Language Model Adaptation Beyond GPU Memory",
+      "url": "https://arxiv.org/abs/2612.45385v1",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-28T18:59:05+00:00",
       "points": 0,
       "tags": [
-        "news"
+        "paper",
+        "cs.AI"
       ],
-      "score": 4.702,
-      "hours_old": 29.2
+      "score": 7.052,
+      "hours_old": 19.8
     },
     {
-      "title": "Best AI Code Review Tools in 2026: Cubic, Copilot, CodeRabbit, Qodo and more",
-      "url": "https://www.marktechpost.com/2026/12/26/best-ai-code-review-tools/",
-      "source": "MarkTechPost",
-      "published_at": "2026-12-27T06:28:19+00:00",
+      "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+      "url": "https://arxiv.org/abs/2612.45387v1",
+      "source": "arXiv cs.LG",
+      "published_at": "2026-12-28T18:59:09+00:00",
       "points": 0,
       "tags": [
-        "news"
+        "paper",
+        "cs.LG"
       ],
-      "score": 3.623,
-      "hours_old": 33.5
+      "score": 7.052,
+      "hours_old": 19.8
     },
     {
-      "title": "Meet Orion: A New Superhuman Optimization Software",
-      "url": "https://www.marktechpost.com/2026/12/26/orion-optimization-solver-slai-autokernel/",
-      "source": "MarkTechPost",
-      "published_at": "2026-12-27T05:43:54+00:00",
+      "title": "Beyond Benchmark Scores: A Paired Audit of Acceptance and Correctness After Fine-Tuning Small Language Models",
+      "url": "https://arxiv.org/abs/2612.45380v1",
+      "source": "arXiv cs.CL",
+      "published_at": "2026-12-28T18:58:01+00:00",
       "points": 0,
       "tags": [
-        "news"
+        "paper",
+        "cs.CL"
       ],
-      "score": 3.438,
-      "hours_old": 34.2
+      "score": 7.047,
+      "hours_old": 19.8
     },
     {
-      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-26T21:30:32+00:00",
+      "title": "RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded",
+      "url": "https://arxiv.org/abs/2612.45376v1",
+      "source": "arXiv cs.LG",
+      "published_at": "2026-12-28T18:56:44+00:00",
       "points": 0,
       "tags": [
-        "news"
+        "paper",
+        "cs.LG"
       ],
-      "score": 1.382,
-      "hours_old": 42.5
-    },
-    {
-      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-26T18:25:12+00:00",
-      "points": 0,
-      "tags": [
-        "news"
-      ],
-      "score": 0.61,
-      "hours_old": 45.6
-    },
-    {
-      "title": "2026 was the year AI pace-quitting became a thing",
-      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-25T23:25:29+00:00",
-      "points": 0,
-      "tags": [
-        "news"
-      ],
-      "score": 0.0,
-      "hours_old": 64.6
-    },
-    {
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-24T22:32:42+00:00",
-      "points": 0,
-      "tags": [
-        "news"
-      ],
-      "score": 0.0,
-      "hours_old": 89.4
-    },
-    {
-      "title": "Why tech made us feel insane this year",
-      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-24T16:01:28+00:00",
-      "points": 0,
-      "tags": [
-        "news"
-      ],
-      "score": 0.0,
-      "hours_old": 96.0
-    },
-    {
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-24T15:00:00+00:00",
-      "points": 0,
-      "tags": [
-        "news"
-      ],
-      "score": 0.0,
-      "hours_old": 97.0
-    },
-    {
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-23T22:19:38+00:00",
-      "points": 0,
-      "tags": [
-        "news"
-      ],
-      "score": 0.0,
-      "hours_old": 113.7
+      "score": 7.042,
+      "hours_old": 19.8
     }
   ]
 }
