@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T14:44:54.620847+00:00",
+  "generated_at": "2027-01-02T13:19:16.208582+00:00",
   "count": 60,
   "items": [
     {
@@ -7,403 +7,442 @@
       "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
       "source": "Hacker News",
       "published_at": "2026-12-31T15:01:25+00:00",
-      "points": 1432,
+      "points": 1494,
       "tags": [
         "hn",
         "q:OpenAI"
       ],
-      "score": 110.917,
-      "hours_old": 23.7
-    },
-    {
-      "title": "Claude Sift Beacon Evidence",
-      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-      "source": "Hacker News",
-      "published_at": "2026-12-31T08:50:46+00:00",
-      "points": 1358,
-      "tags": [
-        "hn",
-        "q:GPT"
-      ],
-      "score": 108.608,
-      "hours_old": 29.9
+      "score": 105.885,
+      "hours_old": 46.3
     },
     {
       "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
       "url": "https://github.com/openai/codex/issues/71902",
       "source": "Hacker News",
       "published_at": "2027-01-01T07:21:10+00:00",
-      "points": 704,
+      "points": 972,
       "tags": [
         "hn",
         "q:OpenAI"
       ],
-      "score": 104.766,
-      "hours_old": 7.4
+      "score": 103.771,
+      "hours_old": 30.0
     },
     {
-      "title": "How LLMs work, an intuitive and visual guide",
-      "url": "https://www.jonathanlhuang.com/llms/",
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "url": "https://river.ai/river-1-base",
       "source": "Hacker News",
-      "published_at": "2026-12-30T16:38:29+00:00",
-      "points": 1138,
-      "tags": [
-        "hn",
-        "q:LLM"
-      ],
-      "score": 102.009,
-      "hours_old": 46.1
-    },
-    {
-      "title": "Ask HN: Good alternatives to Claude?",
-      "url": "https://news.ycombinator.com/item?id=51139409",
-      "source": "Hacker News",
-      "published_at": "2026-12-31T22:05:00+00:00",
-      "points": 448,
-      "tags": [
-        "hn",
-        "q:GPT"
-      ],
-      "score": 95.939,
-      "hours_old": 16.7
-    },
-    {
-      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
-      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
-      "source": "Hacker News",
-      "published_at": "2026-12-31T01:14:32+00:00",
-      "points": 615,
-      "tags": [
-        "hn",
-        "q:Anthropic"
-      ],
-      "score": 95.291,
-      "hours_old": 37.5
-    },
-    {
-      "title": "Shrooms.md – recreational drugs for your agent",
-      "url": "https://github.com/xraymemory/shrooms.md",
-      "source": "Hacker News",
-      "published_at": "2026-12-30T16:34:35+00:00",
-      "points": 707,
-      "tags": [
-        "hn",
-        "q:GPT"
-      ],
-      "score": 95.133,
-      "hours_old": 46.2
-    },
-    {
-      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
-      "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
-      "source": "Hacker News",
-      "published_at": "2026-12-31T09:16:33+00:00",
-      "points": 522,
+      "published_at": "2026-12-31T18:35:42+00:00",
+      "points": 1128,
       "tags": [
         "hn",
         "q:AI"
       ],
-      "score": 94.939,
-      "hours_old": 29.5
+      "score": 102.727,
+      "hours_old": 42.7
+    },
+    {
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "source": "Hacker News",
+      "published_at": "2027-01-01T14:12:19+00:00",
+      "points": 616,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 98.912,
+      "hours_old": 23.1
+    },
+    {
+      "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+      "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+      "source": "Hacker News",
+      "published_at": "2027-01-01T15:04:49+00:00",
+      "points": 462,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 94.988,
+      "hours_old": 22.2
+    },
+    {
+      "title": "The frustrations of Show HN in the AI age",
+      "url": "https://timjansen.id/p/feed/post/21",
+      "source": "Hacker News",
+      "published_at": "2027-01-01T15:42:20+00:00",
+      "points": 414,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 93.566,
+      "hours_old": 21.6
+    },
+    {
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "source": "Hacker News",
+      "published_at": "2027-01-02T01:14:47+00:00",
+      "points": 320,
+      "tags": [
+        "hn",
+        "q:LLM"
+      ],
+      "score": 92.246,
+      "hours_old": 12.1
     },
     {
       "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
       "url": "https://twitter.com/thdxr/status/2138493207973376212",
       "source": "Hacker News",
       "published_at": "2026-12-31T21:12:35+00:00",
-      "points": 401,
+      "points": 412,
       "tags": [
         "hn",
         "q:Anthropic"
       ],
-      "score": 94.126,
-      "hours_old": 17.5
+      "score": 88.872,
+      "hours_old": 40.1
     },
     {
-      "title": "SpaceX used Anthropic AI to train Grok",
-      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "url": "https://arxiv.org/abs/2612.49265",
       "source": "Hacker News",
-      "published_at": "2026-12-30T18:09:34+00:00",
-      "points": 567,
+      "published_at": "2027-01-01T20:54:03+00:00",
+      "points": 262,
       "tags": [
         "hn",
         "q:AI"
       ],
-      "score": 92.35,
-      "hours_old": 44.6
+      "score": 88.284,
+      "hours_old": 16.4
+    },
+    {
+      "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+      "url": "https://ooopsie.dev/",
+      "source": "Hacker News",
+      "published_at": "2027-01-01T13:29:19+00:00",
+      "points": 259,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 86.266,
+      "hours_old": 23.8
     },
     {
       "title": "Every new Democrat in the House has campaign money from people at Anthropic",
       "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
       "source": "Hacker News",
       "published_at": "2026-12-31T19:00:34+00:00",
-      "points": 329,
+      "points": 339,
       "tags": [
         "hn",
         "q:Anthropic"
       ],
-      "score": 90.728,
-      "hours_old": 19.7
+      "score": 85.516,
+      "hours_old": 42.3
     },
     {
       "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
       "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
       "source": "Hacker News",
       "published_at": "2026-12-31T15:09:24+00:00",
-      "points": 263,
+      "points": 265,
       "tags": [
         "hn",
         "q:OpenAI"
       ],
-      "score": 86.546,
-      "hours_old": 23.6
+      "score": 81.012,
+      "hours_old": 46.2
     },
     {
       "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
       "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
       "source": "Hacker News",
       "published_at": "2026-12-31T22:05:10+00:00",
-      "points": 204,
+      "points": 214,
       "tags": [
         "hn",
         "q:AI"
       ],
-      "score": 84.629,
-      "hours_old": 16.7
+      "score": 79.673,
+      "hours_old": 39.2
     },
     {
       "title": "AI isn't out of control. Its CEOs are",
       "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
       "source": "Hacker News",
       "published_at": "2027-01-01T01:20:18+00:00",
-      "points": 182,
+      "points": 195,
       "tags": [
         "hn",
         "q:AI"
       ],
-      "score": 83.804,
-      "hours_old": 13.4
+      "score": 79.151,
+      "hours_old": 36.0
     },
     {
-      "title": "I just stole $960 from the lemmy.1095.me spambots",
-      "url": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
+      "title": "Crusader Kings III and AI Use",
+      "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
       "source": "Hacker News",
-      "published_at": "2026-12-31T11:11:00+00:00",
-      "points": 211,
+      "published_at": "2027-01-01T16:24:32+00:00",
+      "points": 117,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 75.598,
+      "hours_old": 20.9
+    },
+    {
+      "title": "OpenAudible has been discontinued",
+      "url": "https://openaudible.org/",
+      "source": "Hacker News",
+      "published_at": "2027-01-02T00:52:42+00:00",
+      "points": 89,
+      "tags": [
+        "hn",
+        "q:OpenAI"
+      ],
+      "score": 73.808,
+      "hours_old": 12.4
+    },
+    {
+      "title": "Show HN: Big Wide – A social network built on RSS",
+      "url": "https://bigwide.net/",
+      "source": "Hacker News",
+      "published_at": "2026-12-31T16:57:51+00:00",
+      "points": 144,
       "tags": [
         "hn",
         "q:LLM"
       ],
-      "score": 82.388,
-      "hours_old": 27.6
-    },
-    {
-      "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
-      "url": "https://www.hallattorneys.com/dockets/anthropic",
-      "source": "Hacker News",
-      "published_at": "2026-12-31T05:56:02+00:00",
-      "points": 206,
-      "tags": [
-        "hn",
-        "q:Anthropic"
-      ],
-      "score": 80.731,
-      "hours_old": 32.8
-    },
-    {
-      "title": "California outlaws free AI tools that won't tag your pictures",
-      "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
-      "source": "Hacker News",
-      "published_at": "2026-12-31T08:00:01+00:00",
-      "points": 193,
-      "tags": [
-        "hn",
-        "q:AI"
-      ],
-      "score": 80.312,
-      "hours_old": 30.7
-    },
-    {
-      "title": "Nobody asked for this AI future",
-      "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
-      "source": "Hacker News",
-      "published_at": "2026-12-30T20:14:05+00:00",
-      "points": 201,
-      "tags": [
-        "hn",
-        "q:AI"
-      ],
-      "score": 77.954,
-      "hours_old": 42.5
+      "score": 72.71,
+      "hours_old": 44.4
     },
     {
       "title": "Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation",
       "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
       "source": "Hacker News",
       "published_at": "2026-12-31T19:27:22+00:00",
-      "points": 102,
+      "points": 105,
       "tags": [
         "hn",
         "q:AI"
       ],
-      "score": 74.042,
-      "hours_old": 19.3
+      "score": 68.813,
+      "hours_old": 41.9
     },
     {
-      "title": "Please Do Not Install Code Generated by LLMs into GNU Packages",
-      "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
+      "title": "They got hooked on farming in videogames. Now they're trying to do it for real",
+      "url": "https://www.wsj.com/business/they-got-hooked-on-farming-in-videogames-now-theyre-trying-to-do-it-for-real-f6dd7474",
       "source": "Hacker News",
-      "published_at": "2026-12-31T12:16:33+00:00",
-      "points": 104,
+      "published_at": "2027-01-01T16:00:15+00:00",
+      "points": 72,
       "tags": [
         "hn",
-        "q:LLM"
+        "q:GPT"
       ],
-      "score": 72.524,
-      "hours_old": 26.5
+      "score": 68.569,
+      "hours_old": 21.3
+    },
+    {
+      "title": "Anthropic says it 'unintentionally' sent chat and location data to a third party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "source": "Hacker News",
+      "published_at": "2027-01-01T17:20:37+00:00",
+      "points": 69,
+      "tags": [
+        "hn",
+        "q:Anthropic"
+      ],
+      "score": 68.298,
+      "hours_old": 20.0
+    },
+    {
+      "title": "Open Game Master – Self hosted D&D server with AI dungeon master",
+      "url": "https://opengamemaster.com/",
+      "source": "Hacker News",
+      "published_at": "2027-01-01T01:22:38+00:00",
+      "points": 77,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 65.868,
+      "hours_old": 35.9
+    },
+    {
+      "title": "My ears are getting worse and disk space is getting more expensive",
+      "url": "https://shkspr.mobi/blog/2027/01/my-ears-are-getting-worse-and-disk-space-is-getting-more-expensive/",
+      "source": "Hacker News",
+      "published_at": "2027-01-01T12:56:14+00:00",
+      "points": 58,
+      "tags": [
+        "hn",
+        "q:GPT"
+      ],
+      "score": 64.73,
+      "hours_old": 24.4
     },
     {
       "title": "Microsoft's AI Chief: 15 predictions for 2027",
       "url": "https://twitter.com/mustafasuleyman/status/2137942334503370810",
       "source": "Hacker News",
       "published_at": "2026-12-31T16:34:00+00:00",
-      "points": 76,
+      "points": 78,
       "tags": [
         "hn",
         "q:AI"
       ],
-      "score": 69.122,
-      "hours_old": 22.2
+      "score": 63.849,
+      "hours_old": 44.8
     },
     {
-      "title": "Anthropic Claude Desktop Privacy Class Action",
-      "url": "https://www.hallattorneys.com/anthropic",
+      "title": "We got a copy of a scammer's computer drive",
+      "url": "https://techxplore.com/news/2026-12-scammer-revealed.html",
       "source": "Hacker News",
-      "published_at": "2026-12-31T06:05:19+00:00",
-      "points": 81,
-      "tags": [
-        "hn",
-        "q:Anthropic"
-      ],
-      "score": 67.411,
-      "hours_old": 32.7
-    },
-    {
-      "title": "Who gets the moon's radio spectrum?",
-      "url": "https://spectrum.ieee.org/moon-radio-spectrum",
-      "source": "Hacker News",
-      "published_at": "2026-12-30T15:06:49+00:00",
-      "points": 103,
+      "published_at": "2027-01-01T03:22:05+00:00",
+      "points": 60,
       "tags": [
         "hn",
         "q:GPT"
       ],
-      "score": 67.096,
-      "hours_old": 47.6
+      "score": 62.819,
+      "hours_old": 34.0
     },
     {
       "title": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
       "url": "https://henrygetz.github.io/PhotoBomb3D/",
       "source": "Hacker News",
       "published_at": "2027-01-01T06:00:27+00:00",
-      "points": 45,
+      "points": 55,
       "tags": [
         "hn",
         "q:GPT"
       ],
-      "score": 65.05,
-      "hours_old": 8.7
-    },
-    {
-      "title": "Show HN: Strict – Peer-to-peer Mac screen sharing over Tailscale",
-      "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
-      "source": "Hacker News",
-      "published_at": "2026-12-30T19:16:35+00:00",
-      "points": 77,
-      "tags": [
-        "hn",
-        "q:GPT"
-      ],
-      "score": 63.986,
-      "hours_old": 43.5
-    },
-    {
-      "title": "The Most Important Question of the Post-AI Era",
-      "url": "https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote",
-      "source": "Hacker News",
-      "published_at": "2026-12-30T23:16:43+00:00",
-      "points": 70,
-      "tags": [
-        "hn",
-        "q:AI"
-      ],
-      "score": 63.63,
-      "hours_old": 39.5
+      "score": 62.245,
+      "hours_old": 31.3
     },
     {
       "title": "Changing one word flips AI detector Pangram's verdict from 100% AI to human",
       "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
       "source": "Hacker News",
       "published_at": "2026-12-31T15:09:57+00:00",
-      "points": 50,
+      "points": 62,
       "tags": [
         "hn",
         "q:AI"
       ],
-      "score": 62.829,
-      "hours_old": 23.6
-    },
-    {
-      "title": "Open Game Master – Self Hosted D&D Server with AI DM",
-      "url": "https://opengamemaster.com/",
-      "source": "Hacker News",
-      "published_at": "2027-01-01T01:22:38+00:00",
-      "points": 39,
-      "tags": [
-        "hn",
-        "q:AI"
-      ],
-      "score": 61.876,
-      "hours_old": 13.4
+      "score": 60.234,
+      "hours_old": 46.2
     },
     {
       "title": "Anthropic Says It Sent 2 Years of User Data to Outside Firm",
       "url": "https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12",
       "source": "Hacker News",
       "published_at": "2027-01-01T06:52:09+00:00",
-      "points": 34,
+      "points": 44,
       "tags": [
         "hn",
         "q:Anthropic"
       ],
-      "score": 61.323,
-      "hours_old": 7.9
+      "score": 59.306,
+      "hours_old": 30.5
+    },
+    {
+      "title": "Teaching Novice Computing and Programming in the Agentic AI Era",
+      "url": "https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era/",
+      "source": "Hacker News",
+      "published_at": "2027-01-02T11:48:35+00:00",
+      "points": 26,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 59.171,
+      "hours_old": 1.5
     },
     {
       "title": "Show HN: I built a local-first typesetting studio, Manicule",
       "url": "https://vnymay.github.io/Manicule/",
       "source": "Hacker News",
       "published_at": "2027-01-01T11:50:41+00:00",
-      "points": 30,
+      "points": 35,
       "tags": [
         "hn",
         "q:GPT"
       ],
-      "score": 60.816,
-      "hours_old": 2.9
+      "score": 57.33,
+      "hours_old": 25.5
     },
     {
-      "title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
-      "url": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/",
+      "title": "Grok 5 has more horrendous terms than Anthropic",
+      "url": "https://twitter.com/digitalnoah/status/2139037363905220667",
       "source": "Hacker News",
-      "published_at": "2026-12-30T15:42:51+00:00",
-      "points": 65,
+      "published_at": "2027-01-01T22:10:32+00:00",
+      "points": 28,
+      "tags": [
+        "hn",
+        "q:Anthropic"
+      ],
+      "score": 56.793,
+      "hours_old": 15.1
+    },
+    {
+      "title": "US, Israel launch new airstrikes against Iran after months-long lull in fighting",
+      "url": "https://www.reuters.com/world/europe/iran-renews-threats-hit-global-economy-if-us-strikes-again-2027-01-01/",
+      "source": "Hacker News",
+      "published_at": "2027-01-01T23:49:39+00:00",
+      "points": 26,
       "tags": [
         "hn",
         "q:AI"
       ],
-      "score": 60.685,
-      "hours_old": 47.0
+      "score": 56.175,
+      "hours_old": 13.5
+    },
+    {
+      "title": "Show HN: Yonder – Fast, real-time code sync over SSH for remote dev boxes",
+      "url": "https://github.com/calebj0seph/yonder",
+      "source": "Hacker News",
+      "published_at": "2027-01-01T17:07:50+00:00",
+      "points": 29,
+      "tags": [
+        "hn",
+        "q:GPT"
+      ],
+      "score": 56.021,
+      "hours_old": 20.2
+    },
+    {
+      "title": "Anthropic shared chat titles and location data with Sift for 18 months",
+      "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/",
+      "source": "Hacker News",
+      "published_at": "2027-01-02T04:25:13+00:00",
+      "points": 23,
+      "tags": [
+        "hn",
+        "q:Anthropic"
+      ],
+      "score": 55.624,
+      "hours_old": 8.9
+    },
+    {
+      "title": "Show HN: mi1gba – Run Monkey Island 1 on a GBA",
+      "url": "https://github.com/iamjackg/mi1gba",
+      "source": "Hacker News",
+      "published_at": "2027-01-01T16:56:17+00:00",
+      "points": 27,
+      "tags": [
+        "hn",
+        "q:LLM"
+      ],
+      "score": 54.978,
+      "hours_old": 20.4
     },
     {
       "title": "Budget GTX 1650 unlocked to full RTX 2070 core count via USB tool",
@@ -415,164 +454,135 @@
         "hn",
         "q:GPT"
       ],
-      "score": 60.496,
-      "hours_old": 18.9
+      "score": 54.852,
+      "hours_old": 41.5
     },
     {
-      "title": "Anthropic is building a program to get right wing medias on board",
-      "url": "https://www.reddit.com/r/Anthropic/comments/1yx9zvt/anthropic_is_building_a_program_to_get_rightwing/",
+      "title": "Porkbun's AI-generated blog post shilling for .web",
+      "url": "https://porkbun.com/tld/web",
       "source": "Hacker News",
-      "published_at": "2026-12-30T15:05:26+00:00",
-      "points": 58,
-      "tags": [
-        "hn",
-        "q:Anthropic"
-      ],
-      "score": 58.912,
-      "hours_old": 47.7
-    },
-    {
-      "title": "Meta AI chief: Humans are 'retards' and tech will replace them",
-      "url": "https://www.thetimes.com/uk/technology-uk/article/meta-ai-chief-humans-alexandr-wang-ttnk5qg9g",
-      "source": "Hacker News",
-      "published_at": "2026-12-30T22:32:15+00:00",
-      "points": 45,
+      "published_at": "2027-01-01T22:43:18+00:00",
+      "points": 23,
       "tags": [
         "hn",
         "q:AI"
       ],
-      "score": 57.183,
-      "hours_old": 40.2
-    },
-    {
-      "title": "Meta AI boss apologises for using slur and calling humans 'stupid'",
-      "url": "https://www.bbc.com/news/articles/c6877pgrel7jo",
-      "source": "Hacker News",
-      "published_at": "2026-12-30T17:19:20+00:00",
-      "points": 49,
-      "tags": [
-        "hn",
-        "q:AI"
-      ],
-      "score": 57.082,
-      "hours_old": 45.4
-    },
-    {
-      "title": "AI Memorized the Internet. That's Not Intelligence. – Yann LeCun [video]",
-      "url": "https://www.youtube.com/watch?v=HjKRaty1dU4",
-      "source": "Hacker News",
-      "published_at": "2026-12-30T20:20:51+00:00",
-      "points": 45,
-      "tags": [
-        "hn",
-        "q:AI"
-      ],
-      "score": 56.635,
-      "hours_old": 42.4
-    },
-    {
-      "title": "Opus refusing to store any jokes about Dario or Anthropic",
-      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yyc8s6/opus_refusing_to_store_any_jokes_about_dario_or/",
-      "source": "Hacker News",
-      "published_at": "2026-12-31T21:48:56+00:00",
-      "points": 28,
-      "tags": [
-        "hn",
-        "q:Anthropic"
-      ],
-      "score": 56.347,
-      "hours_old": 16.9
-    },
-    {
-      "title": "The 'No Claude' license hit 25,000 GitHub stars in 10 days, updated",
-      "url": "https://thenewstack.io/no-claude-license-mitnc/",
-      "source": "Hacker News",
-      "published_at": "2026-12-30T19:10:42+00:00",
-      "points": 44,
-      "tags": [
-        "hn",
-        "q:GPT"
-      ],
-      "score": 56.026,
-      "hours_old": 43.6
-    },
-    {
-      "title": "Unkernel",
-      "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
-      "source": "Hacker News",
-      "published_at": "2027-01-01T00:35:26+00:00",
-      "points": 26,
-      "tags": [
-        "hn",
-        "q:GPT"
-      ],
-      "score": 56.009,
-      "hours_old": 14.2
-    },
-    {
-      "title": "I'm a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
-      "url": "https://theconversation.com/ai-scribes-are-coming-to-your-hospital-bedside-raising-questions-about-privacy-accuracy-and-consent-297118",
-      "source": "Hacker News",
-      "published_at": "2026-12-31T18:08:16+00:00",
-      "points": 26,
-      "tags": [
-        "hn",
-        "q:AI"
-      ],
-      "score": 54.396,
-      "hours_old": 20.6
+      "score": 54.2,
+      "hours_old": 14.6
     },
     {
       "title": "Dumping ATSC 3.0 keys and watching encrypted NextGen TV with a HackRF (almost)",
       "url": "https://xusheng.dev/posts/atsc3-hackrf/",
       "source": "Hacker News",
       "published_at": "2027-01-01T04:07:34+00:00",
-      "points": 20,
+      "points": 28,
       "tags": [
         "hn",
         "q:LLM"
       ],
-      "score": 53.268,
-      "hours_old": 10.6
+      "score": 52.281,
+      "hours_old": 33.2
     },
     {
-      "title": "AI is taking away my vacation",
-      "url": "https://mikolajbiernat.com/blog/ai-is-taking-away-my-vacation",
+      "title": "Show HN: I typeset 27,000 books to make a new literature archive",
+      "url": "https://whimsy.fm/archive",
       "source": "Hacker News",
-      "published_at": "2026-12-30T21:55:23+00:00",
-      "points": 26,
+      "published_at": "2027-01-01T15:11:35+00:00",
+      "points": 22,
       "tags": [
         "hn",
-        "q:AI"
+        "q:LLM"
       ],
-      "score": 49.343,
-      "hours_old": 40.8
+      "score": 51.704,
+      "hours_old": 22.1
     },
     {
-      "title": "Developers are leaving the Anthropic ecosystem in droves",
-      "url": "https://coryalthoff.com/essays/developers-are-leaving-the-anthropic-ecosystem-in-droves",
+      "title": "Opus refusing to store any jokes about Dario or Anthropic",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yyc8s6/opus_refusing_to_store_any_jokes_about_dario_or/",
       "source": "Hacker News",
-      "published_at": "2026-12-30T23:51:46+00:00",
-      "points": 23,
+      "published_at": "2026-12-31T21:48:56+00:00",
+      "points": 29,
       "tags": [
         "hn",
         "q:Anthropic"
       ],
-      "score": 48.128,
-      "hours_old": 38.9
+      "score": 51.193,
+      "hours_old": 39.5
     },
     {
-      "title": "The Big Sleep Theory: When to Sleep in the Era of AI?",
-      "url": "https://arxiv.org/abs/2612.38354",
+      "title": "Unkernel",
+      "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
       "source": "Hacker News",
-      "published_at": "2026-12-30T17:57:13+00:00",
-      "points": 24,
+      "published_at": "2027-01-01T00:35:26+00:00",
+      "points": 27,
+      "tags": [
+        "hn",
+        "q:GPT"
+      ],
+      "score": 50.891,
+      "hours_old": 36.7
+    },
+    {
+      "title": "I'm a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
+      "url": "https://theconversation.com/ai-scribes-are-coming-to-your-hospital-bedside-raising-questions-about-privacy-accuracy-and-consent-297118",
+      "source": "Hacker News",
+      "published_at": "2026-12-31T18:08:16+00:00",
+      "points": 27,
       "tags": [
         "hn",
         "q:AI"
       ],
-      "score": 47.24,
-      "hours_old": 44.8
+      "score": 49.278,
+      "hours_old": 43.2
+    },
+    {
+      "title": "AI prevents racism by erasing races",
+      "url": "https://benjaminhelfand.com/blog/ai-prevents-racism-by-erasing-races",
+      "source": "Hacker News",
+      "published_at": "2026-12-31T23:46:35+00:00",
+      "points": 22,
+      "tags": [
+        "hn",
+        "q:AI"
+      ],
+      "score": 47.849,
+      "hours_old": 37.5
+    },
+    {
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "source": "The Verge AI",
+      "published_at": "2027-01-01T21:08:31+00:00",
+      "points": 0,
+      "tags": [
+        "news"
+      ],
+      "score": 7.955,
+      "hours_old": 16.2
+    },
+    {
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "source": "TechCrunch AI",
+      "published_at": "2027-01-01T18:00:00+00:00",
+      "points": 0,
+      "tags": [
+        "news"
+      ],
+      "score": 7.17,
+      "hours_old": 19.3
+    },
+    {
+      "title": "Sabi Unveils Nimbus-1, a Non-Contact EEG Chip With 0.5 pF Input",
+      "url": "https://www.marktechpost.com/2027/01/01/sabi-nimbus-1-non-contact-eeg-chip/",
+      "source": "MarkTechPost",
+      "published_at": "2027-01-01T13:30:39+00:00",
+      "points": 0,
+      "tags": [
+        "news"
+      ],
+      "score": 6.047,
+      "hours_old": 23.8
     },
     {
       "title": "Meet the new tech laws of 2027",
@@ -583,8 +593,8 @@
       "tags": [
         "news"
       ],
-      "score": 11.563,
-      "hours_old": 1.7
+      "score": 5.92,
+      "hours_old": 24.3
     },
     {
       "title": "What Is a Distillation Attack? How It Works and Defenses",
@@ -595,8 +605,8 @@
       "tags": [
         "news"
       ],
-      "score": 11.432,
-      "hours_old": 2.3
+      "score": 5.789,
+      "hours_old": 24.8
     },
     {
       "title": "AI is coming up with math that even experts find strange",
@@ -607,8 +617,8 @@
       "tags": [
         "news"
       ],
-      "score": 7.179,
-      "hours_old": 19.3
+      "score": 1.536,
+      "hours_old": 41.9
     },
     {
       "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
@@ -620,8 +630,8 @@
         "paper",
         "cs.AI"
       ],
-      "score": 7.052,
-      "hours_old": 19.8
+      "score": 1.409,
+      "hours_old": 42.4
     },
     {
       "title": "High-dimensional Bayesian Inversion with Black-box Simulators",
@@ -633,8 +643,8 @@
         "paper",
         "cs.LG"
       ],
-      "score": 7.038,
-      "hours_old": 19.8
+      "score": 1.395,
+      "hours_old": 42.4
     },
     {
       "title": "Supervised extrapolation of quantum many-body eigenstates with neural networks",
@@ -646,8 +656,8 @@
         "paper",
         "cs.LG"
       ],
-      "score": 7.025,
-      "hours_old": 19.9
+      "score": 1.382,
+      "hours_old": 42.5
     },
     {
       "title": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning",
@@ -659,8 +669,8 @@
         "paper",
         "cs.AI"
       ],
-      "score": 7.002,
-      "hours_old": 20.0
+      "score": 1.359,
+      "hours_old": 42.6
     },
     {
       "title": "LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models",
@@ -672,8 +682,8 @@
         "paper",
         "cs.AI"
       ],
-      "score": 6.99,
-      "hours_old": 20.0
+      "score": 1.347,
+      "hours_old": 42.6
     },
     {
       "title": "Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning",
@@ -685,8 +695,8 @@
         "paper",
         "cs.AI"
       ],
-      "score": 6.985,
-      "hours_old": 20.1
+      "score": 1.342,
+      "hours_old": 42.6
     },
     {
       "title": "Modeling Longitudinal Patient States with an EHR World Model",
@@ -698,8 +708,8 @@
         "paper",
         "cs.AI"
       ],
-      "score": 6.979,
-      "hours_old": 20.1
+      "score": 1.336,
+      "hours_old": 42.7
     },
     {
       "title": "Sign-Symmetric Perturbation Credit for RLVR: Reward-Free Neutrality and Conflict Reasoning Without CoT Grading",
@@ -711,8 +721,8 @@
         "paper",
         "cs.AI"
       ],
-      "score": 6.978,
-      "hours_old": 20.1
+      "score": 1.335,
+      "hours_old": 42.7
     },
     {
       "title": "Forgetting Is the Easy Part: What Continual Learning Actually Requires, from Corrections to Shared Memory",
@@ -724,8 +734,8 @@
         "paper",
         "cs.AI"
       ],
-      "score": 6.966,
-      "hours_old": 20.1
+      "score": 1.323,
+      "hours_old": 42.7
     },
     {
       "title": "Scaffolding Compression, Not Latent Composition: Controlled GRPO Token Squeezing on a Variable-Loop Transformer",
@@ -737,8 +747,8 @@
         "paper",
         "cs.LG"
       ],
-      "score": 6.948,
-      "hours_old": 20.2
+      "score": 1.305,
+      "hours_old": 42.8
     },
     {
       "title": "Generalization Under Imperfect Geometry: An Empirical Study of LLM-Based Robot Coding Agents",
@@ -750,8 +760,8 @@
         "paper",
         "cs.CL"
       ],
-      "score": 6.947,
-      "hours_old": 20.2
+      "score": 1.304,
+      "hours_old": 42.8
     },
     {
       "title": "Same Procedure, Different Rules: Continuous Error-Driven Adaptation Across Contexts",
@@ -763,20 +773,8 @@
         "paper",
         "cs.AI"
       ],
-      "score": 6.943,
-      "hours_old": 20.2
-    },
-    {
-      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
-      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-31T18:30:00+00:00",
-      "points": 0,
-      "tags": [
-        "news"
-      ],
-      "score": 6.938,
-      "hours_old": 20.2
+      "score": 1.3,
+      "hours_old": 42.8
     }
   ]
 }
